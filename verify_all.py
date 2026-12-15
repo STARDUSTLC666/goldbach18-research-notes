@@ -265,18 +265,101 @@ def verify_non_inner9_cores():
     print(f"[PASS] {'K12_CYC (12st core)':24s} | 12 states | {len(ps)}/{len(ps)} zero-drift single-zero-safe primality checks (p<=169)")
 
 
+def verify_div8_16t():
+    """Verify DIV8_16T (16-transition lossless primality core formalized in Div8Core16T.lean)."""
+    tbl = {
+        0: ("1L0", "0L1"),
+        1: ("1L2", "1L1"),
+        2: ("1R7", "0R3"),
+        3: ("1R5", "1R3"),
+        4: ("0L0", "1R0"),
+        5: ("1L4", "0R5"),
+        6: ("0R8", "1R6"),
+        7: ("---", "0R6"),
+        8: ("---", "0L1"),
+    }
+    active = sum(1 for row in tbl.values() for op in row if op != "---")
+    assert active == 16, f"DIV8_16T expected 16 active transitions, got {active}"
+
+    max_steps = 0
+    for n in range(2, 301):
+        # Smallest divisor d >= 2
+        d = n
+        for cand in range(2, math.isqrt(n) + 1):
+            if n % cand == 0:
+                d = cand
+                break
+        k = n // d
+        # Two-sided wall guards: prefix 1s at -4,-3 (behind 00) and suffix 1s behind 0^{d-1}
+        # Note: for prime n (k=1), exit head is at n+d-2, so peekR1 reads cell n+d-1;
+        # placing the right guard at n+d checks both wall preservation and peekR1 = 0 <-> prime(n),
+        # while the inner check verifies max_pos <= n+d-2 (so even cell n+d-1 is never written!).
+        guard_r = n + d
+        tape = {-4: 1, -3: 1, guard_r: 1, guard_r + 1: 1}
+        for i in range(n):
+            tape[i] = 1
+        st, pos = 4, 0
+        steps = 0
+        min_pos, max_pos = 0, 0
+        while True:
+            b = tape.get(pos, 0)
+            op = tbl[st][b]
+            if op == "---":
+                assert st == 8 and b == 0, f"DIV8_16T hit unexpected halt {st}({b}) at n={n}"
+                break
+            w = 1 if op[0] == "1" else 0
+            dr = 1 if op[1] == "R" else -1
+            ns = int(op[2:])
+            if w:
+                tape[pos] = 1
+            else:
+                tape.pop(pos, None)
+            pos += dr
+            st = ns
+            steps += 1
+            if pos < min_pos:
+                min_pos = pos
+            if pos > max_pos:
+                max_pos = pos
+            assert steps <= 300_000, f"DIV8_16T exceeded step limit at n={n}"
+        assert min_pos == -2, f"DIV8_16T minL mismatch at n={n}: {min_pos}"
+        assert max_pos <= n + d - 2, f"DIV8_16T maxR mismatch at n={n}: {max_pos}"
+        assert tape.get(-4, 0) == 1 and tape.get(-3, 0) == 1, f"DIV8_16T left guard damaged at n={n}"
+        assert tape.get(guard_r, 0) == 1 and tape.get(guard_r + 1, 0) == 1, f"DIV8_16T right guard damaged at n={n}"
+        # Verify exact exit tape 1^{n-k} 0 1^{d-1} 0 [8:0] 1^{k-1}
+        exp_pos = n + d - k - 1
+        assert pos == exp_pos, f"DIV8_16T head mismatch at n={n}: {pos} vs {exp_pos}"
+        exp_ones = (
+            {-4, -3, guard_r, guard_r + 1}
+            | set(range(-2, n - k - 2))
+            | set(range(n - k - 1, n - k + d - 2))
+            | set(range(exp_pos + 1, exp_pos + k))
+        )
+        assert set(tape.keys()) == exp_ones, f"DIV8_16T tape mismatch at n={n}"
+        peek_r1 = tape.get(pos + 1, 0)
+        assert (peek_r1 == 0) == is_prime(n), f"DIV8_16T peekR1 mismatch at n={n}"
+        if steps > max_steps:
+            max_steps = steps
+    print(f"[PASS] {'DIV8_16T (16-trans core)':24s} |  9 rows   | 299/299 lossless guarded primality checks (n=2..300, max {max_steps:,} steps)")
+
+
 def main():
     root = pathlib.Path(__file__).resolve().parent
     mdir = root / "machines"
     print("=== Independent Verification of goldbach18-research-notes ===")
     verify_f12_pass1()
     verify_non_inner9_cores()
+    verify_div8_16t()
     for fname in [
         "G19J0_RECORD_S21.json",
         "M19J0_RECORD_S21.json",
+        "X4_LIN_K14_S21.json",
+        "X4_LIN_FC15_S22.json",
         "m19_c13_22_boot21.json",
         "OPN22_0LB_BOOT.json",
         "K12_GB24.json",
+        "DIV8_16T_S54_BOOT14.json",
+        "DIV8_16T_S57_OC85_BOOT14.json",
     ]:
         verify_full_machine(fname.replace(".json", ""), mdir / fname, max_pq=25)
     print("=== ALL CHECKS PASSED (0 FAILURES) ===")

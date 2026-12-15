@@ -58,13 +58,33 @@ EXIT:0 TIME:89.8s
 'Goldbach18.spec_to_official' depends on axioms: [propext]
 EXIT:0 TIME:56.1s
 
+=== lean/Div8Core16T.lean | SHA256: 773606DB1ACBD748D964976E8AAA1E16ACA97A523759B1628BF4F544B31B78FF ===
+'Goldbach18Div8Core16T.div8_16t_transition_count' depends on axioms: [propext]
+'Goldbach18Div8Core16T.div8_16t_free_cells' depends on axioms: [propext]
+'Goldbach18Div8Core16T.div8_16t_div_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Div8Core16T.div8_16t_never_visits_70_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Div8Core16T.div8_16t_left_guard_untouched_of' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Div8Core16T.div8_16t_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Div8Core16T.div8_16t_never_visits_70_and_first_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Div8Core16T.div8_16t_blank_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Div8Core16T.div8_16t_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Div8Core16T.div8_16t_composite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Div8Core16T.div8_16t_peekR1_iff_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Div8Core16T.div8_16t_left_guard_untouched' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT:0 TIME:60.7s
+
 === Independent Python Standard-Library Replay (`python verify_all.py`) ===
 [PASS] F12_PASS1 (18st)         | 18 states | 367 pairRules (max 861,602 steps) + exact B(1,q) obstruction
 [PASS] LF8_DIV (8st core)       |  8 states | 742/742 single-zero-safe divisibility checks (d=2..15, p=2..54)
 [PASS] K12_CYC (12st core)      | 12 states | 102/102 zero-drift single-zero-safe primality checks (p<=169)
+[PASS] DIV8_16T (16-trans core) |  9 rows   | 299/299 lossless guarded primality checks (n=2..300, max 177,940 steps)
 [PASS] G19J0_RECORD_S21         | 21 states | B(1,2..25) + 586 pairs (max 146,235 steps) | boot: none
 [PASS] M19J0_RECORD_S21         | 21 states | B(1,2..25) + 586 pairs (max 146,235 steps) | boot: none
+[PASS] X4_LIN_K14_S21           | 21 states | B(1,2..25) + 586 pairs (max 861,396 steps) | boot: none
+[PASS] X4_LIN_FC15_S22          | 22 states | B(1,2..25) + 586 pairs (max 861,400 steps) | boot: none
 [PASS] m19_c13_22_boot21        | 22 states | B(1,2..25) + 586 pairs (max 146,233 steps) | boot: D@22, O@21, Q@22
 [PASS] OPN22_0LB_BOOT           | 22 states | B(1,2..25) + 586 pairs (max 146,162 steps) | boot: Z@40
 [PASS] K12_GB24                 | 24 states | B(1,2..25) + 586 pairs (max 143,800 steps) | boot: none
+[PASS] DIV8_16T_S54_BOOT14      | 54 states | B(1,2..25) + 586 pairs (max 47,412 steps) | boot: c7@14
+[PASS] DIV8_16T_S57_OC85_BOOT14 | 57 states | B(1,2..25) + 586 pairs (max 48,176 steps) | boot: c7@14
 === ALL CHECKS PASSED (0 FAILURES) ===

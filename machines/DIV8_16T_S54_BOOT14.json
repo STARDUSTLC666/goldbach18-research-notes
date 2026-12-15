@@ -1,0 +1,233 @@
+{
+  "name": "DIV8_16T_S54_BOOT14",
+  "description": "54-state (89 outer cells) verified self-booting Goldbach TM built on the 16-transition lossless core DIV8_16T (14-step blank-tape boot from state c7).",
+  "states": 54,
+  "active_rules": 106,
+  "outer_cells": 89,
+  "entry": "O",
+  "stop": "H",
+  "boots": [
+    [
+      "c7",
+      14
+    ]
+  ],
+  "rows": {
+    "H": [
+      "---",
+      "1Rp2"
+    ],
+    "O": [
+      "---",
+      "0Rdp2b"
+    ],
+    "br": [
+      "0Lpe1",
+      "1Lce1"
+    ],
+    "c0": [
+      "1Lc0",
+      "0Lc1"
+    ],
+    "c1": [
+      "1Lc2",
+      "1Lc1"
+    ],
+    "c2": [
+      "1Rc7",
+      "0Rc3"
+    ],
+    "c3": [
+      "1Rc5",
+      "1Rc3"
+    ],
+    "c4": [
+      "0Lc0",
+      "1Rc0"
+    ],
+    "c5": [
+      "1Lc4",
+      "0Rc5"
+    ],
+    "c6": [
+      "0Rc8",
+      "1Rc6"
+    ],
+    "c7": [
+      "1Rdp2",
+      "0Rc6"
+    ],
+    "c8": [
+      "0Rbr",
+      "0Lc1"
+    ],
+    "ce1": [
+      "0Lce1",
+      "0Lce3"
+    ],
+    "ce3": [
+      "0Rpl1",
+      "0Lce3"
+    ],
+    "cg1": [
+      "0Lcg2",
+      "1Lcg1"
+    ],
+    "cg2": [
+      "0Rp4b",
+      "1LsL6"
+    ],
+    "dp2": [
+      "1Rdp2b",
+      "1Rdp2"
+    ],
+    "dp2b": [
+      "1Rdp3",
+      "1RH"
+    ],
+    "dp3": [
+      "0Rrc2",
+      "1Rdp3"
+    ],
+    "fA1": [
+      "0RfA2",
+      "0RsA1"
+    ],
+    "fA2": [
+      "0Rp4",
+      "1RfA2"
+    ],
+    "gL1": [
+      "1Ldp2b",
+      "0RsL1"
+    ],
+    "p2": [
+      "0Rp3",
+      "1Rp2"
+    ],
+    "p3": [
+      "1Lp6",
+      "0Rp4"
+    ],
+    "p4": [
+      "1Rpl1",
+      "0Rp4b"
+    ],
+    "p4b": [
+      "1Rrc2",
+      "0Rp5"
+    ],
+    "p5": [
+      "1Rp3",
+      "1Rp5"
+    ],
+    "p6": [
+      "0Rc4",
+      "1Lp6"
+    ],
+    "pe1": [
+      "0Lpe1",
+      "0Lpe3"
+    ],
+    "pe3": [
+      "0Lpg1",
+      "0Lpe3"
+    ],
+    "pg1": [
+      "0Lpg2",
+      "1Lpg1"
+    ],
+    "pg2": [
+      "1Lpq1",
+      "1Rc7"
+    ],
+    "pl1": [
+      "0Rpl1",
+      "0Rpl2"
+    ],
+    "pl2": [
+      "0Lpl5",
+      "1Lpl3"
+    ],
+    "pl3": [
+      "0Lpl3",
+      "1Rp4"
+    ],
+    "pl5": [
+      "0Lpl5",
+      "1Lcg1"
+    ],
+    "pq1": [
+      "0Rpq2",
+      "1Lpq1"
+    ],
+    "pq2": [
+      "1Rrc4",
+      "0RfA1"
+    ],
+    "rc2": [
+      "1Rpq2",
+      "1Rrc2"
+    ],
+    "rc4": [
+      "1Lret1",
+      "---"
+    ],
+    "ret1": [
+      "0Lret2",
+      "1Lret1"
+    ],
+    "ret2": [
+      "0RO",
+      "1Lret2"
+    ],
+    "sA1": [
+      "0RsA2",
+      "1RsA1"
+    ],
+    "sA2": [
+      "0RsA3",
+      "1RsA2"
+    ],
+    "sA3": [
+      "1LsA4",
+      "1RsA3"
+    ],
+    "sA4": [
+      "0LsA5",
+      "1LsA4"
+    ],
+    "sA5": [
+      "0LsA6",
+      "1LsA5"
+    ],
+    "sA6": [
+      "0RfA1",
+      "1LsA6"
+    ],
+    "sL1": [
+      "0RsL2",
+      "1RsL1"
+    ],
+    "sL2": [
+      "0RsL3",
+      "1RsL2"
+    ],
+    "sL3": [
+      "1LsL4",
+      "1RsL3"
+    ],
+    "sL4": [
+      "0LsL5",
+      "1LsL4"
+    ],
+    "sL5": [
+      "0LsL6",
+      "1LsL5"
+    ],
+    "sL6": [
+      "0RgL1",
+      "1LsL6"
+    ]
+  }
+}

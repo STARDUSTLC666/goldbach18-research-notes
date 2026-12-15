@@ -9,24 +9,27 @@
 
 ## 核心成果一览 / Highlights
 
-### 1. 四份独立严格编译通过的 Lean 4.36.0 证明文件（`lean/`）
-均仅 `import Mathlib`，在 `goldbach-proofs` 锁定的 **Lean 4.36.0** + Mathlib (`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`) 环境下以 `-DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true` 零警告通过，零 `sorry`、零 `native_decide`，41 条 `#print axioms` 全部严格落于标准公理 `[propext, Classical.choice, Quot.sound]`（详见 [`proof-audit.txt`](proof-audit.txt)）：
+### 1. 五份独立严格编译通过的 Lean 4.36.0 证明文件（`lean/`）
+均仅 `import Mathlib`，在 `goldbach-proofs` 锁定的 **Lean 4.36.0** + Mathlib (`fc4f59e577feb1a4956671bc04ac18aaaf8cd842`) 环境下以 `-DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true` 零警告通过，零 `sorry`、零 `native_decide`，53 条 `#print axioms` 全部严格落于标准公理 `[propext, Classical.choice, Quot.sound]`（详见 [`proof-audit.txt`](proof-audit.txt)）：
 
 | 文件 | 核心已证定理 | SHA-256 |
 | --- | --- | --- |
+| [`lean/Div8Core16T.lean`](lean/Div8Core16T.lean) | **16 转移无损判素核 `DIV8_16T` 全称正确性定理**（在 `xiyveyveyve` 17 转移 `DIV8_#9` 上再省 1 格：`7(0)` 与 `8(0)` 均自由，18 态下留 **19 个自由非停机格**！全称证明对全部 `n ≥ 2` 与任意外侧纸带永不访问 `7(0)`、左侧 `00` 保护壁绝对安全、`8(0)` 处右探 1 步精确等价于 `Nat.Prime n`） | `773606DB1ACBD748D964976E8AAA1E16ACA97A523759B1628BF4F544B31B78FF` |
 | [`lean/F12PairRules18.lean`](lean/F12PairRules18.lean) | **单一 18 态机全称 `100% pairRules` 定理**（`PASS #1` on 12-state clean core `f12_k1`：`pass_pairRules`、`pass_pairRules_official`、`pass_halt` 对全部 `p,q ≥ 2` 成立）+ `pass_boundary_obstruction` 精确障碍（`C(1,q)` 2q+30 步去 `pair(q+2,0)`） | `14A9AEB078D6B3857A25AE7C69A9A20AEED64268F40FC8160226A8E1F3343B5A` |
 | [`lean/NonInner9Cores.lean`](lean/NonInner9Cores.lean) | **100% 非 `Inner9` 原创核心**：8 态单零安全蛙跳整除核 `LF8_DIV`（比 `Inner9` 少 1 态，`lf8_div_spec`/`lf8_div_guarded` 构造性仅用 `[propext, Quot.sound]`）+ 12 态零漂移双洞素性核 `K12_CYC` + 15 态 `K12_GB15 (f : Free9)`（内置 2 步 `B(1,q)` 与全称 `DP/LC/RC` 出口） | `CF2A86529F56AE18075C54AD3534736C573DC1B239A7E993315C0A7429802078` |
 | [`lean/F13BoundaryAndIso.lean`](lean/F13BoundaryAndIso.lean) | PR `#10822` (`M_prim11_ZH`) 与 `Keep14Core` 左右镜像精确双模拟同构（`m_prim11_zh_step_bisim`/`run_bisim`）+ `Keep13` 边界死循环（`keep13_boundary_never_halts`）+ 唯一 3 格 8 步边界 `f13m1c1_b3e`（留 9 自由格 `Free9`） | `B1ACC19D410546023009438C1EA0FB0D7734EC292DA5DF02EFE2E0F87C7EBDE9` |
 | [`lean/FastCoreSkeleton.lean`](lean/FastCoreSkeleton.lean) | 参数化 `FastCore (bi bj bk : Bool)` 覆盖全 8 种 `(i,j,k)` 极性（含 `FastCore0`/`CatalanMersenne16` 11 态核）与 `pairRules_of_flexible` 桥接框架 | `4D3A8DAEE998DFEDA9CBAE0B5BE5C373FBA4F7E498A2F4B6A8A75F0956BA8A5D` |
 
-### 2. 五台独立复核通过的完整工作机（`machines/`）
+### 2. 九台独立复核通过的完整工作机（`machines/`）
 - [`machines/G19J0_RECORD_S21.json`](machines/G19J0_RECORD_S21.json) & [`machines/M19J0_RECORD_S21.json`](machines/M19J0_RECORD_S21.json)：**21 态**完整通过 `B(1,q) + pairRules + halt`（基于去 `E` 13 态零漂移核 `G19_C13_J0FREE` / `M19_C13_J0FREE` + 7 态线性无移位环控制器）。
+- [`machines/X4_LIN_K14_S21.json`](machines/X4_LIN_K14_S21.json) & [`machines/X4_LIN_FC15_S22.json`](machines/X4_LIN_FC15_S22.json)：**21 态 / 22 态 100% 全线性（零 `O(p²)` 移位循环）完整机**（分别建于 `keep14` = `DIV9 mir=1 spl=7(1)` 与 `M19_FC15_CLEAN` = `M19_INNER9 mir=1`）。
 - [`machines/m19_c13_22_boot21.json`](machines/m19_c13_22_boot21.json)：**22 态自启动完整机**（`M19_C13` 13 态去 `E` 核 + **21 步空带自启动 `O@21`**）。
 - [`machines/OPN22_0LB_BOOT.json`](machines/OPN22_0LB_BOOT.json)：**22 态 100% 非 `Inner9` 自启动完整机**（基于 `OddPerfect24` 循环空洞核 `OPN12` + 0 额外态统一归约 `O0=0LB` + **40 步空带自启动 `Z@40`**）。
 - [`machines/K12_GB24.json`](machines/K12_GB24.json)：**24 态 100% 非 `Inner9` 完整机**（基于 `Kurepa18` 双洞核 `K12_GB15`）。
+- [`machines/DIV8_16T_S54_BOOT14.json`](machines/DIV8_16T_S54_BOOT14.json) & [`machines/DIV8_16T_S57_OC85_BOOT14.json`](machines/DIV8_16T_S57_OC85_BOOT14.json)：**54 态（89 外层格）/ 57 态（85 外层格）基于 `DIV8_16T` 的自启动完整机**（复用 `DIV8_16T` 内置 0 代价 `c6` 左移 2 格引擎 + 1 格 **14 步空带自启动 `c7@14`**，`(121, 2)` 仅 47,412 步）。
 
 ### 3. 完整研究与障碍报告（[`REPORT.md`](REPORT.md)）
-汇总了横跨 `Inner9` 四大家族、6 大独立非 `Inner9` 算法体系（`OPN12`、`K12_CYC`、`LF8_DIV`、Controller-First 独立外环下界、1-Pass 联合除数、破坏复制/二进制/间距一元/埃氏筛/欧几里得 GCD）及 `Marker19` / 13 态去 `E` 核家族的精确 `UNSAT` / `T = ∞` 排除清单与结构根因诊断。
+汇总了横跨 `Inner9` 四大家族、6 大独立非 `Inner9` 算法体系（`OPN12`、`K12_CYC`、`LF8_DIV`、Controller-First 独立外环下界、1-Pass 联合除数、破坏复制/二进制/间距一元/埃氏筛/欧几里得 GCD）、`Marker19` / 13 态去 `E` 核家族，以及 **Campaign X（对 Discussion `#9250` `DIV8`/`DIV7`/`STOP`-拼接/`lishuchen` 反向闭包的系统跟进与 287+ 条新精确 CDCL `UNSAT` 证明）** 的排除清单与结构根因诊断。
 
 ---
 
@@ -36,11 +39,12 @@
 ```bash
 python verify_all.py
 ```
-在精确冻结相对纸带语义下复核 `F12_PASS1`、`LF8_DIV`、`K12_CYC` 及全部 5 台完整工作机（`B(1,2..25)` + `586` 数对含奇合数 `25,35,49,77,91,121` + 空带启动）。
+在精确冻结相对纸带语义下复核 `F12_PASS1`、`LF8_DIV`、`K12_CYC`、`DIV8_16T`（`n = 2..300`）及全部 9 台完整工作机（`B(1,2..25)` + `586` 数对含奇合数 `25,35,49,77,91,121` + 空带启动）。
 
 ### 2. Lean 4.36.0 严格复编
 在 [`CGandGameEngineLearner/goldbach-proofs`](https://github.com/CGandGameEngineLearner/goldbach-proofs) 的 `lean/` 目录下（保持锁定 Lean `4.36.0` 与 Mathlib 缓存，勿运行 `lake update`）执行：
 ```bash
+lake env lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true --tstack=131072 /path/to/goldbach18-research-notes/lean/Div8Core16T.lean
 lake env lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true --tstack=131072 /path/to/goldbach18-research-notes/lean/F12PairRules18.lean
 lake env lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true --tstack=131072 /path/to/goldbach18-research-notes/lean/NonInner9Cores.lean
 lake env lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true --tstack=131072 /path/to/goldbach18-research-notes/lean/F13BoundaryAndIso.lean
@@ -53,4 +57,4 @@ lake env lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsE
 
 采用 **Apache-2.0** 许可证（见 [`LICENSE`](LICENSE)）。感谢并署名以下 Apache-2.0 公开前置工作：
 - Google DeepMind [`cryptids`](https://github.com/google-deepmind/cryptids)（`Goldbach19` by Teruhashisama & Gemini-neon；`Core12` / `CatalanMersenne16` / `Kurepa19` by Daniel Veljjanoski；`Kurepa18` by Alex Gu；`OddPerfect24` by Pascal Ochem / GPT-6.2-Astra / Daniel Veljjanoski）。
-- [`CGandGameEngineLearner/goldbach-proofs`](https://github.com/CGandGameEngineLearner/goldbach-proofs) PR `#10349`（`Marscarponetomako`，`Marker19` 与 `Controllers.lean`）、PR `#10822`（`sdasdwcccs`，`M_prim11_ZH`）及 [Discussion #9250](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/9250) 中分享搜索与语义复核的各位研究者。
+- [`CGandGameEngineLearner/goldbach-proofs`](https://github.com/CGandGameEngineLearner/goldbach-proofs) PR `#10349`（`Marscarponetomako`，`Marker19` 与 `Controllers.lean`）、PR `#10822`（`sdasdwcccs`，`M_prim11_ZH`）及 [Discussion #9250](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/9250) 中分享 `DIV8`/`DIV7`/`STOP`-拼接/`NEW19`（`xiyveyveyve`）、有限反向前驱闭包剪枝（`lishuchen0625-cyber`）以及语义复核的各位研究者。
