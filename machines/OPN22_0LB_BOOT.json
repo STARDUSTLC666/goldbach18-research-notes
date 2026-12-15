@@ -1,0 +1,141 @@
+{
+  "n_states": 22,
+  "start_state": "Z",
+  "boot_cell": "Z0=1RF",
+  "boot_steps": 40,
+  "passed_strict": 647,
+  "max_even_in_2M_steps": 78,
+  "boots": [
+    [
+      "Z",
+      40
+    ]
+  ],
+  "rows": {
+    "A": [
+      "1LY",
+      "0RT"
+    ],
+    "B": [
+      "0LI",
+      "0LC"
+    ],
+    "C": [
+      "0LD",
+      "1LC"
+    ],
+    "D": [
+      "1LE",
+      "1LD"
+    ],
+    "E": [
+      "0RG",
+      "0RF"
+    ],
+    "F": [
+      "0RH",
+      "1RF"
+    ],
+    "G": [
+      "0LE",
+      "1RG"
+    ],
+    "H": [
+      "1LB",
+      "1RH"
+    ],
+    "I": [
+      "1RX",
+      "1LJ"
+    ],
+    "J": [
+      "1RS",
+      "1LJ"
+    ],
+    "K": [
+      "---",
+      "1LY"
+    ],
+    "O": [
+      "0LB",
+      "0RX"
+    ],
+    "P": [
+      "0RO",
+      "1LP"
+    ],
+    "Q": [
+      "0LR",
+      "1LQ"
+    ],
+    "R": [
+      "0RR",
+      "1RW"
+    ],
+    "S": [
+      "0RA",
+      "1RS"
+    ],
+    "T": [
+      "0LB",
+      "1RT"
+    ],
+    "U": [
+      "0RO",
+      "1LQ"
+    ],
+    "W": [
+      "1LZ",
+      "1RW"
+    ],
+    "X": [
+      "1RU",
+      "1RK"
+    ],
+    "Y": [
+      "0LO",
+      "0LJ"
+    ],
+    "Z": [
+      "1RF",
+      "0LP"
+    ]
+  },
+  "table": "A:1LY 0RT | B:0LI 0LC | C:0LD 1LC | D:1LE 1LD | E:0RG 0RF | F:0RH 1RF | G:0LE 1RG | H:1LB 1RH | I:1RX 1LJ | J:1RS 1LJ | K:--- 1LY | O:0LB 0RX | P:0RO 1LP | Q:0LR 1LQ | R:0RR 1RW | S:0RA 1RS | T:0LB 1RT | U:0RO 1LQ | W:1LZ 1RW | X:1RU 1RK | Y:0LO 0LJ | Z:1RF 0LP",
+  "obj": {
+    "name": "OPN22_0LB_BOOT",
+    "start": "Z",
+    "entry": "O",
+    "stop": "K",
+    "boots": [
+      [
+        "Z",
+        40
+      ]
+    ],
+    "rows": {
+      "A": "1LY 0RT",
+      "B": "0LI 0LC",
+      "C": "0LD 1LC",
+      "D": "1LE 1LD",
+      "E": "0RG 0RF",
+      "F": "0RH 1RF",
+      "G": "0LE 1RG",
+      "H": "1LB 1RH",
+      "I": "1RX 1LJ",
+      "J": "1RS 1LJ",
+      "K": "--- 1LY",
+      "O": "0LB 0RX",
+      "P": "0RO 1LP",
+      "Q": "0LR 1LQ",
+      "R": "0RR 1RW",
+      "S": "0RA 1RS",
+      "T": "0LB 1RT",
+      "U": "0RO 1LQ",
+      "W": "1LZ 1RW",
+      "X": "1RU 1RK",
+      "Y": "0LO 0LJ",
+      "Z": "1RF 0LP"
+    }
+  }
+}

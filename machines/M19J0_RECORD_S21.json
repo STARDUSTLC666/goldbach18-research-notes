@@ -1,0 +1,33 @@
+{
+  "S": 21,
+  "k0": "1LP",
+  "order": "ABFGHILMNJCDKOPQRSTUV",
+  "entry": "O",
+  "stop": "C",
+  "strict_ok": true,
+  "semiprimes_ok": true,
+  "boot": null,
+  "rows": {
+    "A": "1LK 1LA",
+    "B": "0RM 1LB",
+    "F": "1RM 1LF",
+    "G": "0RH 1RG",
+    "H": "1RI 1RH",
+    "I": "0LA 0LL",
+    "L": "0LF 1LL",
+    "M": "0LB 0RG",
+    "N": "1LB 1LN",
+    "J": "1LV 1RC",
+    "C": "--- 0RD",
+    "D": "0RO 0LO",
+    "K": "1LP 1RJ",
+    "O": "0LN 0RJ",
+    "P": "0LQ 1RT",
+    "Q": "1LR 1LQ",
+    "R": "1LR 1LS",
+    "S": "0RO 1LS",
+    "T": "1RU 1RT",
+    "U": "0LV 1LD",
+    "V": "0LR 1LV"
+  }
+}

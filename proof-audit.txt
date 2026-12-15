@@ -1,0 +1,70 @@
+# Lean 4.36.0 & Python Independent Verification Audit
+
+Toolchain: `leanprover/lean4:v4.36.0` (commit `611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9`)
+Pinned Mathlib (`CGandGameEngineLearner/goldbach-proofs/lean/lake-manifest.json`): `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`
+Compile command (run inside `goldbach-proofs/lean/`):
+  `lake env lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true --tstack=131072 <file>`
+
+=== lean/F12PairRules18.lean | SHA256: 14A9AEB078D6B3857A25AE7C69A9A20AEED64268F40FC8160226A8E1F3343B5A ===
+'Goldbach18F12.Fresh12Clean.f12_core_exits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.pass_sep' depends on axioms: [propext]
+'Goldbach18F12.pass_dp_ctrl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.pass_lc_ctrl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.pass_rc_ctrl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.pass_pairRules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.pass_halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.pass_boundary_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.pass_pairRules_official' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT:0 TIME:98.8s
+
+=== lean/NonInner9Cores.lean | SHA256: CF2A86529F56AE18075C54AD3534736C573DC1B239A7E993315C0A7429802078 ===
+'Goldbach18NonInner9.lf8_div_spec' depends on axioms: [propext, Quot.sound]
+'Goldbach18NonInner9.lf8_div_guarded' depends on axioms: [propext, Quot.sound]
+'Goldbach18NonInner9.k12_cyc_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18NonInner9.k12_cyc_comp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18NonInner9.k12_cyc_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18NonInner9.k12_gb15_sep' depends on axioms: [propext]
+'Goldbach18NonInner9.k12_gb15_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18NonInner9.k12_gb15_boundary_reaches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18NonInner9.k12_gb15_halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18NonInner9.k12_gb15_dp_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18NonInner9.k12_gb15_lc_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18NonInner9.k12_gb15_rc_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18NonInner9.k12_gb15_pairRules_of_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18NonInner9.k12_gb15_official_compat' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT:0 TIME:58.0s
+
+=== lean/F13BoundaryAndIso.lean | SHA256: B1ACC19D410546023009438C1EA0FB0D7734EC292DA5DF02EFE2E0F87C7EBDE9 ===
+'Goldbach18Arch.m_prim11_zh_step_bisim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Arch.m_prim11_zh_run_bisim' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Arch.keep13_boundary_loop_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Arch.keep13_boundary_loop_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Arch.keep13_boundary_never_halts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Arch.f13m1c1_b3e_boundary_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Arch.f13m1c1_b3e_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Arch.f13m1c1_b3e_halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Arch.f13m1c1_b3e_dp_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Arch.f13m1c1_b3e_lc_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Arch.f13m1c1_b3e_rc_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18Arch.f13m1c1_b3e_pairRules_of_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+EXIT:0 TIME:89.8s
+
+=== lean/FastCoreSkeleton.lean | SHA256: 4D3A8DAEE998DFEDA9CBAE0B5BE5C373FBA4F7E498A2F4B6A8A75F0956BA8A5D ===
+'Goldbach18.FastCore.bothPrime' depends on axioms: [propext, Quot.sound]
+'Goldbach18.FastCore.leftComposite' depends on axioms: [propext, Quot.sound]
+'Goldbach18.FastCore.rightComposite' depends on axioms: [propext, Quot.sound]
+'Goldbach18.FastCore.pairRules_of_ports' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.pairRules_of_flexible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.spec_to_official' depends on axioms: [propext]
+EXIT:0 TIME:56.1s
+
+=== Independent Python Standard-Library Replay (`python verify_all.py`) ===
+[PASS] F12_PASS1 (18st)         | 18 states | 367 pairRules (max 861,602 steps) + exact B(1,q) obstruction
+[PASS] LF8_DIV (8st core)       |  8 states | 742/742 single-zero-safe divisibility checks (d=2..15, p=2..54)
+[PASS] K12_CYC (12st core)      | 12 states | 102/102 zero-drift single-zero-safe primality checks (p<=169)
+[PASS] G19J0_RECORD_S21         | 21 states | B(1,2..25) + 586 pairs (max 146,235 steps) | boot: none
+[PASS] M19J0_RECORD_S21         | 21 states | B(1,2..25) + 586 pairs (max 146,235 steps) | boot: none
+[PASS] m19_c13_22_boot21        | 22 states | B(1,2..25) + 586 pairs (max 146,233 steps) | boot: D@22, O@21, Q@22
+[PASS] OPN22_0LB_BOOT           | 22 states | B(1,2..25) + 586 pairs (max 146,162 steps) | boot: Z@40
+[PASS] K12_GB24                 | 24 states | B(1,2..25) + 586 pairs (max 143,800 steps) | boot: none
+=== ALL CHECKS PASSED (0 FAILURES) ===

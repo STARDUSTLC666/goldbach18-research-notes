@@ -1,0 +1,110 @@
+{
+  "n": 22,
+  "rows": {
+    "A": [
+      "1LK",
+      "1LA"
+    ],
+    "B": [
+      "0RM",
+      "1LB"
+    ],
+    "C": [
+      "---",
+      "0RD"
+    ],
+    "D": [
+      "0RO",
+      "0LJ"
+    ],
+    "F": [
+      "1RM",
+      "1LF"
+    ],
+    "G": [
+      "0RH",
+      "1RG"
+    ],
+    "H": [
+      "1RI",
+      "1RH"
+    ],
+    "I": [
+      "0LA",
+      "0LL"
+    ],
+    "J": [
+      "0LN",
+      "1RC"
+    ],
+    "K": [
+      "1RP",
+      "1RJ"
+    ],
+    "L": [
+      "0LF",
+      "1LL"
+    ],
+    "M": [
+      "0LB",
+      "0RG"
+    ],
+    "N": [
+      "1LB",
+      "1LN"
+    ],
+    "O": [
+      "1RT",
+      "0RJ"
+    ],
+    "P": [
+      "1RR",
+      "1RP"
+    ],
+    "Q": [
+      "0RO",
+      "1LQ"
+    ],
+    "R": [
+      "0LU",
+      "1LV"
+    ],
+    "S": [
+      "1LO",
+      "0LQ"
+    ],
+    "T": [
+      "1LV",
+      "0LW"
+    ],
+    "U": [
+      "0LV",
+      "1LU"
+    ],
+    "V": [
+      "1LQ",
+      "1LS"
+    ],
+    "W": [
+      "1LA",
+      "1LW"
+    ]
+  },
+  "strict_ok": true,
+  "passed": 647,
+  "boots": [
+    [
+      "D",
+      22
+    ],
+    [
+      "O",
+      21
+    ],
+    [
+      "Q",
+      22
+    ]
+  ],
+  "table": "A:1LK 1LA | B:0RM 1LB | C:--- 0RD | D:0RO 0LJ | F:1RM 1LF | G:0RH 1RG | H:1RI 1RH | I:0LA 0LL | J:0LN 1RC | K:1RP 1RJ | L:0LF 1LL | M:0LB 0RG | N:1LB 1LN | O:1RT 0RJ | P:1RR 1RP | Q:0RO 1LQ | R:0LU 1LV | S:1LO 0LQ | T:1LV 0LW | U:0LV 1LU | V:1LQ 1LS | W:1LA 1LW"
+}
