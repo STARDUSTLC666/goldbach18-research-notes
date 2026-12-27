@@ -1,0 +1,11 @@
+New18.Room.Time32.local_six   declarations=3942   monitored=[]
+New18.Room.Time32.Short.visits_bound   declarations=3520   monitored=[]
+New18.Room.Time32.blank_six   declarations=4464   monitored=[]
+New18.Room.Time32.sparse_six   declarations=4467   monitored=[]
+New18.full_equivalence   declarations=2399   monitored=[New18.GB,
+ New18.Represents,
+ New18.FirstBad,
+ New18.full_equivalence,
+ New18.actual_equivalence,
+ New18.Ordinary,
+ New18.ordinary_checked]

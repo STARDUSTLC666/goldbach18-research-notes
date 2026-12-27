@@ -1,0 +1,98 @@
+Lean 4.36.0
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+-DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true
+checking Sesame7EarlierResidue
+checking AllExit
+'SesameDown.Resume.extra' depends on axioms: [propext]
+'SesameDown.Resume.resume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking JoinResidue
+'SesameDown.Resume.erase_resume' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.same_exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.joined' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking MergeGeometry
+'SesameDown.Speed.fast_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Speed.gate_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking RightWindow
+'SesameDown.Window.window' depends on axioms: [propext, Quot.sound]
+checking TerminalReach
+'SesameDown.Window.not_below' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Window.excludes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Window.forced' depends on axioms: [propext, Quot.sound]
+checking UniformTail
+'SesameDown.Window.gap_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Window.stable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking TailDistance
+'SesameDown.Window.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Window.shortcut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Window.shift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Window.merge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking FreePort
+'SesameDown.Window.physical_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Window.port_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Window.port_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Window.port_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking TapeWindow
+'SesameDown.Window.static' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Window.static_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Window.tail_view' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking TrialSplit
+'SesameDown.Window.trial_replay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Window.trial_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Window.trial_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Window.trial_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Trials18
+'SesameDown.Window.Ten.clocks' depends on axioms: [propext]
+'SesameDown.Window.Ten.cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking ShiftBoth
+'SesameDown.Resume.link' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.all_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking CoreSpeed
+'SesameDown.Speed.core_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking FastMerge
+'SesameDown.Speed.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Speed.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Speed.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Speed.halted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Speed.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Speed.primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking NoFastShift
+'SesameDown.Speed.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Speed.no_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking ShiftOrder
+'SesameDown.Resume.Downward.finish' depends on axioms: [propext, Quot.sound]
+'SesameDown.Resume.Downward.iff_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.exact_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.not_challenge' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking JoinedMachine
+'SesameDown.Resume.Joined.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.Joined.exact_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.Joined.halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.Joined.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.Joined.laws' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.Joined.blank_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SesameDown.Resume.Joined.no_merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Sesame7EarlierResidue
+replaying AllExit
+replaying JoinResidue
+replaying MergeGeometry
+replaying RightWindow
+replaying TerminalReach
+replaying UniformTail
+replaying TailDistance
+replaying FreePort
+replaying TapeWindow
+replaying TrialSplit
+replaying Trials18
+replaying ShiftBoth
+replaying CoreSpeed
+replaying FastMerge
+replaying NoFastShift
+replaying ShiftOrder
+replaying JoinedMachine
