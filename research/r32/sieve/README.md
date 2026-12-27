@@ -4,6 +4,18 @@
 
 [Advance1553](Advance1553.lean) 证明所有这样的偶数都能通过深度 1552 的筛，所以首次筛空若存在，必为素数且至少是 1553。557 已排除。[AllNear](AllNear.lean) 进一步限制了最后一层能够删除多少分拆，见[末层容量](NearCapacity.md)。
 
+## 对任意偶数成立的筛深改进
+
+[WeightedPower](WeightedPower.lean) 把下面的结论推广到所有可能的首次筛空。一般取 $q=780000$，若 $3\mid n$ 可取 $q=390000$。
+
+$$
+n^{8(q+1)} < 2^{4039}(2^{4039}u^{39})^q .
+$$
+
+[WeightedLive](WeightedLive.lean) 给出逆向使用的充分条件，即对任意 $u\ge2$，一旦上述不等式不成立，筛至 $u$ 仍有分拆。较早的 $n^8<2^{4000}u^{39}$ 也应保留，新式在 $u>2^{q+1}$ 时才更强。详见[取整与指数推导](WeightedSpread.md)。
+
+[WeightedAbundant](WeightedAbundant.lean) 进一步给出可变深度下的分拆数目。[SpreadTrigger](SpreadTrigger.lean) 把新界接到 R 表的 O 态三格触发条件。这一步调用了机器与算术的等价定理，不能据此独立排除触发。
+
 ## 深层素数必须足够分散
 
 以下设 $n\ge 2^{20000}$，$b=\lfloor\log_2 n\rfloor$。取唯一的 $d$ 使得
