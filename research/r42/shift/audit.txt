@@ -1,0 +1,149 @@
+OK Restore41
+'Goldbach18.Mirror41.Restore.fast' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Mirror41.Restore.prime' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Mirror41.Restore.compositeDivisor' depends on axioms: [propext, Quot.sound]
+replaying Restore41
+OK Ports41
+'Goldbach18.Mirror41.Ports.across' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Mirror41.Ports.miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Ports.hit' depends on axioms: [propext, Quot.sound]
+replaying Ports41
+OK Shift41
+'Goldbach18.Mirror41.Shift.ordinary' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Mirror41.Shift.temporary' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Mirror41.Shift.combined' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Mirror41.Shift.updates' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Shift41
+OK Roles41
+'Goldbach18.Mirror41.Known.atLeast18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Known.alias_or' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Roles41
+OK Exit41
+'Goldbach18.Mirror41.Shift.live_u' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.notB' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Exit41
+OK Collision41
+'Goldbach18.Mirror41.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Collision41
+OK Spill41
+'Goldbach18.Mirror41.Shift.extra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Spill41
+OK Tail41
+'Goldbach18.Mirror41.Shift.afterKick' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.tailStop' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Mirror41.Shift.repair' depends on axioms: [propext, Quot.sound]
+replaying Tail41
+OK Conflicts41
+'Goldbach18.Mirror41.Shift.noGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.noShort' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.noTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Conflicts41
+OK Safety41
+'Goldbach18.Mirror41.Shift.forcesW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.mustReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Safety41
+OK ShiftTrace41
+'Goldbach18.Mirror41.Shift.Trace.left' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Mirror41.Shift.Trace.ray' depends on axioms: [propext, Quot.sound]
+replaying ShiftTrace41
+OK ShiftBlank41
+'Goldbach18.Mirror41.Shift.Trace.positive' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Mirror41.Shift.no_blank18' depends on axioms: [propext, Quot.sound]
+replaying ShiftBlank41
+OK Bound41
+'Goldbach18.Mirror41.Shift.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Bound41
+OK ShiftTurn41
+'Goldbach18.Mirror41.Shift.Trace.negK' depends on axioms: [propext, Quot.sound]
+replaying ShiftTurn41
+OK Family41
+'Goldbach18.Mirror41.rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Family41
+OK ShiftFamilyBlank41
+'Goldbach18.Mirror41.Shift.no_blank_turn' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Mirror41.family_no_blank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.family_no_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftFamilyBlank41
+OK ShiftLinks41
+'Goldbach18.Mirror41.Shift.family_turn' depends on axioms: [propext]
+'Goldbach18.Mirror41.Shift.no_blank_links' depends on axioms: [propext, Quot.sound]
+replaying ShiftLinks41
+OK Cover41
+'Goldbach18.Mirror41.Shift.pinned' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Cover41
+OK Local41
+'Goldbach18.Mirror41.Shift.properOnly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.twentyNeeded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Local41
+OK SeedBase42
+'Goldbach18.Mirror41.Shift.seed_left' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Mirror41.Shift.seed_right' depends on axioms: [propext, Quot.sound]
+replaying SeedBase42
+OK SeedMap42
+'Goldbach18.Mirror41.Shift.models_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.role42_exists' depends on axioms: [propext]
+replaying SeedMap42
+OK SeedCert42
+'Goldbach18.Mirror41.Shift.Seed42.escape_sound' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Mirror41.Shift.Seed42.cert_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SeedCert42
+OK SeedTests42
+'Goldbach18.Mirror41.Shift.Seed42.batches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.Seed42.tested' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SeedTests42
+OK Seed42
+'Goldbach18.Mirror41.Shift.seed_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Seed42
+OK LitProgram42
+'Goldbach18.Mirror41.Shift.Lit.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.Lit.correct_step' depends on axioms: [propext, Quot.sound]
+replaying LitProgram42
+OK LitReflect42
+'Goldbach18.Mirror41.Shift.Lit.sound' depends on axioms: [propext, Quot.sound]
+replaying LitReflect42
+OK LitCert42
+'Goldbach18.Mirror41.Shift.Lit.first' depends on axioms: [propext]
+'Goldbach18.Mirror41.Shift.Lit.last' depends on axioms: [propext]
+replaying LitCert42
+OK Lit42
+'Goldbach18.Mirror41.Shift.seed_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.seed_to_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.seed_boot_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Lit42
+OK Progress42
+'Goldbach18.Mirror42.progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror42.no_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror42.no_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Progress42
+OK Blank42
+'Goldbach18.Mirror42.before_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror42.blank_no_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Blank42
+OK SeedBound42
+'Goldbach18.Mirror41.Shift.no_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.firstTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.atLeast21' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SeedBound42
+OK Exact42
+'Goldbach18.Mirror42.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror42.verified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror42.exact_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror42.witness_no_repeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Exact42
+OK ShiftLitBoot41
+'Goldbach18.Mirror41.Shift.bootH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.bootL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Shift.bootY' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftLitBoot41
+OK ShiftCounter41
+'Goldbach18.Mirror41.Lit.only_u0' depends on axioms: [propext]
+'Goldbach18.Mirror41.Lit.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Lit.counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Lit.fromL' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Mirror41.Lit.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftCounter41

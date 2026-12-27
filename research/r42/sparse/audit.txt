@@ -1,0 +1,65 @@
+OK C41Gates
+'Goldbach18F12.Clean34.Low41.entersY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.entersZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.return_links' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying C41Gates
+OK C41Filter
+'Goldbach18F12.Clean34.Low41.filter_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying C41Filter
+OK C41Cases
+'Goldbach18F12.Clean34.Low41.assemble' depends on axioms: [propext, Quot.sound]
+replaying C41Cases
+OK C41Blank
+'Goldbach18F12.Clean34.Low41.lost_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying C41Blank
+OK C41TraceA
+'Goldbach18F12.Clean34.Low41.stop0' depends on axioms: [propext, Quot.sound]
+'Goldbach18F12.Clean34.Low41.stop18' depends on axioms: [propext, Quot.sound]
+replaying C41TraceA
+OK C41TraceB
+'Goldbach18F12.Clean34.Low41.stop19' depends on axioms: [propext, Quot.sound]
+'Goldbach18F12.Clean34.Low41.stop35' depends on axioms: [propext, Quot.sound]
+replaying C41TraceB
+OK C41TestCore
+'Goldbach18F12.Clean34.Low41.checkRX' depends on axioms: [propext, Quot.sound]
+'Goldbach18F12.Clean34.Low41.checkLX' depends on axioms: [propext, Quot.sound]
+'Goldbach18F12.Clean34.Low41.checkRP' depends on axioms: [propext, Quot.sound]
+'Goldbach18F12.Clean34.Low41.checkLP' depends on axioms: [propext, Quot.sound]
+replaying C41TestCore
+OK C41TestIn
+'Goldbach18F12.Clean34.Low41.checkLA' depends on axioms: [propext, Quot.sound]
+'Goldbach18F12.Clean34.Low41.checkLK' depends on axioms: [propext, Quot.sound]
+replaying C41TestIn
+OK C41TestY
+'Goldbach18F12.Clean34.Low41.checkRY' depends on axioms: [propext, Quot.sound]
+'Goldbach18F12.Clean34.Low41.checkLY' depends on axioms: [propext, Quot.sound]
+replaying C41TestY
+OK C41TestZR
+'Goldbach18F12.Clean34.Low41.checkRZ' depends on axioms: [propext, Quot.sound]
+replaying C41TestZR
+OK C41TestZL
+'Goldbach18F12.Clean34.Low41.checkLZ' depends on axioms: [propext, Quot.sound]
+replaying C41TestZL
+OK C41Forbid
+'Goldbach18F12.Clean34.Low41.banRX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.banLX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.banRP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.banLP' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.banLA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.banLK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.banRY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.banLY' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.banRZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.banLZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying C41Forbid
+OK C41Final
+'Goldbach18F12.Clean34.Low41.ten_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.must_Y0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.required' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying C41Final
+OK C41Sparse
+'Goldbach18F12.Clean34.Low41.all_outer_low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.sparse_min' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.sparse_conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18F12.Clean34.Low41.all_outer_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying C41Sparse

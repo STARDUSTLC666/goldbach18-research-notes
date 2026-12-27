@@ -1,0 +1,315 @@
+OK CoupleBase41
+'New18.Room.Flow41.right_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.reset_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.initial_diff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoupleBase41
+OK CoupleWrite41
+'New18.Room.Flow41.align' depends on axioms: [propext, Quot.sound]
+'New18.Room.Flow41.Aligned.changes' depends on axioms: [propext]
+replaying CoupleWrite41
+OK CoupleRun41
+'New18.Room.Flow41.start_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.entered' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoupleRun41
+OK CoupleStop41
+'New18.Room.Flow41.rewind_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.reset_box' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoupleStop41
+OK CoupleMirror41
+'New18.Room.Flow41.Twin.synchronized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.Twin.fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.Twin.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoupleMirror41
+OK CoupleRows41
+'New18.Room.Flow41.Twin.repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.twins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.earliest_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoupleRows41
+OK CoupleSolid41
+'New18.Room.Flow41.solid_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.after_solid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.whole' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoupleSolid41
+OK CoupleGuard41
+'New18.Room.Flow41.scanned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.next_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoupleGuard41
+OK CoupleInvariant41
+'New18.Room.Flow41.invariant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.crossed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.bar_crossed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoupleInvariant41
+OK CoupleVisit41
+'New18.Room.Flow41.snapshots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoupleVisit41
+OK CoupleLaw41
+'New18.Room.Flow41.locations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.schedule_of_tilts' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoupleLaw41
+OK Path42
+'New18.Room.Flow42.Stable.exit_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.Stable.returned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.Stable.lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Path42
+OK Gate42
+'New18.Room.Flow42.cut_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.break_stride' depends on axioms: [propext, Quot.sound]
+'New18.Room.Flow42.no_stride' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Gate42
+OK Lattice42
+'New18.Room.Flow42.linear_singleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.finite_subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.finite_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Lattice42
+OK Flood42
+'New18.Room.Flow42.eventual_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.all_late' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.forced_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.unavoidable' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Flood42
+OK Ray42
+'New18.Room.Flow42.has_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.prune_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Ray42
+OK Strips42
+'New18.Room.Flow42.silent_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.allow_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.reject_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Strips42
+OK Menu42
+'New18.Room.Flow42.agrees_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.prune_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.uniform_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.no_menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Menu42
+OK Ladder42
+'New18.Room.Flow42.stairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.no_left_summary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.no_right_summary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Ladder42
+OK Middle42
+'New18.Room.Flow42.middle_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.every_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.middle_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.single_middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.inevitable_tilt' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Middle42
+OK Orbit42
+'New18.Room.Flow42.actual_safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.finite_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.menu_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow42.physical_P' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Orbit42
+OK FlowAudit42
+New18.Room.Flow42.Stable.exit_row   declarations=2981   monitored=[]   tick=0
+New18.Room.Flow42.Stable.returned   declarations=2887   monitored=[]   tick=0
+New18.Room.Flow42.cut_free   declarations=3154   monitored=[]   tick=0
+New18.Room.Flow42.no_stride   declarations=3674   monitored=[]   tick=0
+New18.Room.Flow42.finite_cut   declarations=13488   monitored=[]   tick=0
+New18.Room.Flow42.eventual_edge   declarations=13633   monitored=[]   tick=0
+New18.Room.Flow42.unavoidable   declarations=14016   monitored=[]   tick=0
+New18.Room.Flow42.rectangle   declarations=4275   monitored=[]   tick=0
+New18.Room.Flow42.stairs   declarations=4304   monitored=[]   tick=0
+New18.Room.Flow42.no_left_summary   declarations=5124   monitored=[]   tick=0
+New18.Room.Flow42.no_right_summary   declarations=5124   monitored=[]   tick=0
+New18.Room.Flow42.uniform_failure   declarations=13665   monitored=[]   tick=0
+New18.Room.Flow42.no_menu   declarations=13876   monitored=[]   tick=0
+New18.Room.Flow42.middle_obstruction   declarations=14234   monitored=[]   tick=0
+New18.Room.Flow42.inevitable_tilt   declarations=14243   monitored=[]   tick=0
+New18.Room.Flow42.finite_actual   declarations=5220   monitored=[]   tick=0
+New18.Room.Flow42.menu_iff   declarations=14153   monitored=[]   tick=0
+New18.Room.Flow42.dichotomy   declarations=14199   monitored=[]   tick=0
+New18.Room.Flow42.physical_P   declarations=14171   monitored=[]   tick=0
+New18.Room.Flow39.hit   declarations=6183   monitored=[New18.GB,
+ New18.Represents,
+ New18.FirstBad,
+ New18.Tick.schedule,
+ New18.Tick.at_bad,
+ New18.Ordinary,
+ New18.ordinary_checked,
+ Nat.Prime,
+ New18.Orbit.Winning,
+ New18.Head.block,
+ New18.Tick.layer,
+ New18.Tick.scan,
+ New18.Tick.Prior,
+ New18.Tick.turn,
+ New18.Tick.layer_exact]   tick=131
+New18.full_equivalence   declarations=2399   monitored=[New18.GB,
+ New18.Represents,
+ New18.FirstBad,
+ New18.full_equivalence,
+ New18.actual_equivalence,
+ New18.Ordinary,
+ New18.ordinary_checked,
+ Nat.Prime]   tick=0
+replaying FlowAudit42
+OK ForkBack41
+'New18.Room.Fork41.inverseQ' depends on axioms: [propext, Quot.sound]
+'New18.Room.Fork41.reverse_sweep' depends on axioms: [propext, Quot.sound]
+replaying ForkBack41
+OK ForkWord41
+'New18.Room.Fork41.corner_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Fork41.word_lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Fork41.mergers' depends on axioms: [propext, Quot.sound]
+replaying ForkWord41
+OK ForkOrigin41
+'New18.Room.Fork41.last_exit' depends on axioms: [propext, Quot.sound]
+'New18.Room.Fork41.compulsory' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkOrigin41
+OK ForkBlank41
+'New18.Room.Fork41.unique_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Fork41.detect_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Fork41.first_iff_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Fork41.reconstruct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkBlank41
+OK ForkPast41
+'New18.Room.Fork41.prior_sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Fork41.before_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Fork41.past' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Fork41.straight_past' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Fork41.prune' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkPast41
+OK ForkWatch41
+'New18.Room.Fork41.signal_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Fork41.watch_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Fork41.repeat_iff_signal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkWatch41
+OK SignalPatch42
+'New18.Room.Probe42.enters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Probe42.one_bit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Probe42.corners' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignalPatch42
+OK SignalCount42
+'New18.Room.Probe42.probe_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignalCount42
+OK SignalProbe42
+'New18.Room.Probe42.must_see' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Probe42.two_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Probe42.necessity' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignalProbe42
+OK SignalExact42
+'New18.Room.Probe42.enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Probe42.exact_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignalExact42
+OK SignalTwin42
+'New18.Room.Probe42.artificial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Probe42.shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Probe42.genuine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignalTwin42
+OK SignalLocal42
+'New18.Room.Probe42.local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Probe42.localized_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Probe42.reachable_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignalLocal42
+OK SignalGuard42
+'New18.Room.Probe42.Guard.fresh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Probe42.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Probe42.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignalGuard42
+OK SignalGap42
+'New18.Room.Probe42.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Probe42.holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Probe42.incompatible_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignalGap42
+OK SignalWindow42
+'New18.Room.Probe42.guard_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Probe42.same_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SignalWindow42
+OK SignalAudit42
+New18.Room.Probe42.probe_bound   declarations=3562   action=false   monitored=[]
+New18.Room.Probe42.enters   declarations=2744   action=true   monitored=[]
+New18.Room.Probe42.one_bit   declarations=1992   action=false   monitored=[]
+New18.Room.Probe42.corners   declarations=2573   action=true   monitored=[]
+New18.Room.Probe42.exact_budget   declarations=5787   action=false   monitored=[]
+New18.Room.Probe42.localized_budget   declarations=5912   action=false   monitored=[]
+New18.Room.Probe42.reachable_cost   declarations=7035   action=true   monitored=[]
+New18.Room.Probe42.genuine   declarations=3789   action=true   monitored=[]
+New18.Room.Probe42.artificial   declarations=3744   action=true   monitored=[]
+New18.Room.Probe42.shadow   declarations=2128   action=true   monitored=[]
+New18.Room.Probe42.Guard.fresh   declarations=3667   action=true   monitored=[]
+New18.Room.Probe42.interval   declarations=7032   action=true   monitored=[]
+New18.Room.Probe42.crossing   declarations=7060   action=true   monitored=[]
+New18.Room.Probe42.holes   declarations=7050   action=true   monitored=[]
+New18.Room.Probe42.incompatible_bounds   declarations=7065   action=true   monitored=[]
+New18.Room.Probe42.guard_iff   declarations=3670   action=true   monitored=[]
+New18.Room.Probe42.same_window   declarations=3806   action=true   monitored=[]
+replaying SignalAudit42
+OK ForkOpt41
+'New18.Room.Fork41.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkOpt41
+OK ForkAudit41
+New18.Room.Fork41.compulsory   declarations=2450   monitored=[]
+New18.Room.Fork41.reverse_sweep   declarations=1831   monitored=[]
+New18.Room.Fork41.word_lock   declarations=2484   monitored=[]
+New18.Room.Fork41.unique_hit   declarations=2511   monitored=[]
+New18.Room.Fork41.detect_iff   declarations=3644   monitored=[]
+New18.Room.Fork41.first_iff_hit   declarations=3646   monitored=[]
+New18.Room.Fork41.reconstruct   declarations=3677   monitored=[]
+New18.Room.Fork41.prior_sweep   declarations=3695   monitored=[]
+New18.Room.Fork41.straight_past   declarations=3716   monitored=[]
+New18.Room.Fork41.prune   declarations=3712   monitored=[]
+New18.Room.Fork41.signal_iff   declarations=1862   monitored=[]
+New18.Room.Fork41.watch_iff   declarations=3655   monitored=[]
+New18.Room.Fork41.repeat_iff_signal   declarations=3656   monitored=[]
+New18.Room.Fork41.optimal   declarations=2479   monitored=[]
+replaying ForkAudit41
+OK CoupleWall41
+'New18.Room.Flow41.copied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.forced_by_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoupleWall41
+OK CoupleMarker41
+'New18.Room.Flow41.high_blank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.Copy.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow41.Copy.marker_mask' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoupleMarker41
+OK CoupleAudit41
+New18.Room.Flow41.entered   declarations=4521   monitored=[]   tick=0
+New18.Room.Flow41.reset_box   declarations=2262   monitored=[]   tick=0
+New18.Room.Flow41.Twin.synchronized   declarations=3150   monitored=[]   tick=0
+New18.Room.Flow41.Twin.fixed   declarations=3149   monitored=[]   tick=0
+New18.Room.Flow41.Twin.repaired   declarations=3156   monitored=[]   tick=0
+New18.Room.Flow41.Twin.fork   declarations=2463   monitored=[]   tick=0
+New18.Room.Flow41.twins   declarations=5507   monitored=[]   tick=0
+New18.Room.Flow41.earliest_difference   declarations=3172   monitored=[]   tick=0
+New18.Room.Flow41.invariant   declarations=2575   monitored=[]   tick=0
+New18.Room.Flow41.crossed   declarations=2581   monitored=[]   tick=0
+New18.Room.Flow41.snapshots   declarations=4744   monitored=[]   tick=0
+New18.Room.Flow41.exact   declarations=5053   monitored=[]   tick=0
+New18.Room.Flow41.locations   declarations=5061   monitored=[]   tick=0
+New18.Room.Flow41.balance   declarations=5112   monitored=[]   tick=0
+New18.Room.Flow41.schedule_of_tilts   declarations=6011   monitored=[]   tick=0
+New18.Room.Flow41.copied   declarations=6049   monitored=[]   tick=0
+New18.Room.Flow41.forced_by_shape   declarations=6053   monitored=[]   tick=0
+New18.Room.Flow41.high_blank   declarations=5161   monitored=[]   tick=0
+New18.Room.Flow41.Copy.ten   declarations=5224   monitored=[]   tick=0
+New18.Room.Flow41.Copy.marker_mask   declarations=2886   monitored=[]   tick=0
+New18.Room.Flow39.hit   declarations=6183   monitored=[New18.GB,
+ New18.Represents,
+ New18.FirstBad,
+ New18.Tick.schedule,
+ New18.Tick.at_bad,
+ New18.Ordinary,
+ New18.ordinary_checked,
+ Nat.Prime,
+ New18.Orbit.Winning,
+ New18.Head.block,
+ New18.Tick.layer,
+ New18.Tick.scan,
+ New18.Tick.Prior,
+ New18.Tick.turn,
+ New18.Tick.layer_exact]   tick=131
+New18.full_equivalence   declarations=2399   monitored=[New18.GB,
+ New18.Represents,
+ New18.FirstBad,
+ New18.full_equivalence,
+ New18.actual_equivalence,
+ New18.Ordinary,
+ New18.ordinary_checked,
+ Nat.Prime]   tick=0
+replaying CoupleAudit41
