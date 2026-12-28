@@ -1,0 +1,110 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking RelayCore
+'TM17.Relay.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RelayCore
+checking RelayGuard
+'TM17.Relay.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.doublePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.rejectedTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RelayGuard
+checking RelayRow
+'TM17.Relay.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RelayRow
+checking RelayReset
+'TM17.Relay.chooseYes' depends on axioms: [propext]
+'TM17.Relay.chooseNo' depends on axioms: [propext]
+'TM17.Relay.nextRow' depends on axioms: [propext, Quot.sound]
+'TM17.Relay.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.rightDrift' depends on axioms: [propext]
+'TM17.Relay.leftDrift' depends on axioms: [propext]
+replaying RelayReset
+checking RelayBatch
+'TM17.Relay.positiveIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.negativeIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.safe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.unsafeBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.blockIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RelayBatch
+checking RelayInfinite
+'TM17.Relay.locality' depends on axioms: [propext, Quot.sound]
+'TM17.Relay.liveStream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.streamIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.evenIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.unboundedSupport' depends on axioms: [propext, Quot.sound]
+replaying RelayInfinite
+checking RelayBudget
+'TM17.Relay.withinInput' depends on axioms: [propext, Quot.sound]
+'TM17.Relay.timedFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.haltBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RelayBudget
+checking RelayZero
+'TM17.Relay.actions0' depends on axioms: [propext]
+'TM17.Relay.run0' depends on axioms: [propext]
+'TM17.Relay.haltAt0Iff' depends on axioms: [propext]
+'TM17.Relay.budget0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.machine0Spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.blank0' depends on axioms: [propext, Quot.sound]
+replaying RelayZero
+checking BoundaryLeft
+'TM17.Relay.Boundary.safeLive' depends on axioms: [propext, Quot.sound]
+replaying BoundaryLeft
+checking BoundaryEscape
+'TM17.Relay.Boundary.westLive' depends on axioms: [propext, Quot.sound]
+'TM17.Relay.Boundary.eastLive' depends on axioms: [propext, Quot.sound]
+replaying BoundaryEscape
+checking BoundaryBox
+'TM17.Relay.Boundary.bounce' depends on axioms: [propext, Quot.sound]
+'TM17.Relay.Boundary.confined' depends on axioms: [propext, Quot.sound]
+'TM17.Relay.Boundary.viewInside' depends on axioms: [propext, Quot.sound]
+replaying BoundaryBox
+checking BoundaryCount
+'TM17.Relay.Boundary.haltBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Boundary.finiteBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Boundary.boundedIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Boundary.decideHaltIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Boundary.decidableTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BoundaryCount
+checking BoundaryZero
+'TM17.Relay.Boundary.haltBound0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Boundary.boundedIff0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Boundary.decidableTape0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Boundary.endpoints' depends on axioms: [propext, Quot.sound]
+'TM17.Relay.Boundary.byRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BoundaryZero
+kernel replay complete

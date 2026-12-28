@@ -1,0 +1,72 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking BridgeCore
+'TM17.Bridge.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bridge.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bridge.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bridge.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BridgeCore
+checking BridgeStep
+'TM17.Bridge.ten' depends on axioms: [propext, Quot.sound]
+'TM17.Bridge.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bridge.nextComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bridge.plusTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BridgeStep
+checking BridgeBoot
+'TM17.Bridge.blankJ' depends on axioms: [propext, Quot.sound]
+'TM17.Bridge.blankA' depends on axioms: [propext, Quot.sound]
+'TM17.Bridge.indefinitely' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bridge.liveJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bridge.liveA' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BridgeBoot
+checking BridgeOdd
+'TM17.Bridge.arrive' depends on axioms: [propext, Quot.sound]
+'TM17.Bridge.firstReset' depends on axioms: [propext, Quot.sound]
+'TM17.Bridge.composite' depends on axioms: [propext, Quot.sound]
+'TM17.Bridge.ray' depends on axioms: [propext, Quot.sound]
+'TM17.Bridge.alive' depends on axioms: [propext, Quot.sound]
+'TM17.Bridge.avoidPair' depends on axioms: [propext, Quot.sound]
+replaying BridgeOdd
+checking FarMarker
+'TM17.Far.stretch' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FarMarker
+checking BridgeRay
+'TM17.Bridge.pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BridgeRay
+checking BridgeLimit
+'TM17.Bridge.roughNeighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bridge.blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bridge.firstGate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bridge.falseSignals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bridge.lowerBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BridgeLimit
+kernel replay complete

@@ -1,0 +1,58 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+checking ForkCore
+'TM17.Fork.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.primeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking ForkLift
+'TM17.Fork.oddLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.evenLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.back' depends on axioms: [propext, Quot.sound]
+checking ForkSignal
+'TM17.Fork.sameCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking ForkReturn
+'TM17.Fork.shift' depends on axioms: [propext, Quot.sound]
+'TM17.Fork.rightReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.primeOutlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.stuck' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking ForkLimit
+'TM17.Fork.afterReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.row148' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+replaying SplitBase
+replaying SplitView
+replaying SplitTrial
+replaying SplitJoin
+replaying ForkCore
+replaying ForkLift
+replaying ForkSignal
+replaying ForkReturn
+replaying ForkLimit
+kernel replay complete

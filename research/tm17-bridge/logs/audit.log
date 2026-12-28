@@ -1,0 +1,7 @@
+Boot J 41 [-4, -2, 0, 4, 5]
+Boot A 52 [-5, -4, -2, 0, 4, 5]
+Boot P 45 D [-10, -5, 0, 1]
+Boot P 55 B [-8, -3, 0, 4, 5]
+Boot P 104 D [-7, 1, 5, 6]
+Verified 100 consecutive drift blocks for P.
+Prime-pair reset and largest divisor below q verified in 192 cases.
