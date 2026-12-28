@@ -1,0 +1,9 @@
+Checked startup, 70 unit inputs and 1521 ordered pair samples.
+First incorrect routing decisions in the simulated update sequence
+t=  2510   (25,3) -> (28,2)   elapsed=180
+t=  3046   (25,5) -> (30,2)   elapsed=192
+t=  4736   (35,3) -> (38,2)   elapsed=240
+t=  8678   (49,3) -> (52,2)   elapsed=324
+t=  9646   (49,5) -> (54,2)   elapsed=336
+t= 10790   (55,3) -> (58,2)   elapsed=360
+t= 11866   (55,5) -> (60,2)   elapsed=372

@@ -7,6 +7,13 @@
 
 ---
 
+## [R57　临时改写、双向检测与空带真错误](research/r57/README.md)
+
+* [新 18 态表](research/r57/boot.md)通过全部 2 至 24 的数对更新及所有双素数合并。第 2,510 步遇到 C(25,3)，永远到不了规定的 C(24,4)。[手机逐步模拟](research/r57/空带轨迹.html)可下载后离线打开。
+* [只读和改写的能力](research/r57/scans.md)给出多路独立扫描的精确上限，以及允许重写时的状态数和轮数关系。另有[任意合规机器的时间下界](research/r57/seed.md)和[指定原机在失败行内的必要条件](research/r57/local.md)。
+
+---
+
 ## [R56 图灵机研究](research/r56/README.md) 与 [UnarySampleKit](tools/UnarySampleKit/README.md)
 
 * [七行接线的三类空带轨迹](research/r56/三分法.md)。在固定十一行、其余七行走指定路线的 18 态表中，17,280 张通过首八例。它们按空带结局等分为三组，全部在 `C(2,11)` 出错。

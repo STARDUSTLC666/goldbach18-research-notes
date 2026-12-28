@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R57 · 第 2510 步的错误分支</title>
+<style>
+:root{color-scheme:light;--dk:#102e30;--teal:#007262;--paper:#f6f5ef;--line:#d3ded7;--rust:#a5381a}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--dk);font:16px/1.65 system-ui,sans-serif}main{max-width:860px;margin:auto;padding:24px 16px 55px}
+h1{font-size:clamp(25px,4.8vw,38px);line-height:1.24;margin:10px 0}h2{font-size:19px;margin:0}p{margin:.4em 0}.tag{color:var(--teal);font-size:13px;font-weight:700;letter-spacing:1px}.lead{font-size:15px;color:#395653}section,details{background:white;border:1px solid var(--line);border-radius:15px;margin-top:18px;padding:clamp(13px,3vw,24px)}
+.flex{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.space{justify-content:space-between}.num{font:bold 26px ui-monospace,monospace;font-variant-numeric:tabular-nums}.arrow{color:var(--rust)}button,select,input{accent-color:var(--teal);font:inherit}button,select{cursor:pointer;border:1px solid #b7cdc4;background:white;font-size:14px;border-radius:9px;min-height:42px;padding:7px 11px;color:var(--dk)}button:hover,button[aria-pressed=true]{background:#e2f4ed;color:#005e50}button:disabled{opacity:.45;cursor:default}
+input{width:100%;margin:14px 0 6px;height:25px}#play{background:var(--teal);color:white;flex:1}#tape{background:#112e32;border-radius:12px;margin:15px 0 6px;padding:6px}
+svg{display:block;width:100%;height:auto}#bands{display:flex;gap:3px;justify-content:center;min-height:38px;align-items:center;flex-wrap:wrap;font:14px ui-monospace,monospace}
+#bands span{padding:3px 8px;background:#e6f5ee;border-radius:5px}#bands .zero{background:#eef1f0;color:#516563}small{color:#486860;font-size:13px}
+#target{background:#fdf1e8;border-left:4px solid var(--rust);padding:13px 16px;margin:16px 0 2px;border-radius:4px 11px 11px 4px}#target strong{color:var(--rust)}
+#jumps button{min-height:38px;padding:4px 9px}#jumps{margin:9px 0}summary{cursor:pointer;font-weight:650}.math{font-family:ui-monospace,monospace}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(116px,1fr));gap:7px;margin:16px 0 2px}.row{font:14px/2 ui-monospace,monospace;border:1px solid var(--line);border-radius:5px;text-align:center;white-space:nowrap}.row span{padding:4px}.row b{margin:0 7px 0 2px}.active{background:#ffdfb9;border-radius:5px}#info{font-size:14px;background:#e9f5ef;min-height:55px;border-radius:8px;padding:10px 12px;margin-top:14px}footer{font-size:13px;color:#506960;margin-top:22px}
+</style>
+<main>
+<div class="tag">TM18　 /　 R57　 ·　 空带实验</div>
+<h1>第 2,510 步，25 被当成了素数</h1>
+<p class="lead">这是为 #9250 构造的另一张 18 态表。它会在空带上永远运行，但漏掉了 25 的因子 5。拖动进度条，查看每次写入和移动。</p>
+<section>
+<div class="flex space"><h2>逐步运行</h2><select id="pick" aria-label="选择运行区间"><option value="0">首个错误 · 25 和 3</option><option value="1">全零带启动</option><option value="2">第二处错误 · 25 和 5</option><option value="3">35 和 3</option><option value="4">49 和 3</option><option value="5">完整模拟 · 前 9,200 步</option></select></div>
+<div id="jumps" class="flex"><button id="start">区间起点</button><button id="mark">临时写零</button><button id="end">区间终点</button></div>
+<div class="flex space"><div>步数　<span class="num" id="stamp"></span></div><div class="math" id="act"></div></div>
+<div id="tape"><svg id="cells" viewBox="0 0 462 120" role="img" aria-label="读头周围的纸带"></svg></div>
+<div class="flex space"><small id="head"></small><small>橙色为读头所在格</small></div>
+<div id="bands" aria-label="纸带的连续段"></div>
+<div style="text-align:center"><small>从最左到最右的 1，按连续段显示符号和格数</small></div>
+<input id="slide" type="range" aria-label="步数">
+<div class="flex space"><small id="low"></small><small id="high"></small></div>
+<div class="flex"><button id="prev">−1 步</button><button id="play">播放</button><button id="next">+1 步</button>
+<select id="rate" aria-label="播放速度"><option value="2">2 步/秒</option><option selected value="12">12 步/秒</option><option value="50">50 步/秒</option></select></div>
+<div id="info" aria-live="polite"></div>
+<div id="target"></div>
+</section>
+<details><summary>18 行动作表　·　当前动作高亮</summary>
+<p>每行从左到右是状态名、读 0 时的动作、读 1 时的动作。动作依次写出新符号、移动方向和新状态。</p><div id="table" class="grid"></div>
+</details>
+<section><h2>为什么晚些时候也无法补救</h2>
+<p>这张表只检测 2 和 3 的倍数，另放行 2、3 本身。它对两个参数均在 2 到 24 之间的数对更新全部正确。遇到 C(25,3) 时，规则要求下降到 C(24,4)，机器却合并到 C(28,2)。</p>
+<p>对任意自然数 i，空带第 <span class="math">2850i² + 5430i + 2510</span> 步恰好到达 C(25+30i,3)，此后永远到不了规定的 C(24+30i,4)。这是 Lean 定理 <span class="math">timedTrap</span> 的结论。上面的有限模拟只用来观察这些轨迹。</p></section>
+<footer>独立运行，无网络请求。该构造未满足完整行为规格。指定的 R 起态原机仍待证明。<br>STARDUSTLC666　·　R57　·　Lean 4.36.0</footer>
+</main>
+<script>
+const rows=('1RP1LF 0LA1RG 0LP1LC 0LF0RQ 1LB0LJ 1LQ0RO 0RO0RH 0LK1RI 0LJ1RH 1LP1LJ 1RP1LL 1RN1LM 1RN1LK 0RO1RN 0RD1RR 0RO1LC 1LE1RQ ---1RB').split(' ')
+const $=id=>document.getElementById(id)
+let state='F',pos=0,ones=new Set(),history57=[]
+for(let n=0;n<=9200;n++){
+ const read=+ones.has(pos),move=rows[state.charCodeAt(0)-65].slice(3*read,3*read+3)
+ if(move==='---')throw Error('提前停机')
+ history57.push({state,pos,read,move,ones:new Set(ones)})
+ if(move[0]==='1')ones.add(pos)
+ else ones.delete(pos)
+ pos+=move[1]==='R'?1:-1
+ state=move[2]
+}
+const ranges=[[2510,2690,25,3],[0,32],[3046,3238,25,5],[4736,4976,35,3],[8678,9002,49,3],[0,9200]]
+function pairAt(n,p,q){
+ const f=history57[n]
+ if(f.state!=='O'||f.ones.size!==p+q+2)return false
+ for(let i=0;i<=p+q+2;i++)if(f.ones.has(f.pos+i)!==(i!==p+1))return false
+ return true
+}
+if(!pairAt(32,2,2))throw Error('启动不符')
+for(let [a,b,p,q] of ranges)if(p&&(!pairAt(a,p,q)||!pairAt(b,p+q,2)))throw Error('轨迹不符')
+let t=2510,lo=2510,hi=2690,clock=null
+function pause(){clearInterval(clock);clock=null;$('play').textContent='播放'}
+function show(n){
+ t=Math.max(lo,Math.min(hi,n))
+ if(t===hi)pause()
+ const {state:s,pos:x,read:r,move:mv,ones:w}=history57[t]
+ $('stamp').textContent=t.toLocaleString('en-US')
+ $('slide').value=t
+ $('act').textContent=s+r+' → '+mv
+ $('head').textContent='绝对位置 '+x+'　·　状态 '+s
+ let svg='',last='',cnt=0,bb=[]
+ for(let i=-5;i<=5;i++){
+   let cx=231+i*41
+   svg+='<rect x="'+(cx-18)+'" y="38" width="36" height="48" rx="6" fill="'+(i===0?'#ffbb80':w.has(x+i)?'#a8e4ca':'#29494e')+'"/>'
+   svg+='<text x="'+cx+'" y="70" text-anchor="middle" font-size="23" fill="'+(!i||w.has(x+i)?'#0c2d31':'#bfd1ca')+'">'+(+w.has(x+i))+'</text>'
+   svg+='<text x="'+cx+'" y="108" text-anchor="middle" font-size="13" fill="#c7d9d5">'+(x+i)+'</text>'
+ }
+ $('cells').innerHTML='<g font-family="monospace">'+svg+'<text x="231" y="19" font-size="18" text-anchor="middle" fill="#ffbb80">'+s+'</text><path fill="#ffbb80" d="M223 24h16l-8 9z"/></g>'
+ function flush(){if(cnt)bb.push('<span class="'+(last?'one':'zero')+'">'+last+' × '+cnt+'</span>')}
+ if(w.size)for(let i=Math.min(...w);i<=Math.max(...w);i++){
+   let a=+w.has(i)
+   if(a!==last){flush();last=a;cnt=0}
+   cnt++
+ }
+ flush();$('bands').innerHTML=bb.join('')||'全零纸带'
+ $('prev').disabled=t===lo;$('next').disabled=t===hi
+ $('table').innerHTML=rows.map((v,i)=>{let a=String.fromCharCode(i+65);return '<div class="row"><b>'+a+'</b>'+[0,1].map(b=>'<span class="'+(s===a&&r===b?'active':'')+'">'+v.slice(3*b,3*b+3)+'</span>').join('')+'</div>'}).join('')
+ const hint=s==='G'&&r?'这里暂时擦去第四个 1，留作回扫的分界。':s==='H'||s==='I'?'H、I 交替向右扫描，判断奇偶。':['K','L','M'].includes(s)?'K、L、M 向左扫描，判断模 3 余数。':s==='N'?'当前参数通过了筛选，向右寻找分隔格。':''
+ $('info').textContent='下一步写 '+mv[0]+'，向'+(mv[1]==='L'?'左':'右')+'移一格，进入 '+mv[2]+'。'+hint
+}
+function selectRange(){
+ pause();let [a,b,p,q]=ranges[+$('pick').value]
+ lo=a;hi=b;$('slide').min=a;$('slide').max=b;$('low').textContent=a;$('high').textContent=b
+ $('mark').hidden=!p
+ $('target').innerHTML=p?'<strong>C('+p+','+q+') 误走合并</strong><br>规定目标为 C('+(p-1)+','+(q+1)+')。实际经过 '+(b-a)+' 步到达 C('+(p+q)+',2)。':b===32?'F 从全零纸带出发，32 步后 O 读到 C(2,2) 的第一个 1。':'此处逐步模拟前 9,200 步。下拉菜单可直接跳到四处错误分支。'
+ show(lo)
+}
+function jump(n){pause();show(n)}
+$('pick').onchange=selectRange
+$('slide').oninput=e=>jump(+e.target.value)
+$('prev').onclick=()=>jump(t-1);$('next').onclick=()=>jump(t+1)
+$('start').onclick=()=>jump(lo);$('end').onclick=()=>jump(hi);$('mark').onclick=()=>jump(lo+3)
+$('play').onclick=()=>{if(clock)return pause();if(t===hi)show(lo);clock=setInterval(()=>show(t+1),1000/Number($('rate').value));$('play').textContent='暂停'}
+$('rate').onchange=()=>{if(clock){pause();$('play').onclick()}}
+$('pick').value='0'
+selectRange()
+</script>
+</html>
