@@ -1,0 +1,86 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+checking RefillCore
+'TM17.Refill.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Refill.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Refill.primeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking RefillMove
+'TM17.Refill.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Refill.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking RefillCap
+'TM17.Refill.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking RefillRise
+'TM17.Refill.fold' depends on axioms: [propext, Quot.sound]
+'TM17.Refill.join' depends on axioms: [propext, Quot.sound]
+'TM17.Refill.rise' depends on axioms: [propext, Quot.sound]
+'TM17.Refill.reload' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Refill.reopen' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking RefillWheel
+'TM17.Refill.anyCap' depends on axioms: [propext, Quot.sound]
+'TM17.Refill.startL' depends on axioms: [propext]
+'TM17.Refill.oddLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Refill.evenLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Refill.stack' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking RefillPulse
+'TM17.Refill.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Refill.pulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Refill.recharge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Refill.primeReload' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking RefillBoot
+'TM17.Refill.startup' depends on axioms: [propext]
+'TM17.Refill.fromZero' depends on axioms: [propext, Quot.sound]
+checking RefillGrowth
+'TM17.Refill.wrongTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Refill.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Refill.nextRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Refill.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Refill.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking RefillOrbit
+'TM17.Refill.nonrepeating' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking RefillCells
+'TM17.Refill.skipRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Refill.jumpDone' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking RefillRoute
+'TM17.Refill.beforeTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Refill.actualTurn' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+replaying SplitBase
+replaying SplitView
+replaying SplitTrial
+replaying SplitJoin
+replaying RefillCore
+replaying RefillMove
+replaying RefillCap
+replaying RefillRise
+replaying RefillWheel
+replaying RefillPulse
+replaying RefillBoot
+replaying RefillGrowth
+replaying RefillOrbit
+replaying RefillCells
+replaying RefillRoute
+kernel replay complete

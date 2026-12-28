@@ -1,0 +1,15 @@
+Verified all 34 instruction slots against LiftTrial.lean
+Blank boot verified in 510 steps. All 33 defined slots seen by step 119.
+Direct full-step checks with arbitrary splits: {'left': 390, 'pair': 88, 'right': 172}
+Arithmetic clock 110 10636726 (91, 6, 0) sum 98 branch left
+Arithmetic clock 111 10972197 (90, 7, 0) sum 98 branch left
+Arithmetic clock 112 11102108 (89, 8, 0) sum 98 branch right
+Arithmetic clock 113 11509392 (95, 2, 1) sum 99 branch left
+Arithmetic clock 114 11846255 (94, 3, 1) sum 99 branch left
+Arithmetic clock 115 11993846 (93, 4, 1) sum 99 branch left
+Arithmetic clock 116 12224653 (92, 5, 1) sum 99 branch left
+Arithmetic clock 117 12363216 (91, 6, 1) sum 99 branch left
+Arithmetic clock 118 12698687 (90, 7, 1) sum 99 branch left
+Arithmetic clock 119 12828598 (89, 8, 1) sum 99 branch right
+Arithmetic clock 120 13235811 (94, 4, 1) sum 100 branch left
+Checked 121 blank checkpoints by simulating 13235811 steps from A.

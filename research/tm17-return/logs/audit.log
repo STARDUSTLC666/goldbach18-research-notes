@@ -1,0 +1,4 @@
+Verified capped divisor tests: 990
+Verified two-step right returns: 1568
+139+9 -> 137+11 at 1541710 -> 148+2 at 1601169   left prime = 1
+211+9 -> 209+11 at 5308904 -> 220+2 at 5444227   left prime = 0

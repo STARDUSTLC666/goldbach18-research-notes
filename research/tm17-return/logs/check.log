@@ -1,0 +1,40 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking CapBase
+'TM17.Cap.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Cap.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Cap.wrap' depends on axioms: [propext, Quot.sound]
+replaying CapBase
+checking CapTrial
+'TM17.Cap.count' depends on axioms: [propext, Quot.sound]
+'TM17.Cap.found' depends on axioms: [propext, Quot.sound]
+'TM17.Cap.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Cap.Marker.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cap.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CapTrial
+checking CapLine
+'TM17.Cap.startRight' depends on axioms: [propext, Quot.sound]
+'TM17.Cap.doublePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cap.nextEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CapLine
+checking CapTransit
+'TM17.Cap.retract' depends on axioms: [propext, Quot.sound]
+'TM17.Cap.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cap.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cap.recoverAndReset' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CapTransit
+checking CapGap
+'TM17.Cap.bigGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CapGap
+checking CapLimit
+'TM17.Cap.boundedReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cap.concreteReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cap.earlyExit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CapLimit
+kernel replay complete

@@ -1,0 +1,5 @@
+Reference expression SHA256 6eea5377a118e81dded30433d6b39ddef868ab4be04dddedf59ffa490396d58c
+Single change to initial tape verified
+State permutation verified on all 34 entries
+0RA1LM_0RK0RB_1LJ1LP_0RE1RI_0RE1RO_0LM0RF_1LG0LH_1LI1LH_0RL1RB_0LJ1RQ_0RD1RN_1RF1RL_0LG1RA_0RA0RN_0RE1LC_0LP0LC_0RL---
+On blank input the new state 0 moves right indefinitely

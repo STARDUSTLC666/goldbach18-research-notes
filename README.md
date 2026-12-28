@@ -7,6 +7,17 @@
 
 ---
 
+## R78 · 17 态机的跨行搜索与右合数回撤
+
+[官方空带停机题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach17-blank-search)仍未解决。以下是四张不同的表。Relay17 已经在给定纸带上证明两项停机要求。Lift17 能从全零带自行产生后续行，但右合数使它过早离开当前行。各目录均含源码、Lean 4.36.0 内核重放记录和独立测试。
+
+* **[Relay17 的两项停机定理](research/tm17-relay/TARGET.md)**　[对照题面](research/tm17-relay/src/RelayTarget.lean)只改初始纸带。用一张固定可计算的无限带，从状态 0 停机当且仅当存在偶数反例。若 t 步后停机，最小反例 4+2k 满足 k≤t 且 k²+14k≤t+10。[输入的右尾](research/tm17-relay/README.md)由五个平方数条件确定，预先给出行长。换回真正空带，这张表一直向右移动。
+* **[Lift17 的全零带轨道](research/tm17-lift/README.md)**　510 步到 (7,3)，此后访问所有不小于 10 的偶数行，永不停机且不重复相对配置。首次提前离开在 (89,9)。[任意长的连续漏检段](research/tm17-lift/src/LiftDesert.lean)证明，任给长度和起点下界，都能在空带轨道中找到这么多连续的偶数行，每一行都在右合数处提前换行。
+* **[Cap17 的右合数回撤](research/tm17-return/README.md)**　从给定的左奇素数 p≥7、右奇合数 q 的试除入口回到 (p−2,q+2)，新左项的试除上限为 3。若两项都为素数则能正确换行。[固定上限障碍](research/tm17-return/src/CapLimit.lean)给出任意大偶数行，在 (p,9) 首次遇到右合数，下一对左合数能避开任意预定的有限试除范围。
+* **[Refill17 的左项补回](research/tm17-refill/README.md)**　两种控制能把任意双奇素数 (p,q) 接到 (p+q+1,3)，总和增加 4。另一种从全零带 5571 步到 (26,2)，此后到达无界大行。第 148 行在 (139,9) 之后跳到 166，漏掉了 137+11 等分解。
+
+---
+
 ## R77 · 17 态机的换行障碍和空带分类
 
 [官方空带停机题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach17-blank-search)仍未解决。本轮按起点区分预置行、成功信号和全零纸带。每个目录都附有 Lean 源码、内核重放记录、独立复核程序和校验清单。

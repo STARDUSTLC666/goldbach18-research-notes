@@ -1,0 +1,55 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking LiftTrial
+'TM17.Lift.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Lift.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LiftTrial
+checking LiftMove
+'TM17.Lift.double' depends on axioms: [propext, Quot.sound]
+'TM17.Lift.splitRight' depends on axioms: [propext, Quot.sound]
+'TM17.Lift.splitLeft' depends on axioms: [propext, Quot.sound]
+replaying LiftMove
+checking LiftRun
+'TM17.Lift.Frame.transition' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Lift.Frame.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Lift.Frame.progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Lift.boot' depends on axioms: [propext, Quot.sound]
+replaying LiftRun
+checking LiftLive
+'TM17.Lift.distant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Lift.alive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Lift.noHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Lift.noRepeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LiftLive
+checking LiftRows
+'TM17.Lift.timeline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Lift.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Lift.everyEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LiftRows
+checking LiftGap
+'TM17.Lift.firstGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LiftGap
+checking LiftRigid
+'TM17.Lift.complete' depends on axioms: [propext]
+'TM17.Lift.locked' depends on axioms: [propext, Quot.sound]
+'TM17.Lift.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LiftRigid
+checking LiftSharp
+'TM17.Lift.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LiftSharp
+checking CapGap
+'TM17.Cap.bigGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CapGap
+checking LiftDesert
+'TM17.Lift.floorStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Lift.lonely' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Lift.noCertificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Lift.missedBlocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LiftDesert
+kernel replay complete

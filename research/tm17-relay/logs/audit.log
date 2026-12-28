@@ -1,0 +1,11 @@
+0RK0RA_0RB1LM_1LJ1LP_0RE1RI_0RE1RO_0LM0RF_1LG0LH_1LI1LH_0RL1RA_0LJ1RQ_0RD1RN_1RF1RL_0LG1RB_0RB0RN_0RE1LC_0LP0LC_0RL---
+single 4 positive ('halt', 38, 10, [(22, 2, 2)]) negative ('right', 27, 9, [(22, 2, 2)])
+single 11 positive ('left', 2025, -13, [(2025, 11, 'failed')]) negative ('halt', 2026, -12, [(2025, 11, 'failed')])
+single 17 positive ('left', 9997, -19, [(9997, 17, 'failed')]) negative ('halt', 9998, -18, [(9997, 17, 'failed')])
+all single rows 4..32, both polarities checked
+search [4, 6, 8, 10, 12, 14] ('right', 4090, 114, [(22, 2, 2), (181, 3, 3), (492, 5, 3), (1075, 7, 3), (2466, 7, 5), (4085, 11, 3)])
+search [5, 7, 9, 11, 13] ('halt', 2666, 48, [(44, 3, 2), (222, 5, 2), (588, 7, 2), (2665, 11, 'failed')])
+search [11, 13, 15, 17] ('halt', 2026, -12, [(2025, 11, 'failed')])
+search [98, 100] ('right', 4318260, 120, [(3626702, 79, 19), (4318255, 97, 3)])
+search [148] ('right', 8841241, 9, [(8841236, 137, 11)])
+square support checked at coordinates 6 through 11605
