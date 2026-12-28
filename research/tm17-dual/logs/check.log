@@ -1,0 +1,87 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking Row17
+'TM17.Rows.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.beginThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Row17
+checking Driver17
+'TM17.Rows.arrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.haltOfFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Driver17
+checking Bound17
+'TM17.Rows.timedWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.badIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.timedCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Bound17
+checking Target17
+'TM17.Rows.matchesGoal' depends on axioms: [propext]
+'TM17.Rows.submissionCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Target17
+checking Start17
+'TM17.Label.trace' depends on axioms: [propext]
+'TM17.Label.halted' depends on axioms: [propext, Quot.sound]
+'TM17.Label.numbered' depends on axioms: [propext, Quot.sound]
+'TM17.Label.liveIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Start17
+checking DualBase
+'TM17.Dual.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.wrap' depends on axioms: [propext, Quot.sound]
+replaying DualBase
+checking DualTrial
+'TM17.Dual.count' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.found' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualTrial
+checking DualView
+'TM17.Dual.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualView
+checking DualJoin
+'TM17.Dual.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying DualJoin
+checking DualTape
+'TM17.Dual.rightTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.rightFail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.restore' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.doublePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.openExit' depends on axioms: [propext, Quot.sound]
+replaying DualTape
+checking DualFirst
+'TM17.Dual.independence' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.firstSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.noSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualFirst
+checking DualLine
+'TM17.Dual.lineTime_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.atBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.lineAlternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.visitIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.firstSlotIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.exhaustedIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualLine
+checking DualRun
+'TM17.Dual.row98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.halt' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.refuted' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualRun
+kernel replay complete

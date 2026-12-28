@@ -1,0 +1,103 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Upstream
+checking Tape68
+checking Defs
+checking Sound
+checking Row17
+checking SmallPrimes
+checking Driver17
+checking Bound17
+checking Target17
+checking Fold17
+checking FoldData
+checking FoldRows
+checking FoldCells
+checking FoldCycle
+checking Recording
+checking FoldResult
+checking LearnRules
+checking LearnProof
+checking Rigid17
+checking FoldInterval
+checking FoldFront
+checking Prune17
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+'TM17.Rows.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.beginThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Row17
+'TM17.Rows.arrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.haltOfFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Driver17
+'TM17.Rows.timedWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.badIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.timedCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Bound17
+'TM17.Rows.matchesGoal' depends on axioms: [propext]
+'TM17.Rows.submissionCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Target17
+replaying Upstream
+'TM17.Fold.projectRun' depends on axioms: [propext, Quot.sound]
+'TM17.Fold.lift' depends on axioms: [propext, Quot.sound]
+'TM17.Fold.boot' depends on axioms: [propext, Quot.sound]
+'TM17.Fold.neverHalt' depends on axioms: [propext, Quot.sound]
+replaying Fold17
+'TM17.Fold.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.enters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.exhaust' depends on axioms: [propext, Quot.sound]
+'TM17.Fold.report' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FoldRows
+'TM17.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.earlier' depends on axioms: [propext, Quot.sound]
+'TM17.Fold.repeatForcesFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FoldCells
+'TM17.Fold.timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.readsLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FoldCycle
+'TM17.Fold.repeatIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.nonrepeatIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.eventIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.correctCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.exactScope' depends on axioms: [propext, Quot.sound]
+'TM17.Fold.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FoldResult
+'TM17.Fold.Data.verified' depends on axioms: [propext]
+replaying FoldData
+'TM17.Fold.Data.exampleTrace' depends on axioms: [propext, Quot.sound]
+'TM17.Fold.Data.recover' depends on axioms: [propext, Quot.sound]
+replaying Recording
+'TM17.Fold.Data.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.Data.independent' depends on axioms: [propext, Quot.sound]
+replaying LearnRules
+'TM17.Fold.Data.determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LearnProof
+'TM17.Fold.Data.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.Data.noHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.Data.cannotCompile' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Rigid17
+replaying Defs
+replaying Sound
+'TM17.Bits.mini_covers' depends on axioms: [propext, Quot.sound]
+'TM17.Bits.mid_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bits.tiny_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SmallPrimes
+'TM17.Fold.shortRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.recordedHorizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.noEarlyHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FoldInterval
+'TM17.Fold.pivot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.row98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.Data.mustDiverge' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FoldFront
+'TM17.Fold.Data.deletionStops' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.Data.deletionFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.Data.sharp' depends on axioms: [propext, Quot.sound]
+replaying Prune17
+kernel replay complete

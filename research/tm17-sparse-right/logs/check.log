@@ -1,0 +1,58 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking Sparse
+'TM17.Sparse.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.unitStop' depends on axioms: [propext]
+replaying Sparse
+checking SparseShift
+'TM17.Sparse.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.rightJoin' depends on axioms: [propext, Quot.sound]
+'TM17.Sparse.afterRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SparseShift
+checking SparseTrap
+'TM17.Sparse.forcedStarts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.blankForever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.rightForever' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SparseTrap
+checking SparseRight
+'TM17.Sparse.Retreat.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.Retreat.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.Retreat.leftDrift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.Retreat.startDrift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.Retreat.stop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.Retreat.stopNow' depends on axioms: [propext]
+'TM17.Sparse.Retreat.fork98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.Retreat.exact98' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SparseRight
+kernel replay complete

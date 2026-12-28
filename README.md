@@ -7,6 +7,20 @@
 
 ---
 
+## [17 态空带机 Fold17 的二步循环和动作记录](research/tm17-fold/README.md)
+
+* [全时刻定理](research/tm17-fold/src/FoldResult.lean)证明，从初态 0 的空带出发，完整配置出现重复当且仅当强哥德巴赫反例存在。[重复分类](research/tm17-fold/src/FoldCycle.lean)证明唯一可能的循环在 B 和 M 之间往返，周期恰好为 2，纸带给出最小反例。构造改编自 skayla2007 与 OpenAI Codex 的已验收程序。
+* [动作记录的唯一性](research/tm17-fold/src/Rigid17.lean)仅用前 1,541 步的写入和方向确定整张 17 态表，允许状态改名。任何保留这段动作且留有停机格的表至少需要 18 态。只删指令时[最晚在 1,024 步停机](research/tm17-fold/src/Prune17.lean)。两项限制均针对指定表或记录。
+* [第 98 行](research/tm17-fold/src/FoldFront.lean)已从空带通过 (89,9)、(83,15) 到达 (79,19)，然后进入第 100 行。这张表始终不停机。[现行题目](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach17-blank-search)要求遇到未定义指令停机。此处没有解决停机问题，也没有证明强哥德巴赫猜想。
+
+### 三条并行路线
+
+* [Dual17](research/tm17-dual/README.md) 完成单行扫描时可独立留出 J0 与 Q0 两个转移格。全部 4,761 种填法共享该结论，空带启动和持续换行仍待统一。
+* [Recover17](research/tm17-recover/README.md) 在预置的偶数行上必停机。模 6 余 0 或 2 时能准确判定是否有素数分解，余 4 时得到额外条件。
+* [SparseRight](research/tm17-sparse-right/README.md) 两张表只差 J0 的一个方向位，各自验证了不同的回撤分支。两张表都无法从空带进入搜索。
+
+---
+
 ## [17 态机 Gap-J　局部观察有周期，完整配置从不重复](research/tm17-gap-j/README.md)
 
 * 这张表从初态 0 的空带自启动。每走完一轮 193,526 步，就回到局部数对 (5,2)，左侧多出 56 个 1。[Lean 总定理](research/tm17-gap-j/src/GapJResult.lean) 证明所有时刻都有配置，任意两个不同时刻的完整配置都不相同。

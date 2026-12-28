@@ -1,0 +1,7 @@
+quick 41 5 B
+quick 86 4 B
+quick 153 11 J
+quick 237 1 E1 halt
+checked prime witnesses 238
+row 98 from (89,9) to (79,19) 2149603 steps
+20,000-step test (7,5) to (11,3) reached / halted / undecided 0 1669 3092

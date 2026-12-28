@@ -1,0 +1,53 @@
+Fold17, blank-tape two-cycle and finite action-trace rigidity
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+src/Upstream.lean is a byte-for-byte copy under a local module name of
+the accepted Apache-2.0 submission by skayla2007 with OpenAI Codex,
+TmGoldbach18BlankHalt.lean, in CGandGameEngineLearner/goldbach-proofs,
+commit 72da4dbca55f66fa6244700cfb5bf848726a9e13.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/lean/Conjectures/Goldbach/TmGoldbach18BlankHalt.lean
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/LICENSE
+SHA256 f37faa9effbc58ef24e086103c9727080a7da5082ddff2526153e28b784cdd86
+
+The other files form a separate adaptation and analysis.
+* Fold17 identifies E with M and assigns R the old index 4. It uses the
+  accepted definitions and successful computations by direct import,
+  with a formal projection of states and no change to the original file.
+  The boundary now bounces instead of halting. For prior cycle-based
+  machines see the cited author's GoldbachBounce work below.
+* FoldRows, FoldCells, FoldCycle, FoldResult and FoldFront analyze this
+  program on an integer tape. Recording, LearnRules, LearnProof, FoldData,
+  Rigid17 and Prune17 analyze what is forced by observations on blank input.
+  The generators and independent simulation were written for this package.
+* Row17, Driver17, Bound17 and Target17 are from earlier packages in this
+  repository. Target17 quotes the public task statement for comparison.
+  https://www.goldbach.tech/api/task?lemma=L-goldbach-tm-goldbach17-blank-search
+* Defs, Sound, SmallPrimes and FoldInterval reuse or shorten components
+  of the interval check from our Long17 package. Only the small intervals
+  are used here. The ordinary 17-state halting task remains open.
+* Research, implementation and verification assisted by OpenAI Codex.
+
+Earlier work cited by the accepted submission:
+skayla2007/goldbach-18-blank-halt, revision
+c5627fe6946be89b01ee2d66e1cf713eb698d798. Its acknowledgements trace
+common arithmetic, tape conventions and descending division to the
+author's earlier GoldbachBounce work, and also cite a one-mark variant.
+No standalone source file from these separate projects is bundled or
+relicensed here.
+https://github.com/skayla2007/goldbach-18-blank-halt/blob/c5627fe6946be89b01ee2d66e1cf713eb698d798/THIRD_PARTY_NOTICES.md
+https://github.com/skayla2007/goldbach-18-blank-cycle/tree/3ac5f34cd59f1481446a34513178e3f90f324b50
+https://github.com/skayla2007/goldbach-18-one-mark/tree/d213786442300445db2086620d0ac983001b5814
+
+Tape68.lean is unchanged from the R68 source package of
+STARDUSTLC666/goldbach18-research-notes (Apache-2.0). It adapts the
+finite tape interface of FastCoreSkeleton in that repository, using
+the TM17 namespace and reduced imports. The earlier Google DeepMind
+Cryptids Goldbach19.lean credits Teruhashisama with Gemini-neon
+assistance, following the 25-state baseline of Andrew Yao and Yijun
+Leng and the 21-state machine of Maxence Faldor and Moritz Firsching.
+Copyright (c) 2026 Google LLC. All rights reserved.
+Apache License, Version 2.0.
+https://github.com/google-deepmind/cryptids/blob/e525a72eafd243c034206e4a1ac2220f63661518/Cryptids/Goldbach19.lean
+
+Lean and Mathlib are separate dependencies under their respective licenses.

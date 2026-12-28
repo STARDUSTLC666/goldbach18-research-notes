@@ -1,0 +1,11 @@
+17 states, 34 transitions match Lean
+steps    head     p     q
+      58     4     3     3
+ 9779286    96    95     3
+11098090    90    89     9
+12157870    84    83    15
+12736318    80    79    19
+13027450    98    97     3
+First visits, t=0 is the first instruction
+A0=0 A1=26 B0=21 B1=77 C0=20 C1=18 D0=2 D1=1024 E0=11 E1=17 F0=75 F1=159 G0=60 G1=23 H0=81 H1=24 I0=25 I1=72 J0=8 J1=10 K0=1 K1=66 L0=74 L1=73 M0=22 M1=76 N0=67 N1=147 O0=3 O1=30 P0=7 P1=6 Q0=5 Q1=4
+17 distinct anchors, 136 incompatible pairs, maximum lookahead 6
