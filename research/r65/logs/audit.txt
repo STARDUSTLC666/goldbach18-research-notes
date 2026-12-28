@@ -1,0 +1,4 @@
+Fast rows 619 tables 45187 traces 4660 bits left 256 growth proofs 15 solid 256 alternating 0
+Mid rows 660 tables 48180 traces 4659 bits left 255 growth proofs 11 solid 254 alternating 1
+traces Counter({'early': 3556, 'stop': 3398, 'drift': 2365}) total 9319
+three-edit tables remaining after growth exclusions 0

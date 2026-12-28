@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>R65 · 两类增长轨道</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f5ef;color:#182d2b;font:16px/1.65 system-ui,sans-serif}main{width:min(100% - 32px,720px);margin:30px auto 48px}small{color:#366b61;font:700 13px monospace;letter-spacing:.14em}h1{margin:.25em 0 1em;font-size:clamp(23px,5.7vw,34px);line-height:1.3}
+nav,.flex,footer{display:flex;gap:9px;align-items:center;justify-content:space-between}button{flex:1;border-radius:9px;padding:11px 4px;border:1px solid #b5c7be;background:white;color:inherit;font:600 15px system-ui;cursor:pointer}button[aria-pressed=true],#next{background:#15584b;color:white;border-color:#15584b}button:disabled{opacity:.4;cursor:auto}section{background:white;border-radius:18px;margin-top:16px;padding:18px 14px;box-shadow:0 4px 20px #12362e0a}strong{font-size:17px}#time{font:600 20px monospace;color:#195b50}
+#window{display:flex;gap:2px;margin:1.5em 0 .55em;justify-content:center}#window i{font:600 clamp(13px,3.7vw,19px)/2.2 monospace;text-align:center;background:#eceee9;border-radius:3px;width:6%;color:#83978d}#window .one{color:#13493d;background:#dcece4}#window #head{background:#ffcd79;color:#3d2d0c;outline:2px solid #ab6000}input{width:100%;accent-color:#195b50;margin:16px 0}#act{color:#704300;font:14px/1.5 monospace;text-align:center}
+#band{font:600 clamp(14px,4vw,18px)/1.7 monospace;overflow-wrap:anywhere;color:#0f5143;margin:.5em 0 1em}#info{color:#435854}#choices{margin-top:10px}#formula{font:600 19px monospace;color:#03483d}footer{font-size:14px;color:#59706a}p{margin:.7em 0}h2{font-size:19px;margin-bottom:.4em}
+</style>
+<main>
+<small>TM18　/　R65　·　#9250</small>
+<h1>每次返回，纸带多写两格</h1>
+<nav><button id="zig">交替增长</button><button id="solid">连续增长</button></nav>
+<section><div class="flex"><strong id="state"></strong><span id="time"></span></div>
+<div id="window"></div><div id="act"></div>
+<input id="step" type="range" min="0" value="0" aria-label="运行步数">
+<div class="flex"><button id="back">退一步</button><button id="ahead">走一步</button><button id="next">下次返回</button></div>
+<div class="flex" id="choices"><button id="start">回到输入</button><button id="reset">回到首次命中</button></div>
+</section>
+<h2 id="round"></h2><div id="band"></div>
+<div id="formula"></div><p id="info"></p>
+<p>橙色格为读头位置。下方显示最近一次命中时从读头到最右侧 1 的整段纸带。每次返回，读头左边都是空白。</p>
+<footer>离线逐指令重放至第 20 轮。任意轮数的结论由 Lean 归纳证明。两个例子均从数对输入开始。</footer></main>
+<script>
+const by=id=>document.getElementById(id);
+const tables=[
+'--- 1RB 0LF 1RG 0LP 1LC 0LF 0RQ 1LH 0LJ 1LQ 0LR ??? 0RH 0LK 1RI 0LJ 1RH 1LP 1LJ 0LM 1LL 0RF 1LM 1RL 1LK 0RO 1RN 0RD 1RA 0RO 1LC 1LE 1RQ 0RM 0RJ',
+'--- 1RB 0LF 1RG 0LP 1LC 0LF 0RQ 1LH 0LJ 1LQ 1LR 0RF 0RH 0LK 1RI 0LJ 1RH 1LP 1LJ 1RP 1LL 1LF 1LM ??? 1LK 0RO 1RN 0RD 1RA 0RO 1LC 1LE 1RQ 0LL 0RO'
+].map(t=>t.split(' '));
+function simulate(k){
+ const a=tables[k], pattern=k?'11101111':'11110111';
+ const cells=new Set([...pattern].flatMap((c,i)=>c==='1'?[i]:[]));
+ const times=Array.from({length:21},(_,n)=>k?2*n*n+28*n+35:3*n*n+7*n+12);
+ const tape=[];let h=0,s='O';
+ for(let t=0;t<=times[20];t++){
+   const read=i=>Number(cells.has(h+i)),bit=read(0),act=a[2*(s.charCodeAt(0)-65)+bit];
+   const row=Array.from({length:15},(_,i)=>read(i-7));
+   const n=times.indexOf(t);
+   let band='';
+   if(n>=0){
+     band=Array.from({length:Math.max(...cells)-h+1},(_,i)=>read(i)).join('');
+     const goal=k?'010'+'1'.repeat(7+2*n)+'01111':'01'.repeat(n+1)+'11100111';
+     if(band!==goal||s!==(k?'O':'K')||Math.min(...cells)<h) throw Error('轨道检查失败');
+   }
+   tape.push({s,h,row,band,act,bit});
+   if(!/^[01][LR][A-R]$/.test(act))throw Error('遇到未指定动作');
+   if(act[0]==='1')cells.add(h);else cells.delete(h);
+   h+=act[1]==='R'?1:-1;s=act[2];
+ }
+ return {tape,times};
+}
+const examples=[simulate(0),simulate(1)];
+let k=0,t=0,n=-1;
+function show(i){
+ const {tape,times}=examples[k]; t=Math.max(0,Math.min(times[20],i));n=times.filter(x=>x<=t).length-1;
+ const {s,h,row,act,bit}=tape[t];
+ by('step').value=t;by('state').textContent='状态 '+s+'　位置 '+h;by('time').textContent='第 '+t+' 步';
+ by('window').innerHTML=row.map((v,j)=>'<i class="'+(v?'one':'')+'" '+(j===7?'id="head"':'')+'>'+v+'</i>').join('');
+ by('act').textContent=s+bit+' → 写 '+act[0]+'，向'+(act[1]==='L'?'左':'右')+'，进入 '+act[2];
+ by('round').textContent=n<0?'还未进入增长轨道':(n===0?'首次命中':'第 '+n+' 轮返回')+'　·　第 '+times[n]+' 步';
+ by('band').textContent=n<0?'下一次命中在第 '+times[0]+' 步':tape[times[n]].band;
+ by('back').disabled=t===0;by('ahead').disabled=by('next').disabled=t===times[20];
+}
+function choose(v){
+ k=v;by('zig').setAttribute('aria-pressed',!k);by('solid').setAttribute('aria-pressed',!!k);
+ by('step').max=examples[k].times[20];by('formula').textContent=k?'t(n) = 2n² + 28n + 35':'t(n) = 3n² + 7n + 12';
+ by('info').textContent=k?'fast 底表，从 C(2,3) 出发。第 35 步开始，连续的 1 每轮增加两个。':'mid 底表，从 C(3,2) 出发。第 12 步开始，每轮在固定后缀前增加一组 01。';
+ show(examples[k].times[0]);
+}
+by('zig').onclick=()=>choose(0);by('solid').onclick=()=>choose(1);
+by('step').oninput=e=>show(Number(e.target.value));
+by('next').onclick=()=>show(examples[k].times[Math.min(20,n+1)]);
+by('back').onclick=()=>show(t-1);by('ahead').onclick=()=>show(t+1);
+by('reset').onclick=()=>choose(k);by('start').onclick=()=>show(0);choose(0);
+</script></html>
