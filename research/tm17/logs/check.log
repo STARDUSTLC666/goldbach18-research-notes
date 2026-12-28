@@ -1,0 +1,104 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Frames68
+checking Sweep68
+checking Counter68
+'TM17.Up.passes' depends on axioms: [propext, Quot.sound]
+checking Induction68
+'TM17.Up.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Gates68
+'TM17.Up.Gate.exit' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Built68
+'TM17.Up.builtClassify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Up.primeSeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Up.compositeSeg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Up.units' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Up.stops' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Upward68
+'TM17.Up.upwardClassify' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Twelve68
+'TM17.Up.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Up.bothIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Up.combine' depends on axioms: [propext, Quot.sound]
+'TM17.Up.allPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Even68
+'TM17.Up.evenBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Up.evenLoop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Up.evenFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Up.bad' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Period68
+'TM17.Up.timed' depends on axioms: [propext, Quot.sound]
+'TM17.Up.firstReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Up.at33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Up.blankPeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Orbit68
+'TM17.Up.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Up.equalTimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Zero68
+'TM17.Boot12.conjugate' depends on axioms: [propext]
+'TM17.Boot12.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Boot12.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Boot12.halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Boot12.primePairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Boot12.evenCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Boot12.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Boot12.failSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Boot12.at33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Boot12.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Boot12.equalTimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Wheel68
+'TM17.Wheel.primePass' depends on axioms: [propext, Quot.sound]
+'TM17.Wheel.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.scan' depends on axioms: [propext, Quot.sound]
+checking Writeback68
+'TM17.Wheel.leftMiss' depends on axioms: [propext, Quot.sound]
+'TM17.Wheel.rightMiss' depends on axioms: [propext, Quot.sound]
+'TM17.Wheel.bothPass' depends on axioms: [propext, Quot.sound]
+checking Moves68
+'TM17.Wheel.promote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.leftDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.rightDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Unbounded68
+'TM17.Wheel.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.aperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Limit68
+'TM17.Wheel.decline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.maxWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.notSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.wrongStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Schedule68
+'TM17.Wheel.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.scheduled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.nonrepeating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.wrongOnBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.recurringErrors' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+replaying Frames68
+replaying Sweep68
+replaying Counter68
+replaying Induction68
+replaying Gates68
+replaying Built68
+replaying Upward68
+replaying Twelve68
+replaying Even68
+replaying Period68
+replaying Orbit68
+replaying Zero68
+replaying Wheel68
+replaying Writeback68
+replaying Moves68
+replaying Unbounded68
+replaying Limit68
+replaying Schedule68
+kernel replay complete

@@ -1,0 +1,6 @@
+Core12 V1 guarded exits n=2..48
+Core12 V2 guarded exits n=2..48
+Core13 guarded exits n=2..48
+Boot12 units 47, prime pairs 36, minimal periods 45, first repeat 33 and 59
+Wheel I0=1RF units 47, updates 2209, original window 529, wrong stop 1779, blank error 1283
+Wheel I0=1RN units 47, updates 2209, original window 529, wrong stop 1779, blank error 1283

@@ -1,0 +1,23 @@
+17-state Goldbach machine research notes
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+Apache License, Version 2.0. See LICENSE.
+
+Tape68.lean adapts the machine semantics and finite-tape interface from
+STARDUSTLC666, FastCoreSkeleton.lean (Apache-2.0). Changes include the
+TM17 namespace and reduced imports. This package does not use its
+descending trial-division proof.
+https://github.com/STARDUSTLC666/goldbach18-research-notes/tree/main/lean
+
+Original machine conventions and earlier Lean work are based on
+Google DeepMind Cryptids (Apache-2.0), including Goldbach19.lean
+by Teruhashisama, with Gemini-neon assistance.
+https://github.com/google-deepmind/cryptids/blob/e525a72eafd243c034206e4a1ac2220f63661518/Cryptids/Goldbach19.lean
+
+Core12_Upward V1 and V2 and Core13_Halt are the tables posted by
+WONDER662 in discussion 14508. The ascending-divider proof, wiring of
+Boot12 and the separate mod-six controllers here are new research work.
+No discussion transcripts or third-party proof files are bundled.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/14508
+
+Lean and Mathlib are separate dependencies under their respective licenses.
+Research, implementation and verification assisted by OpenAI Codex.
