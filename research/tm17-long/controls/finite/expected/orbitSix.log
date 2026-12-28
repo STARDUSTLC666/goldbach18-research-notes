@@ -1,0 +1,4 @@
+centers 120 pair histogram [(3, 60), (5, 180), (6, 240), (7, 300), (8, 660), (9, 900), (10, 1320), (11, 2040), (12, 1440)]
+distinct finite tests lower and upper bounds 10136332146422760 11101886711111160
+isomorphism classes 6 multiplicities [1, 1, 2, 5, 8, 9]
+labeled survivors 720 halt distribution [(18628517, 120), (18628805, 120), (18635251, 120), (18635465, 120), (18641697, 120), (18641911, 120)]

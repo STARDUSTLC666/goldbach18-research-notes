@@ -1,0 +1,5 @@
+1RK1RA_0LE0RB_0RJ1LC_0LQ1RD_0LG---_1LM0RF_1LG0LH_1LH1LI_0RA1RL_0LO1RK_0RD1RN_1RF0RL_0LG1RB_0RB0RN_1LO0LP_0LC1LP_1RC1RO
+p=2..16 q=2..16 all split positions for u>=2 and two exteriors
+[('left', 2160), ('right', 1020), ('success', 420)] steps 2940964
+blank steps 12..511 checked
+all prime pairs through 23, distribution of skips [(0, 42), (1, 25), (2, 14)]

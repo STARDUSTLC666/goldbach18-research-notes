@@ -7,6 +7,17 @@
 
 ---
 
+## [17 态空带搜索　六张表的限时反证](research/tm17-long/README.md)
+
+按[新题 #15484](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484)验证。研究仍在继续，尚未构造出合规机器。
+
+* [Long17 的完整空带轨迹](research/tm17-long/src/LongInputs.lean) 最后一个标准入口是第 13,116,124 步的 (89,9)，未到达 98 的首个分解 79+19。它在第 18,641,697 步停机。[Lean 反证](research/tm17-long/src/LongRefuted.lean) 还证明了步数界内不存在反例，因而这张表不满足正式要求。
+* [通用下界](research/tm17-long/src/LongCutoff.lean) 证明任何合规机器至少能执行 18,666,048 步。[六个代表及其状态改名](research/tm17-long/src/FamilyIndex.lean) 均已由 Lean 排除。邻域枚举和改名类计数见[独立计算](research/tm17-long/controls/README.md)。
+* [新的充分条件](research/tm17-long/src/Right17.lean) 允许不同纸带表示同一数对，只在有机会到达的搜索入口上要求正确行为。另有 [Gap17](research/tm17-long/variants/Gap.md) 的两段右数试除和 [Sparse17](research/tm17-long/variants/Sparse.md) 的五标记编码。
+
+---
+
+
 ## [17 态空带搜索新规](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach17-blank-search)与两种控制方案
 
 2026 年 12 月 28 日复核时，旧 17 态严格行为题已存档。新题只考察状态 0 的空带运行。除停机等价外，若走 t 步停机，还须给出不超过 2t+4 的偶数反例。以下为阶段性结果，均未解决新题。

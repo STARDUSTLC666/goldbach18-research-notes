@@ -1,0 +1,33 @@
+Long17 controller search and two-cell obstruction
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The 17-state trial module in the finite programs adapts the descending
+trial-division table by skayla2007 with OpenAI Codex. The source used
+here is TmGoldbach18BlankHalt.lean at revision
+72da4dbca55f66fa6244700cfb5bf848726a9e13 of the Apache-2.0 project
+CGandGameEngineLearner/goldbach-proofs.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/lean/Conjectures/Goldbach/TmGoldbach18BlankHalt.lean
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/LICENSE
+
+The finite programs use a new controller, enumerate modifications of
+its transitions, count overlapping neighborhoods, and replay selected
+trajectories. The 17-state machine fails on right composites. The
+standalone LastTwo17.lean file proves a locality condition without
+using this particular transition table. Research and implementation
+were assisted by OpenAI Codex.
+
+Earlier work cited by the accepted submission includes
+skayla2007/goldbach-18-blank-halt, revision
+c5627fe6946be89b01ee2d66e1cf713eb698d798.
+https://github.com/skayla2007/goldbach-18-blank-halt/blob/c5627fe6946be89b01ee2d66e1cf713eb698d798/THIRD_PARTY_NOTICES.md
+
+The earlier Google DeepMind Cryptids Goldbach19.lean credits
+Teruhashisama with Gemini-neon assistance following the 25-state
+baseline of Andrew Yao and Yijun Leng and the 21-state machine of
+Maxence Faldor and Moritz Firsching.
+Copyright (c) 2026 Google LLC. All rights reserved.
+Apache License, Version 2.0.
+https://github.com/google-deepmind/cryptids/blob/e525a72eafd243c034206e4a1ac2220f63661518/Cryptids/Goldbach19.lean
+
+Lean, Python, and each compiler are separate dependencies.

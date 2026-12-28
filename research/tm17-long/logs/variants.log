@@ -1,0 +1,126 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+checking SplitBase
+checking SplitView
+checking SplitTrial
+checking SplitJoin
+checking LongBase
+checking LongFront
+checking LongMoves
+checking LongTape
+checking GapBase
+checking GapEntry
+checking GapDown
+checking GapReset
+checking GapSkip
+checking GapOrbit
+checking GapLive
+checking Sparse
+checking SparseShift
+checking SparseTrap
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+'TM17.Long.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Long.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Long.primeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LongBase
+'TM17.Long.bootAnyZ' depends on axioms: [propext]
+'TM17.Long.leftTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Long.rightEntry' depends on axioms: [propext, Quot.sound]
+'TM17.Long.exitZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Long.assemble' depends on axioms: [propext, Quot.sound]
+'TM17.Long.pack' depends on axioms: [propext, Quot.sound]
+replaying LongFront
+'TM17.Long.reset' depends on axioms: [propext, Quot.sound]
+'TM17.Long.doubleZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Long.slide' depends on axioms: [propext, Quot.sound]
+'TM17.Long.leftReturn' depends on axioms: [propext, Quot.sound]
+'TM17.Long.leftZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Long.rightReturn' depends on axioms: [propext, Quot.sound]
+'TM17.Long.rightZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Long.leftPairZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LongMoves
+'TM17.Long.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Long.viewCarry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Long.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Long.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Long.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Long.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Long.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Long.wrongAtReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LongTape
+'TM17.Gap.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.primeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GapBase
+'TM17.Gap.scan' depends on axioms: [propext, Quot.sound]
+'TM17.Gap.lead' depends on axioms: [propext, Quot.sound]
+'TM17.Gap.rightEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GapEntry
+'TM17.Gap.retreat' depends on axioms: [propext, Quot.sound]
+'TM17.Gap.leftFail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.rightFail' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GapDown
+'TM17.Gap.pack' depends on axioms: [propext, Quot.sound]
+'TM17.Gap.joinZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.bumpZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.bump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GapReset
+'TM17.Gap.onward' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.nextRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.correctMerge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.secondSkip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.smallWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GapSkip
+'TM17.Gap.decline' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.bumpAny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.joinAny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GapOrbit
+'TM17.Gap.another' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.allPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap.blankPath' depends on axioms: [propext, Quot.sound]
+'TM17.Gap.blankLive' depends on axioms: [propext, Quot.sound]
+'TM17.Gap.blankNeverRepeats' depends on axioms: [propext, Quot.sound]
+replaying GapLive
+'TM17.Sparse.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.unitStop' depends on axioms: [propext]
+replaying Sparse
+'TM17.Sparse.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.rightJoin' depends on axioms: [propext, Quot.sound]
+'TM17.Sparse.afterRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SparseShift
+'TM17.Sparse.forcedStarts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.blankForever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Sparse.rightForever' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SparseTrap
+kernel replay complete

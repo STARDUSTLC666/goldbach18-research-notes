@@ -1,0 +1,10 @@
+17 Lean rows checked against Long17.py
+p=1..24 q=2..24 [('boundary', 23), ('left', 322), ('right', 126), ('success', 81)] moves 1159497
+Test 2 2 success 44
+Test 3 9 right 423
+Test 4 8 left 51
+Test 89 9 right 407275
+Blocked 2 8 terminal gap 10 time 210
+Blocked 3 25 terminal gap 27 time 14771
+Blocked 5 91 terminal gap 94 time 613233
+Blocked 7 115 terminal gap 119 time 1772847

@@ -1,0 +1,5 @@
+k=1..16, p,q at their exact lower bounds through 7, four exterior pairs
+[('composite', 2016), ('one', 256), ('prime', 1008)] moves 1667728
+79 17 2 prime 203
+67 29 4 composite 251
+89 11 1 one 5
