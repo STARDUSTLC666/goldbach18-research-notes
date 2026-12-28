@@ -1,0 +1,7 @@
+One certificates 4 nodes 229 inputs [((2, 3), 1), ((3, 2), 3)]
+  covered rows 6 new removals 0 remaining 0
+Fast certificates 20 nodes 1604 inputs [((2, 3), 16), ((3, 2), 4)]
+  covered rows 104 new removals 2122 remaining 6940762
+Mid certificates 95 nodes 6033 inputs [((2, 3), 11), ((3, 2), 84)]
+  covered rows 408 new removals 2450 remaining 7152937
+Newly excluded 4572 remaining 14093699 excluded 4160447728

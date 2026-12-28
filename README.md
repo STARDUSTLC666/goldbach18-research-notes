@@ -1,9 +1,25 @@
 # Goldbach 18-State Turing Machine Research Notes (`L-goldbach-tm-goldbach18-behavior-challenge`)
 
 > **范围声明 / Scope Disclaimer**
-> 本仓库为 [CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) 开放挑战 `L-goldbach-tm-goldbach18-behavior-challenge`（[Discussion #9250](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/9250)）的**阶段性公开研究笔记、Lean 4.36.0 形式化组件与精确障碍图谱**。
-> - **18 态主挑战仍开放**：尚未找到同时满足 `pairRules + boundary + halt + boot` 全部条件的 18 态图灵机；本仓库**不申请**平台验收或积分。
-> - **不构成一般 18 态无解性证明**：所有否定结果均严格标注其适用核/自由格/步数边界（区分精确 CDCL `UNSAT` / `T = ∞` 证明与限时搜索）。
+> 本仓库为 [CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) 研究题 `L-goldbach-tm-goldbach18-behavior-challenge`（[Discussion #9250](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/9250)）的**阶段性公开研究笔记、Lean 4.36.0 形式化组件与精确障碍图谱**。
+> - **研究进度**　尚未找到同时满足 `pairRules + boundary + halt + boot` 全部条件的 18 态图灵机；本仓库**不申请**平台验收或积分。
+> - 所有排除结论均有明确的范围。历史各轮所述的任务状态和筛后计数以当时为准。
+
+---
+
+## [R68　保持局部回写或逐条指令时的压缩下界](research/r68/README.md)
+
+* [R44 的 31 项接线与三格回写](research/r68/control.md)一旦保留，单要求 `C(1,6)` 最终在任意纸带上停止也至少要 18 态。达到这项弱条件的表满足全部数对更新，但单位停机带在 −2 处多了一个 1。
+* [逐条指令都相容的状态合并](research/r68/new/FoldLimit68.lean)无法将 R57 压到 17 态。R56 奇偶筛却恰可压到 [14 态](research/r68/Fold68.md)，已证明所有输入的失败条件。
+
+## [R67　以有限图证明无限运行](research/r67/README.md)
+
+* [119 份证书的检查与计数](research/r67/new/Result67.lean)从 R66 的剩余集合中再排除 4,572 张。固定入口 O 的三族筛后还有 14,093,699 张。对 one 的六个特例得到第二种证明，未重复计入。
+* [检查器可靠性](research/r67/new/Sound67.lean)和[独立 Python 复核](research/r67/Audit67.py)均公开。图中允许存在非确定分支，检查每种可能读数都能继续运行。
+
+## [R18–R55 图灵机源码索引和历史复验](research/history/README.md)
+
+* 索引可按指定 R 起态机、#9250 行为构造或单个模块选取依赖。2,962 个 Lean 文件保留历史版本及上游归属。打包复核了全部文件摘要与依赖，并重建和重放了 `Base`、`UnitExit` 两个样例。
 
 ---
 

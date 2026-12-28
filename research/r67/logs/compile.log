@@ -1,0 +1,61 @@
+OK Logic67
+'Goldbach18.Logic67.advance' depends on axioms: [propext]
+'Goldbach18.Logic67.walk' depends on axioms: [propext]
+'Goldbach18.Logic67.rejectFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Logic67.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Check67
+OK Sound67
+'Goldbach18.Check67.has_sound' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Check67.path_sound' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Check67.begin_sound' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Check67.align_sound' depends on axioms: [propext]
+'Goldbach18.Check67.right_sound' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Check67.left_sound' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Check67.closed' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Check67.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Check67.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Hits67
+'Goldbach18.Hits67.absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK One0Graph67
+'Goldbach18.Check67.one0Ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Fast0Graph67
+'Goldbach18.Check67.fast0Ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Mid0Graph67
+'Goldbach18.Check67.mid0Ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Mid1Graph67
+'Goldbach18.Check67.mid1Ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Mid2Graph67
+'Goldbach18.Check67.mid2Ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Mid3Graph67
+'Goldbach18.Check67.mid3Ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK OneHit67
+'Goldbach18.Hits67.one67Checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.one67Masks' depends on axioms: [propext]
+'Goldbach18.Hits67.one67Reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.one67Keys' depends on axioms: [propext]
+'Goldbach18.Hits67.one67Full' depends on axioms: [propext]
+OK FastHit67
+'Goldbach18.Hits67.fast67Checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.fast67Masks' depends on axioms: [propext]
+'Goldbach18.Hits67.fast67Reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.fast67In' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.fast67Count' depends on axioms: [propext]
+OK MidHit67
+'Goldbach18.Hits67.mid67Checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.mid67Masks' depends on axioms: [propext]
+'Goldbach18.Hits67.mid67Reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.mid67In' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.mid67Count' depends on axioms: [propext]
+OK Subtract67
+'Goldbach18.Hits67.allBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.deduct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.subtract' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Result67
+'Goldbach18.Hits67.singleSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.added' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Hits67.result' depends on axioms: [propext, Classical.choice, Quot.sound]

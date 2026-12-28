@@ -1,0 +1,58 @@
+OK Core44
+'Goldbach18.Clean44.Core.prime' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Clean44.Core.compositeDivisor' depends on axioms: [propext, Quot.sound]
+OK Ports44
+'Goldbach18.Clean44.Ports.across' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Clean44.Ports.miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Clean44.Ports.hit' depends on axioms: [propext, Quot.sound]
+OK Shift44
+'Goldbach18.Clean44.Shift.ordinary' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Clean44.Shift.temporary' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Clean44.Shift.combined' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Clean44.Shift.updates' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Tables44
+'Goldbach18.Clean44.rules17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Clean44.rules18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Clean44.rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Route68
+'Goldbach18.Route68.distinct' depends on axioms: [propext, Quot.sound]
+OK Control68
+'Goldbach18.Route68.original' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Route68.shiftLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Route68.loopB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Route68.driftN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Route68.follows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Route68.outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Route68.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Route68.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Sharp68
+'Goldbach18.Route68.rules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Route68.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Route68.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Fold68
+'Goldbach18.Fold68.step_map' does not depend on any axioms
+'Goldbach18.Fold68.run_map' does not depend on any axioms
+'Goldbach18.Fold68.reflect' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Fold68.matchesTable' depends on axioms: [propext]
+OK FoldResult68
+'Goldbach18.Fold68.sync' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Fold68.launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Fold68.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Fold68.halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Fold68.primes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Fold68.exactDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Fold68.failures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Fold68.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FoldOrbit68
+'Goldbach18.Fold68.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Fold68.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Fold68.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Fold68.badVisits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Fold68.partialSolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FoldLimit68
+'Goldbach18.Fold68.similar_of_equal' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Fold68.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Fold68.limit57' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Fold68.limit14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Fold68.minimumParity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Fold68.sharpParity' depends on axioms: [propext, Classical.choice, Quot.sound]

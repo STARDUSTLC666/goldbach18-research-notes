@@ -1,0 +1,5 @@
+role inequalities 134 from actions + 2 from local test
+three-cell test 69 {'halt': 1, 'hit': 2, 'outside': 65, 'repeat': 1} ['1RB', '1RN']
+C(1,6) 1RB repeats t=1,3
+C(1,6) 1RN reaches N at t=907, head 11 rightmost one 10
+Sharp68 finite sample: 169 updates, 13 unit stops with extra 1 at -2

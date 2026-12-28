@@ -1,0 +1,12 @@
+Hits67
+One0Graph67
+Fast0Graph67
+Mid0Graph67
+Mid1Graph67
+Mid2Graph67
+Mid3Graph67
+OneHit67
+FastHit67
+MidHit67
+Subtract67
+Result67

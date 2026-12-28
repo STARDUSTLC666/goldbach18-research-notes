@@ -1,0 +1,14 @@
+32 boot; 100 unit inputs; 3969 pairs
+first disagreements [(2, 9), (3, 9), (5, 9), (7, 9), (9, 2), (9, 3)] total 700
+blank 376 (9, 3)
+blank 802 (15, 3)
+blank 1372 (21, 3)
+blank 2086 (27, 3)
+blank 2944 (33, 3)
+blank 3946 (39, 3)
+blank 5092 (45, 3)
+blank 6382 (51, 3)
+blank 7816 (57, 3)
+blank 9394 (63, 3)
+blank 11116 (69, 3)
+blank 12982 (75, 3)
