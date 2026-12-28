@@ -1,0 +1,317 @@
+OK FlowPrefix62
+'New18.Room.Flow62.sample_ok' depends on axioms: [propext, Quot.sound]
+'New18.Room.Flow62.witness0' depends on axioms: [propext]
+'New18.Room.Flow62.witness61' depends on axioms: [propext]
+'New18.Room.Flow62.witnessMid' depends on axioms: [propext]
+'New18.Room.Flow62.witnessLate' depends on axioms: [propext]
+OK FlowOffsets62
+'New18.Room.Flow62.choose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.agreeOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowWitness62
+'New18.Room.Flow62.late' depends on axioms: [propext]
+'New18.Room.Flow62.mismatch' depends on axioms: [propext]
+OK FlowCover62
+'New18.Room.Flow62.must' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.recognizesFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowTree62
+'New18.Room.Flow62.follows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.adaptive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.adaptiveFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowHalf62
+'New18.Room.Flow62.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.sampled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.future' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.once' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowLogic62
+'New18.Room.Flow62.allClear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowDevice62
+'New18.Room.Flow62.read32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.accurate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.halfRate' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowSparse62
+'New18.Room.Flow62.Sparse.late' depends on axioms: [propext]
+'New18.Room.Flow62.Sparse.agreeOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.Sparse.choose' depends on axioms: [propext, Quot.sound]
+OK FlowSharp62
+'New18.Room.Flow62.Sparse.must' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.Sparse.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.Sparse.recognizesFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.Sparse.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowPhase62
+'New18.Room.Flow62.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow62.uniformStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowAudit62
+New18.Room.Flow62.sample_ok   declarations=1943   monitored=[]   tick=0
+New18.Room.Flow62.witness0   declarations=694   monitored=[]   tick=0
+New18.Room.Flow62.witness61   declarations=694   monitored=[]   tick=0
+New18.Room.Flow62.witnessMid   declarations=691   monitored=[]   tick=0
+New18.Room.Flow62.witnessLate   declarations=691   monitored=[]   tick=0
+New18.Room.Flow62.first_rise   declarations=1501   monitored=[]   tick=0
+New18.Room.Flow62.odd_after   declarations=2020   monitored=[]   tick=0
+New18.Room.Flow62.choose   declarations=4496   monitored=[]   tick=0
+New18.Room.Flow62.agreeOn   declarations=4499   monitored=[]   tick=0
+New18.Room.Flow62.late   declarations=695   monitored=[]   tick=0
+New18.Room.Flow62.mismatch   declarations=666   monitored=[]   tick=0
+New18.Room.Flow62.must   declarations=5020   monitored=[]   tick=0
+New18.Room.Flow62.packed   declarations=2005   monitored=[]   tick=0
+New18.Room.Flow62.fourCount   declarations=2325   monitored=[]   tick=0
+New18.Room.Flow62.lower   declarations=5486   monitored=[]   tick=0
+New18.Room.Flow62.recognizesFour   declarations=4862   monitored=[]   tick=0
+New18.Room.Flow62.optimal   declarations=5512   monitored=[]   tick=0
+New18.Room.Flow62.within   declarations=2094   monitored=[]   tick=0
+New18.Room.Flow62.follows   declarations=1884   monitored=[]   tick=0
+New18.Room.Flow62.certificate   declarations=1953   monitored=[]   tick=0
+New18.Room.Flow62.adaptive   declarations=5521   monitored=[]   tick=0
+New18.Room.Flow62.adaptiveFour   declarations=5547   monitored=[]   tick=0
+New18.Room.Flow62.parity   declarations=1563   monitored=[]   tick=0
+New18.Room.Flow62.prev   declarations=2012   monitored=[]   tick=0
+New18.Room.Flow62.half   declarations=4509   monitored=[]   tick=0
+New18.Room.Flow62.sampled   declarations=4521   monitored=[]   tick=0
+New18.Room.Flow62.future   declarations=4525   monitored=[]   tick=0
+New18.Room.Flow62.once   declarations=6715   monitored=[]   tick=0
+New18.Room.Flow62.allClear   declarations=6732   monitored=[]   tick=0
+New18.Room.Flow62.reference   declarations=1495   monitored=[]   tick=0
+New18.Room.Flow62.separate   declarations=1925   monitored=[]   tick=0
+New18.Room.Flow62.minimal   declarations=3053   monitored=[]   tick=0
+New18.Room.Flow62.small   declarations=1412   monitored=[]   tick=0
+New18.Room.Flow62.update   declarations=1438   monitored=[]   tick=0
+New18.Room.Flow62.zero   declarations=1438   monitored=[]   tick=0
+New18.Room.Flow62.bound   declarations=1544   monitored=[]   tick=0
+New18.Room.Flow62.below   declarations=1963   monitored=[]   tick=0
+New18.Room.Flow62.first   declarations=1979   monitored=[]   tick=0
+New18.Room.Flow62.backStep   declarations=1596   monitored=[]   tick=0
+New18.Room.Flow62.prefixLength   declarations=2022   monitored=[]   tick=0
+New18.Room.Flow62.read32   declarations=2028   monitored=[]   tick=0
+New18.Room.Flow62.accurate   declarations=2044   monitored=[]   tick=0
+New18.Room.Flow62.halfRate   declarations=6800   monitored=[]   tick=0
+New18.Room.Flow62.Sparse.witness0   declarations=694   monitored=[]   tick=0
+New18.Room.Flow62.Sparse.witness31   declarations=694   monitored=[]   tick=0
+New18.Room.Flow62.Sparse.witnessMid   declarations=691   monitored=[]   tick=0
+New18.Room.Flow62.Sparse.witnessLate   declarations=691   monitored=[]   tick=0
+New18.Room.Flow62.Sparse.mismatch   declarations=666   monitored=[]   tick=0
+New18.Room.Flow62.Sparse.late   declarations=695   monitored=[]   tick=0
+New18.Room.Flow62.Sparse.agreeOn   declarations=4535   monitored=[]   tick=0
+New18.Room.Flow62.Sparse.choose   declarations=2099   monitored=[]   tick=0
+New18.Room.Flow62.Sparse.must   declarations=5056   monitored=[]   tick=0
+New18.Room.Flow62.Sparse.packed   declarations=2005   monitored=[]   tick=0
+New18.Room.Flow62.Sparse.fourCount   declarations=2325   monitored=[]   tick=0
+New18.Room.Flow62.Sparse.lower   declarations=5521   monitored=[]   tick=0
+New18.Room.Flow62.Sparse.recognizesFour   declarations=2572   monitored=[]   tick=0
+New18.Room.Flow62.Sparse.optimal   declarations=5535   monitored=[]   tick=0
+New18.Room.Flow62.recover   declarations=4526   monitored=[]   tick=0
+New18.Room.Flow62.identify   declarations=6791   monitored=[]   tick=0
+New18.Room.Flow62.delay   declarations=2284   monitored=[]   tick=0
+New18.Room.Flow62.uniformStart   declarations=6807   monitored=[]   tick=0
+New18.Room.Flow39.hit   declarations=6183   monitored=[New18.GB,
+ New18.Represents,
+ New18.FirstBad,
+ New18.Tick.schedule,
+ New18.Tick.at_bad,
+ New18.Ordinary,
+ New18.ordinary_checked,
+ Nat.Prime,
+ New18.Orbit.Winning,
+ New18.Head.block,
+ New18.Tick.layer,
+ New18.Tick.scan,
+ New18.Tick.Prior,
+ New18.Tick.turn,
+ New18.Tick.layer_exact]   tick=131
+New18.full_equivalence   declarations=2399   monitored=[New18.GB,
+ New18.Represents,
+ New18.FirstBad,
+ New18.full_equivalence,
+ New18.actual_equivalence,
+ New18.Ordinary,
+ New18.ordinary_checked,
+ Nat.Prime]   tick=0
+'New18.Room.Flow62.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedLock62
+'Goldbach18.Seed62.Lock.sync' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.Lock.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedBand62
+'Goldbach18.Seed62.middle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.band' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedFront62
+'Goldbach18.Seed62.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.present' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.active' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.merged' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.once' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedSplice62
+'Goldbach18.Seed62.replay' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Seed62.reuse' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Seed62.local_merge' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Seed62.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedSense62
+'Goldbach18.Seed62.onlyOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.frequent' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedCycle62
+'Goldbach18.Seed62.farther' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.alternate' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedRibbon62
+'Goldbach18.Seed62.Straight.visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.Straight.walk' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Seed62.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedBound62
+'Goldbach18.Seed62.forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.cycleOnly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.strongCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedAdjacent62
+'Goldbach18.Seed62.twins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.controller' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedDelay62
+'Goldbach18.Seed62.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed62.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootWipe62
+'Goldbach18.Port56.Wipe62.blanked' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Port56.Wipe62.restored' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Port56.Wipe62.timed' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Port56.Wipe62.works' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootExact62
+'Goldbach18.Port56.Wipe62.boots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Wipe62.unitAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Wipe62.halts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Wipe62.pair_yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Wipe62.maxWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Wipe62.noSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Wipe62.sync' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Wipe62.wrong25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Wipe62.sameEndpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootOrbit62
+'Goldbach18.Port56.Wipe62.fromBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Wipe62.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Wipe62.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Wipe62.onOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootClock62
+'Goldbach18.Port56.Wipe62.levels' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Wipe62.timedTrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootTrace62
+'Goldbach18.Port56.Wipe62.sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Wipe62.absolute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Wipe62.falseFamily' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Change62
+'Goldbach18.Change62.five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.hundred' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Bounds62
+'Goldbach18.Change62.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.mismatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Check62
+'Goldbach18.Change62.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Cards62
+'Goldbach18.Change62.Book.restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DriftCore62
+'Goldbach18.Drift62.forever' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Drift62.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Drift62
+'Goldbach18.Drift62.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift62.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DriftEleven62
+'Goldbach18.Drift62.l0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift62.l1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift62.m0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift62.m1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift62.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Extend62
+'Goldbach18.Extend62.expand' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Extend62.start32' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Extend62.start46' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Extend62.orbit' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Extend62.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FactorBase62
+'Goldbach18.Change62.constrain' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FactorFast62
+'Goldbach18.Change62.fastLChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.fastLExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.fastMChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.fastMExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FactorMid62
+'Goldbach18.Change62.midLChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.midLExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.midMChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.midMExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Factor62
+'Goldbach18.Change62.allow' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Single62
+'Goldbach18.Change62.singleOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.singleList_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Fast62
+'Goldbach18.Change62.fastOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.fastList_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Mid62
+'Goldbach18.Change62.midOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.midList_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Pump62
+'Goldbach18.Change62.sealedSpace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.noPump' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Triples62
+'Goldbach18.Change62.remain' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Cycles62
+'Goldbach18.Change62.alternatives' depends on axioms: [propext, Quot.sound]
+OK FastRows62
+'Goldbach18.Change62.fastAudit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.fastRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK MidRows62
+'Goldbach18.Change62.midAudit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.midRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Eliminate62
+'Goldbach18.Change62.noGK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.noLM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.exhausted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Change62.allTables' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FourDefs62
+'Goldbach18.Four62.apart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK CountFour62
+'Goldbach18.Four62.boxSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.inject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.per' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK CheckFour62
+'Goldbach18.Four62.stays' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.leftCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FourOne62
+'Goldbach18.Four62.oneCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.oneExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.oneCount' depends on axioms: [propext]
+OK FourFast62
+'Goldbach18.Four62.fastCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.fastExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.fastCount' depends on axioms: [propext]
+OK FourMid62
+'Goldbach18.Four62.midCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.midExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.midCount' depends on axioms: [propext]
+OK Whole62
+'Goldbach18.Four62.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.expanded' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Necessary62
+'Goldbach18.Four62.originals' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Four62.shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Coupled62
+'Goldbach18.Four62.applyCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.account' depends on axioms: [propext]
+'Goldbach18.Four62.cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.jointLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Four62.combined' depends on axioms: [propext, Classical.choice, Quot.sound]

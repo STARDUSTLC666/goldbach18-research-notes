@@ -1,0 +1,13 @@
+Single left/right/linked 62 69 40 pairs 4
+Fast left/right/linked 61 68 40 pairs 20
+  factors 62 69 rows 85 dead 85 rest 0
+Mid left/right/linked 61 68 40 pairs 20
+  factors 66 65 rows 111 dead 96 rest 15
+Counter({'meet': 501, 'stop': 454}) total 955
+OK. Run ExtendVerify62.py for the two expanding traces.
+  four Single [42, 23, 44, 25] 1062600
+  four Fast [44, 26, 46, 26] 1368224
+  four Mid [47, 26, 46, 26] 1461512
+Counter({'meet': 262, 'stop': 187}) total 449
+product 207633328 joint reduction 175716
+upper 207457612 excluded at least 3967083815

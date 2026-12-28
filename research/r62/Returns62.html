@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>最后 15 张表 · R62</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#173a39;font:16px/1.6 system-ui,sans-serif}
+main{max-width:700px;padding:24px 14px 36px;margin:auto}header{display:flex;justify-content:space-between;align-items:center;font:600 12px monospace;letter-spacing:.06em;color:#53736e}
+h1{font-size:clamp(24px,6.3vw,36px);letter-spacing:-.03em;margin:16px 0 6px;line-height:1.3}p{margin:6px 0 18px}section{background:white;border:1px solid #d7dfd8;border-radius:16px;padding:14px;margin:12px 0;box-shadow:0 2px 6px #24414408}
+small,.minor{font-size:13px;color:#506562}label{display:block;font-size:13px;margin:2px 0 7px;font-weight:650}
+select,button{font-size:15px;border:1px solid #baccc5;border-radius:10px;min-height:44px;color:inherit;background:white;padding:7px}
+select{width:100%;font-family:ui-monospace,monospace}button{cursor:pointer;flex:1}button:disabled{color:#83948d;background:#f2f4f4}button:hover:enabled{border-color:#137664}button:active:enabled{transform:translateY(1px)}
+nav{display:flex;gap:7px;margin-top:9px}
+#go{background:#106557;color:white}#go:disabled{opacity:.58}
+#deck{background:#123c3b;color:#fff;padding:16px 9px 12px;margin-top:14px;border-radius:12px}
+#stats{display:flex;justify-content:space-around;gap:6px;font-size:13px;color:#c0d8d3}b{font-size:20px;font-family:ui-monospace,monospace;color:white;display:block}#tape{display:grid;grid-template-columns:repeat(17,1fr);gap:2px;margin:22px 0 11px}
+.cell{text-align:center;font:clamp(12px,3.2vw,17px) ui-monospace,monospace;background:#26504e;color:#c0d8d3;border-radius:4px;line-height:2.2;position:relative}
+.one{color:#10332e;background:#a2e4ca}.focus{color:#133b34;background:#fac25a}.focus:before{content:"▼";position:absolute;top:-13px;left:0;width:100%;color:#fac25a;font-size:11px;line-height:1}
+.tick:after{content:attr(data-pos);position:absolute;left:-15px;right:-15px;bottom:-16px;font-size:10px;color:#cfdbd5;line-height:1}
+#next{margin:25px 0 0;font-size:13px;text-align:center;color:#c0d8d3}
+input{width:100%;accent-color:#106557;margin:12px 0 0;min-height:24px}
+#tag{font:700 13px system-ui;color:#0b6253;min-height:18px;display:block;margin:4px 0}
+h2{font-size:18px;margin:0 0 6px}.formula{font:600 15px ui-monospace,monospace;color:#95481e;background:#fff4e3;padding:12px;border-radius:8px}
+details{margin-top:10px}pre{font-size:14px;background:#f3f5f1;padding:8px;white-space:pre-wrap}summary{cursor:pointer;font-weight:600}
+@media(max-width:380px){main{padding:16px 8px}section{padding:9px}button{font-size:13px}#deck{padding:14px 6px}#stats{font-size:12px}select{font-size:13px}}
+</style>
+<main>
+<header><span>TM18　/　R62</span><span>精确停机 · #9250</span></header>
+<h1>最后 15 张表为何不能停机</h1>
+<p class="minor">第三张底表 · 入口 O · 同一行依次给出 L0、M0、R0 的动作。任选一张，比较相邻两轮的纸带。</p>
+<section>
+<label for="which">选择接线</label><select id="which"></select>
+<div id="deck"><div id="stats"></div><div id="tape"></div><div id="next"></div></div>
+<input type="range" min="0" value="0" id="line" aria-label="微步">
+<div id="tag" aria-live="polite"></div>
+<nav><button id="start">初始</button><button id="back">退一步</button><button id="go">播放</button><button id="step">进一步</button></nav>
+<nav><button id="prev">上一轮</button><button id="later">下一轮</button></nav>
+</section>
+<section><h2 id="name"></h2><p id="formula" class="formula"></p><p id="why"></p>
+<p>这两个输入的参数和都是 7。按挑战的数对更新和精确停机规则，机器最终必须停机。这里的递推能永远继续，因而给出矛盾。</p>
+<details><summary>转移表与读法</summary><pre id="table"></pre>
+<small>动作的三位依次是写入值、移动方向和下一个状态。横线表示未定义。图中显示以读头为中心的 17 格，读头下方是绝对坐标，初始为 0。超出窗口的 1 会保留。</small></details>
+</section>
+<small>本页离线模拟前 13 个返回点。无限递推的证明见 Extend62、Cycles62 和 Pump62。这里只讨论 R61 搜索空间中最后的 15 张表，指定原机及全部 18 态机的问题仍开放。</small>
+</main>
+<script>
+'use strict';
+const cases=[[22,23,32,70,0],[22,23,46,64,0],[23,23,32,16,5],[23,23,46,15,3],
+[23,23,50,15,3],[23,43,32,18,5],[23,43,46,17,3],[23,43,50,17,5],[23,45,32,12,5],
+[23,45,46,13,3],[47,23,32,16,7],[47,23,46,15,5],[47,23,48,33,1],[47,23,50,15,3],[58,23,50,15,3]];
+const base='--- 1RB 0LF 1RG 0LP 1LC 0LF 0RQ 1LH 0LJ 1LQ 0LR 0RO 0RH 0LK 1RI 0LJ 1RH 1LP 1LJ 1RP 1LL xxx 1LM xxx 1LK 0RO 1RN 0RD 1RA 0RO 1LC 1LE 1RQ xxx 0RJ'.split(' ');
+const $=id=>document.getElementById(id);
+const code=n=>String((n-1)%2)+'LR'[Math.floor((n-1)/2)%2]+String.fromCharCode(65+Math.floor((n-1)/4));
+const pick=$('which');
+cases.forEach((u,i)=>pick.add(new Option(String(i+1).padStart(2,'0')+'　'+u.slice(0,3).map(code).join(' / ')+'　'+(i<2?'扩张':i===12?'右移':'左移'),i)));
+let frames=[],marks=[],t=0,timer=null,input='';
+function pause(){clearInterval(timer);timer=null;$('go').textContent='播放'}
+function prepare(index){
+ pause();
+ const [a,b,c,T,k]=cases[index], M=base.slice(), grow=!k;
+ M[22]=code(a);M[24]=code(b);M[34]=code(c);
+ frames=[];marks=Array.from({length:13},(_,n)=>T+(grow?2*n*n+24*n:n*k));
+ let h=0,s='O',p=grow?2:5,X=new Set(Array.from({length:10},(_,i)=>i).filter(x=>x!==p+1));
+ input=grow?'C(2,5)':'C(5,2)';
+ for(let j=0;j<=marks[12];j++){
+   const d=M[2*(s.charCodeAt(0)-65)+Number(X.has(h))];
+   frames.push({h,s,d,ones:new Set(X)});
+   if(!/^[01][LR][A-R]$/.test(d))throw Error('缺少动作');
+   if(d[0]==='1')X.add(h);else X.delete(h);
+   h+=d[1]==='R'?1:-1;s=d[2];
+ }
+ $('line').max=frames.length-1;
+ $('name').textContent=grow?'扩张 · 每轮多两个 1':'局部返回 · 每轮向'+(index===12?'右':'左')+'移动一格';
+ $('formula').textContent='t(n) = '+T+(grow?' + 2n² + 24n':' + '+k+'n')+'，n ≥ 0';
+ $('why').textContent=grow?'从第 '+T+' 步开始，每次回到 O 时，向右依次可见 010、一段长度为 2n+5 的连续 1、一个 0 和不变的尾串。再走 4n+26 步就进入下一轮。':'从第 '+T+' 步开始，每 '+k+' 步回到相同的局部形状，未检查的尾串会多一个 0。归纳证明适用于任意有限尾串，因此下一轮总能开始。';
+ $('table').textContent='状态   读 0   读 1\n'+Array.from({length:18},(_,i)=>'  '+String.fromCharCode(65+i)+'    '+M[2*i]+'    '+M[2*i+1]).join('\n');
+ show(T);
+}
+function show(j){
+ t=Math.max(0,Math.min(j,frames.length-1));
+ const {h,s,d,ones}=frames[t], n=marks.indexOf(t);
+ $('line').value=t;
+ $('stats').innerHTML=['输入','步数','状态','坐标'].map((x,i)=>'<div>'+x+'<b>'+[input,t,s,h][i]+'</b></div>').join('');
+ $('next').textContent='下个动作　'+d+'　写 '+d[0]+'，向'+(d[1]==='L'?'左':'右')+'，进入 '+d[2];
+ $('tape').innerHTML=Array.from({length:17},(_,i)=>{
+   const u=i-8,pos=h+u,b=Number(ones.has(pos));
+   return '<span class="cell'+(b?' one':'')+(u===0?' focus':'')+(u%6===0?' tick':'')+'" data-pos="'+pos+'">'+b+'</span>';
+ }).join('');
+ $('tag').textContent=n>=0?'返回点 n = '+n+'　·　全带共有 '+ones.size+' 个 1':t<marks[0]?'距首次进入还有 '+(marks[0]-t)+' 步':'距下一次返回还有 '+(marks.find(m=>m>t)-t)+' 步';
+ $('start').disabled=$('back').disabled=t===0;
+ $('later').disabled=$('step').disabled=t===frames.length-1;
+ $('prev').disabled=t<=marks[0];
+ if(t===frames.length-1)pause();
+}
+function goTo(j){pause();show(j)}
+$('start').onclick=()=>goTo(0);
+$('back').onclick=()=>goTo(t-1);
+$('step').onclick=()=>goTo(t+1);
+$('prev').onclick=()=>goTo(marks.filter(x=>x<t).pop()??0);
+$('later').onclick=()=>goTo(marks.find(x=>x>t)??frames.length-1);
+$('go').onclick=()=>{
+ if(timer!==null){pause();return}
+ if(t===frames.length-1)show(0);
+ $('go').textContent='暂停';
+ timer=setInterval(()=>show(t+1),160);
+};
+$('line').oninput=e=>goTo(Number(e.target.value));
+pick.onchange=()=>prepare(Number(pick.value));
+prepare(0);
+</script></html>

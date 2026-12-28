@@ -1,0 +1,2 @@
+R0=1RH n=0..300 last=187270 head=-608 PASS
+R0=1LL n=0..300 last=187264 head=-608 PASS

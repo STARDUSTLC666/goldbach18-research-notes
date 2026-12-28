@@ -1,0 +1,9 @@
+boot 34, pair checks 1156
+absolute erasures q=2..201 PASS
+from C(2,25) to growth at 178 erased 23
+from C(2,55) to growth at 358 erased 53
+from C(2,85) to growth at 538 erased 83
+from blank to C(25,3) 2596
+from blank to C(55,3) 10986
+from blank to C(85,3) 25076
+from blank to C(115,3) 44866
