@@ -1,0 +1,4 @@
+Mobile controls OK. Unique labeled tables 17280
+t=1160 halt, 2000-step prefix, t=1520 halt 5760 / 5760 / 5760
+Steps simulated across all three classes 26956800
+Finite checks only. The infinite case is proved in Split56 and TailRun56.

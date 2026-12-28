@@ -1,0 +1,32 @@
+base/Construct52.lean sha256 dc095cf53c4dfd4ccb0ffd186bdead9c83c69b6319284207600ccb6c04462243
+D=p+q+3, h=final head, n=steps, charge=sum of word lengths on edges 1..D.
+Merge lower=max_m D*m-4*deficit(20,m), checked against charge and n.
+Direct grid 2 <= p,q <= 47, plus [(2, 97), (97, 2), (199, 199), (2, 529)]
+  merge (2,2)->(4,2) h=0 n=68 D=7 color counts=[3, 2, 2, 0] charge=56 best m=1 lower=3
+    edge:word (A=0,...,T=19) 1:REMHACQJ 2:SORQTKNGKCQJ 3:BMPPQJ 4:OIAJQJ 5:REMHAJQJ 6:SORQTKNGKJQE 7:BMPE
+  merge (2,3)->(5,2) h=0 n=96 D=8 color counts=[3, 3, 2, 0] charge=84 best m=1 lower=4
+  update (2,4)->(1,5) h=0 n=84 right-block equal zone/word pairs=0
+    edge:word (A=0,...,T=19) 1:REMHACQJ 2:SORQTKNGKCQJ 3:BMPPQE 4:OIAIAC 5:REMHAILHAC 6:SORQTKNGKHLHAC 7:BGNGFGKC 8:BGNGFMPC 9:BMBM
+  update (4,25)->(3,26) h=0 n=64 right-block equal zone/word pairs=351
+  merge (5,17)->(22,2) h=0 n=3760 D=25 color counts=[6, 17, 2, 0] charge=3742 best m=1 lower=21
+  update (5,25)->(4,26) h=0 n=7538 right-block equal zone/word pairs=0
+  merge (47,47)->(94,2) h=0 n=126164 D=97 color counts=[48, 47, 2, 0] charge=126062 best m=2 lower=106
+  merge (2,97)->(99,2) h=0 n=525552 D=102 color counts=[3, 97, 2, 0] charge=525540 best m=2 lower=116
+  merge (97,2)->(99,2) h=0 n=525552 D=102 color counts=[98, 2, 2, 0] charge=525350 best m=2 lower=116
+  merge (199,199)->(398,2) h=0 n=8847560 D=401 color counts=[200, 199, 2, 0] charge=8847154 best m=2 lower=714
+  update (2,529)->(1,530) h=0 n=75780798 right-block equal zone/word pairs=0
+  direct merges: {'paths': 228, 'edges': 11120, 'charge': 17122884, 'steps': 17135144, 'largest multiplicity': 1, 'most colors': 3}
+  direct ordinary: {'prime-left paths': 466, 'paths': 1892, 'paths skipping primes': 466, 'equal zone/word pairs': 607476, 'pairs with a skipped prime': 0, 'steps': 96554134, 'gcd checks from repeated words': 0, 'positive floor(log base 20 of minFac)': 1}
+  total directly simulated steps: 113689278
+Concatenated prefixes starting 2 <= p,q <= 18, 2..6 updates, stop at rise or left=1
+  delayed merges: {'paths': 123, 'edges': 2844, 'charge': 580334, 'steps': 588110, 'largest multiplicity': 1, 'most colors': 3}
+  longer ordinary prefixes: {'prime-left paths': 196, 'paths': 667, 'paths skipping primes': 565, 'equal zone/word pairs': 7956, 'pairs with a skipped prime': 0, 'steps': 2449026, 'gcd checks from repeated words': 0}
+Separate Family.common test, p=2..18, q=2..16, drop=1..5, d=1..6, j=0..4
+  None means all requested ordinary checkpoints were observed.
+  (5,9) -> (4,10), d=3, skipped=[5], gcd=[3], first merge inputs j=0..4: [None, None, None, None, None]
+  (7,6) -> (4,9), d=2, skipped=[5, 7], gcd=[2, 2], first merge inputs j=0..4: [None, None, None, None, None]
+  (7,6) -> (4,9), d=3, skipped=[5, 7], gcd=[1, 3], first merge inputs j=0..4: [None, (5, 11), None, (5, 17), None]
+  progression sample: {'candidate progressions': 2886, 'individual gcd values': 3708, 'multiple skipped primes': 756, 'gcd fail, a sampled descent interrupted': 1381, 'gcd pass, all five descend': 1505}
+PASS: finite checks only. Equal words count only within a common terminal zone.
+A sampled interrupted descent does not rule out visiting the target later.
+A finite descent sample does not establish the universal Family hypothesis.

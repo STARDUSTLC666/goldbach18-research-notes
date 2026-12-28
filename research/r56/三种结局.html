@@ -1,0 +1,145 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>只改一格，三种结局 · TM18 R56</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#143032;--sub:#496564;--accent:#006b60;--paper:#f4f5ee;--line:#d7dfd6}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,"Noto Sans SC",sans-serif}
+main{max-width:820px;margin:auto;padding:24px 16px 60px}h1{font-size:clamp(1.8rem,6vw,2.8rem);line-height:1.25;letter-spacing:-.035em;margin:6px 0 14px}h2{font-size:1.13rem;margin:0 0 6px}p{margin:6px 0 12px}
+.tag{font:700 13px/1.5 monospace;color:var(--accent);letter-spacing:.13em}
+.small,small{font-size:.86rem;color:var(--sub)}section{border-radius:20px;padding:18px;background:#fff;border:1px solid var(--line);margin-top:18px}button,input{font:inherit;color:inherit}
+button{background:#f1f5f2;border:1px solid #ccdcd5;cursor:pointer;border-radius:10px;padding:7px 11px;min-height:42px}
+button:focus-visible,input:focus-visible{outline:3px solid #ec9959}button[aria-pressed=true],.dark{background:#00695f;color:white;border-color:#00695f}
+button:disabled{opacity:.4}#options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:14px 0 10px}#options button{font-weight:650;text-align:left;padding:10px}
+#options span{display:block;font-weight:500;font-size:.83rem}#options code{font-size:1.05rem}
+.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.apart{justify-content:space-between}
+input[type=number]{width:82px;border-radius:9px;border:1px solid #bdceca;background:#fff;padding:6px}
+input[type=range]{display:block;width:100%;height:36px;accent-color:var(--accent);margin:5px 0}
+#track{background:#112f33;color:white;border-radius:14px;padding:16px 9px 13px;margin-top:13px}
+#tape{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:3px;margin:16px 0 6px}
+#tape i{display:block;background:#22484c;font:600 clamp(13px,4vw,22px)/2.15 monospace;text-align:center;border-radius:4px;color:#b5ccc9}
+#tape i.ink{background:#dcece9;color:#153c3c}#tape i.focus{background:#ffca84;color:#30270d}
+#tape b{text-align:center;font:11px/1.55 monospace;color:#cce1da}
+#track .row{padding:0 4px;font:600 .94rem/1.5 monospace}
+#jumps{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0}#jumps button{min-height:36px;font-size:.84rem;padding:5px 8px}
+#rule{min-height:3.2em}#at{font-size:1.3em}code{font-family:ui-monospace,monospace}
+table{border-collapse:collapse;width:100%;margin:9px 0 6px;font-size:.93em}th,td{padding:5px;border-bottom:1px solid var(--line);text-align:left}td:nth-child(n+2){font-family:monospace}tr.hot{background:#fff1dc;font-weight:700}
+summary{cursor:pointer;color:var(--accent);font-weight:700}
+#cont{flex:1}#stats{border-left:3px solid #edac5d;padding-left:10px;margin:10px 0}
+@media(max-width:410px){section{padding:13px}main{padding:18px 10px}#options button{padding:7px}#tape{gap:2px}button{padding:6px 8px}#track .row{font-size:.85rem}}
+</style></head><body><main>
+<div class="tag">TM18 · R56　/　#9250</div>
+<h1>只改一格，三种结局</h1>
+<p>这三张 18 态表从空带出发，前 32 步都走到 C(2,2)。只有一条指令的下一状态不同。试着换个出口，观察哪一行开始分岔。</p>
+<p class="small">这里演示固定 11 行、另 7 行按指定方式读数的候选表。三张表都漏判 11，都不满足完整挑战。指定的 R 起态原机另行研究。</p>
+<section>
+<div class="row apart"><h2>挑选一组接线</h2><div class="row"><input aria-label="组号" id="id" type="number" min="1" max="5760" value="1"><span class="small">/ 5760</span><button id="change">换一组</button></div></div>
+<div class="small" id="path"></div>
+<div id="options"></div>
+<p id="rule"></p>
+<div id="track">
+<div class="row apart"><strong id="at"></strong><span id="act"></span></div>
+<div id="tape"></div>
+<div class="row apart"><span id="state"></span><span id="hit"></span></div>
+</div>
+<input type="range" min="0" max="0" value="0" id="range" aria-label="运行步数">
+<div class="row"><button id="reset">归零</button><button id="prev">−1</button><button id="cont" class="dark">播放</button><button id="next">+1</button><button id="last">末帧</button></div>
+<p class="small" id="rangeNote"></p>
+<div id="jumps"></div>
+<details><summary>查看这张表的 36 条指令</summary><p class="small">每格依次为写入、移动、下一状态。L 左移，R 右移。符号 — 表示停机。</p><table><thead><tr><th>状态</th><th>读 0</th><th>读 1</th></tr></thead><tbody id="tbl"></tbody></table></details>
+</section>
+<section><h2>怎样识别这三类</h2>
+<p>固定第一项为 2，依次测第二项 2 到 9。七行读 1 都原样保留并右移到七行之一，读 0 只允许 0RO、0LC、0LP。满足这八例的接线恰有 17,280 张，分成上方 5,760 组。</p>
+<div id="stats"></div>
+<p>再测 13。若走到 C(15,2)，该表从空带运行时不会重复构型。若走到 C(1,14)，它从空带出发必停在 H(16)。这项结论由 Lean 对整个受限类证明。</p>
+<p class="small">H(16) 中状态为 R，头下为 0，只有相对坐标 −1 和 1 至 16 是 1。界面仅显示读头附近 15 格。三条轨迹由页面直接计算，有限画面不能证明永不重复。</p>
+</section>
+<p class="small">离线演示 · 无网络请求　/　Lean 入口为 Probe56、Roster56、Split56。</p>
+</main>
+<script>
+'use strict'
+const $=id=>document.getElementById(id)
+const alphabet="ABCDEFGHIJKLMNOPQR"
+const base="1RP 1LF 0LA 1RG 0LP 1LC 0LF 0RQ 1LB 0LJ 1LQ 0RO 0RO 1RH 0RO 1RI 0LC 1RK 1LP 1LJ 0RO 1RL 0LC 1RM 0RO 1RN 0LC 1RN 0RD 1RR 0RO 1LC 1LE 1RQ --- 1RB".split(" ")
+const choice=[2,4,6],titles=["1160 步停机","永不重复","1520 步停机"]
+const desc=["接受 2、3，以及不小于 4 且模 5 余 0 或 2 的数。总和为 16 时找不到可接受的分拆。","接受 2、3、5，以及不小于 6 且模 3 余 1 的数。总和达到 14 后，尝试 2、3、7 总能找到一个可用的分拆。","只接受 2、3、5、7。总和到 16 时，最大的两个可接受数相加也只有 14。"]
+function layout(n,k){
+ let a=n-1,r=a>>3,v=["G"],rest=Array.from("HIKLMN")
+ while(rest.length){let m=rest.length;v.push(rest.splice(r%m,1)[0]);r=Math.floor(r/m)}
+ const w=base.slice()
+ for(let j=0;j<7;j++){
+  const i=2*alphabet.indexOf(v[j]),bit=[2,4,6].indexOf(j)
+  w[i]=(bit<0?"0RO":((a>>bit)&1)?"0LP":"0LC")
+  w[i+1]="1R"+v[j===6?choice[k]:j+1]
+ }
+ return {w,v}
+}
+function pair(x,h){
+ if(!x.has(h))return ""
+ let u=0;while(x.has(h+u))u++
+ const p=u-1,q=x.size-p-2
+ if(p<1||q<2)return ""
+ for(let i=0;i<=q;i++)if(!x.has(h+u+1+i))return ""
+ return "C("+p+","+q+")"
+}
+function simulate(w,cap=2000,save=true){
+ let x=new Set,h=0,s="F",found=[],frames=[]
+ for(let t=0;t<=cap;t++){
+  let b=+x.has(h),op=w[2*alphabet.indexOf(s)+b],p=s==="O"?pair(x,h):""
+  if(p)found.push([t,p])
+  if(save)frames.push({t,h,s,b,op,p,a:Array.from({length:15},(_,j)=>+x.has(h+j-7))})
+  if(op==="---"||t===cap){
+   const stop=op==="---",out=stop&&s==="R"&&!b&&x.size===17&&x.has(h-1)&&Array.from({length:16},(_,j)=>x.has(h+j+1)).every(Boolean)
+   return {frames,found,t,stop,out}
+  }
+  if(op[0]==="1")x.add(h);else x.delete(h)
+  h+=op[1]==="R"?1:-1;s=op[2]
+ }
+}
+let group=1,mode=1,cursor=0,timer=null,run,wires
+function pause(){if(timer!==null)clearInterval(timer);timer=null;$("cont").textContent="播放"}
+function display(j){
+ cursor=Math.max(0,Math.min(run.t,j));const f=run.frames[cursor]
+ $("at").textContent="第 "+cursor+" 步"
+ $("act").textContent=f.s+f.b+" → "+(f.op==="---"?"停机":f.op)
+ $("tape").innerHTML=f.a.map((x,i)=>'<i class="'+(i===7?"focus":x?"ink":"")+'">'+x+'</i>').join("")+f.a.map((x,i)=>'<b>'+(f.h+i-7)+'</b>').join("")
+ $("state").textContent="头位 "+f.h+"  /  状态 "+f.s
+ $("hit").textContent=f.p||(f.op==="---"&&run.out?"H(16)":"")
+ $("range").value=cursor
+ $("next").disabled=cursor===run.t
+ $("prev").disabled=cursor===0
+ if(cursor===run.t)pause()
+}
+function pick(k,t=32){
+ pause();mode=k
+ group=Math.min(5760,Math.max(1,Math.trunc(Number($("id").value)||1)))
+ $("id").value=group
+ wires=layout(group,k)
+ const {v,w}=wires;run=simulate(w)
+ $("path").textContent="读 1 的顺序　"+v.join(" → ")+"　末位再跳转"
+ $("options").innerHTML=choice.map((j,i)=>'<button data-mode="'+i+'" aria-pressed="'+(i===k)+'"><code>'+v[6]+'1 → '+v[j]+'</code><span>'+titles[i]+'</span></button>').join("")
+ $("rule").textContent=desc[k]
+ $("range").max=run.t
+ $("rangeNote").textContent=(run.stop?"已算到停机，共 "+run.t+" 步。":"展示前 2,000 步，轨迹仍在继续。")+" 橙色标出读头。点数对可跳转。"
+ $("tbl").innerHTML=[...alphabet].map((s,i)=>'<tr class="'+(s===v[6]?"hot":"")+'"><th>'+s+'</th><td>'+w[2*i]+'</td><td>'+w[2*i+1]+'</td></tr>').join("")
+ const points=run.found.filter(([t,p])=>p.endsWith(",2)")||p==="C(1,15)")
+ $("jumps").innerHTML=points.map(([t,p])=>'<button data-time="'+t+'">'+p+' · '+t+'</button>').join("")
+ $("stats").textContent="本表对 C(2,11) 误走普通更新，对 C(2,13) "+(mode===1?"正确合并。":"也误走普通更新。")
+ display(t)
+}
+$("options").onclick=e=>{let x=e.target.closest("[data-mode]");if(x)pick(+x.dataset.mode,cursor)}
+$("id").onchange=()=>pick(mode,cursor)
+$("change").onclick=()=>{$("id").value=1+(group-1+137)%5760;pick(mode,cursor)}
+$("jumps").onclick=e=>{let x=e.target.closest("[data-time]");if(x){pause();display(+x.dataset.time)}}
+$("prev").onclick=()=>{pause();display(cursor-1)}
+$("next").onclick=()=>{pause();display(cursor+1)}
+$("last").onclick=()=>{pause();display(run.t)}
+$("reset").onclick=()=>{pause();display(0)}
+$("range").oninput=e=>{pause();display(+e.target.value)}
+$("cont").onclick=()=>{
+ if(timer!==null){pause();return}
+ if(cursor===run.t)display(0)
+ $("cont").textContent="暂停"
+ timer=setInterval(()=>display(cursor+1),60)
+}
+pick(1,326)
+</script></body></html>

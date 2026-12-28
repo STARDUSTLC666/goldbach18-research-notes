@@ -1,0 +1,2 @@
+mod 2 boot 32 unit 32 pairs 1024
+mod 3 boot 32 unit 32 pairs 1024

@@ -7,6 +7,14 @@
 
 ---
 
+## [R56 图灵机研究](research/r56/README.md) 与 [UnarySampleKit](tools/UnarySampleKit/README.md)
+
+* [七行接线的三类空带轨迹](research/r56/三分法.md)。在固定十一行、其余七行走指定路线的 18 态表中，17,280 张通过首八例。它们按空带结局等分为三组，全部在 `C(2,11)` 出错。
+* [任意合规机器的时间下界](research/r56/越界下界.md)来自两段越界记录。另有[指定 R 起态机的局部重复条件](research/r56/flow.md)。首次信号仍未排除。
+* [独立 Lean 工具](tools/UnarySampleKit/README.md)给出任意状态预算下有限一元样本可实现的充要判据、显式构造与小证书界。仅依赖 Mathlib。
+
+---
+
 ## [R41–R42 图灵机研究与复验](research/r42/README.md)
 
 * [#9250 共用回写的状态下界](research/r42/shift/README.md)证明指定子类的最小状态数为 21，并给出 28 步启动的完整表。限制包括固定的回写动作、C 读零停机及两处指定的左移接线。一般的 18 态挑战仍开放。
