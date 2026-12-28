@@ -7,6 +7,21 @@
 
 ---
 
+## R80 · 17 态机在两张周期纸带上实现搜索和真实停机
+
+**[Beacon17 的主结果与复核方法](research/tm17-beacon/README.md)**　同一张 17 态二符号表从状态 0 分别运行两次。第一张纸带检查 6、10、14、…，第二张检查 8、12、16、…，4 单独由 2+2 处理。每条带的右端重复 `0011`。至少一次运行停机，当且仅当存在强哥德巴赫偶数反例。任一次在第 t 步停机都能给出反例 n≤t。Lean 证明见 [suppliedTarget](research/tm17-beacon/src/BeaconTarget.lean) 和 [timedFirst0](research/tm17-beacon/src/BeaconZero.lean)。
+
+**[官网空带题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach17-blank-search)仍未解决。** 官网要求一次运行，从全零纸带开始。当前表在空带上从所有 17 个起点都不停机。要解决原题还需让机器自主生成下一行所需的标记，并在同一次运行中覆盖两类偶数。
+
+* [有限纸带](research/tm17-beacon/src/BeaconFinite.lean)　附加 k 组 `0011` 可检查步长 4 的 k+1 行。[条件步长 2](research/tm17-beacon/src/BeaconTwo.lean) 只需附加 2k 个 1，要求相邻待查偶数之间的奇数均为合数。满足条件的区间可任意长。另有从 1328 连过 16 行到 1360 入口的具体 Lean 证书。
+* [Period17](research/tm17-period/README.md)　先用外部观察识别穷尽。Beacon17 改用两次不同的左扫，将穷尽转成唯一未定义的 C1 指令。
+* [Gather17](research/tm17-gather/README.md)　给定一行时，左右合数都能正确下降。另给出只改一条指令的两种版本，分别用停机和配置不重现识别存在分解。
+* [Cascade17](research/tm17-cascade/README.md)　无需预置后续行即可成功复位并处理左合数。从 (3,3) 连过 46 行，在第 98 行的 (89,9) 走入错误分支。98 仍有分解 79+19。
+* [Bridge17 的限制](research/tm17-reverselock/README.md)　存在任意大的合法首个分解，使 R79 的 reverse 表在紧接的偶数试除后进入封闭区域。结论对四个空槽的任意填法成立。
+
+本轮五个目录均提供源码、许可、复验脚本和 Lean 4.36.0 内核重放记录。有限测试和全称证明分别列出。
+---
+
 ## R79 · 17 态机的十步换行、回撤距离与有限输入判定
 
 [官方空带停机题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach17-blank-search)仍未解决。本轮实现了无需预置下一行长度的换行。左合数下降和右合数回撤还需要在同一张表上接通，搜索穷尽时也必须真正停机。以下目录附有 Lean 4.36.0 源码、内核重放记录和独立检查程序。

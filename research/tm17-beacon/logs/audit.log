@@ -1,0 +1,12 @@
+both tables read from Lean, state permutation and text labels match
+batch 6 4 7 last right prime 7 B drift starts by step 69833
+batch 8 4 7 last right prime 3 B drift starts by step 99707
+batch 148 4 1 last right prime 11 B drift starts by step 10236261
+batch 24 2 2 last right prime 3 B drift starts by step 61545
+terminal suffix 2 4 C1 at step 91
+terminal suffix 2 6 C1 at step 147
+terminal suffix 2 9 C1 at step 431
+terminal suffix 2 12 C1 at step 539
+terminal suffix 2 15 C1 at step 1419
+terminal suffix 2 25 C1 at step 7429
+terminal tests start at a last candidate, not at the beginning of a whole row

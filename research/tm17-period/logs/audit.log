@@ -1,0 +1,10 @@
+Table agrees with PeriodCore and PeriodStep
+start blocks steps outcome head decompositions
+6 6 21296 entry 24 3+3 7+3 11+3 13+5 19+3 23+3
+8 6 43650 entry 24 5+3 7+5 13+3 17+3 19+5 23+5
+10 5 21134 entry 20 7+3 11+3 13+5 19+3 23+3
+16 4 40944 entry 16 13+3 17+3 19+5 23+5
+98 1 3479768 entry 4 79+19
+11 0 1568 signal -10 -
+17 0 8494 signal -16 -
+23 0 27706 signal -22 -

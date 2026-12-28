@@ -1,0 +1,38 @@
+row 6 first 3 3 E0 at 307
+row 8 first 5 3 E0 at 401
+row 10 first 7 3 E0 at 583
+row 12 first 7 5 E0 at 1367
+row 14 first 11 3 E0 at 1311
+row 16 first 13 3 E0 at 1913
+row 18 first 13 5 E0 at 4187
+row 20 first 17 3 E0 at 3713
+row 22 first 19 3 E0 at 4965
+row 24 first 19 5 E0 at 10295
+row 26 first 23 3 E0 at 8309
+row 28 first 23 5 E0 at 18823
+row 30 first 23 7 E0 at 29451
+row 32 first 29 3 E0 at 15813
+row 34 first 31 3 E0 at 19087
+row 36 first 31 5 E0 at 37483
+row 38 first 31 7 E0 at 64423
+row 40 first 37 3 E0 at 31579
+row 42 first 37 5 E0 at 61113
+row 44 first 41 3 E0 at 42383
+row 46 first 43 3 E0 at 48625
+row 48 first 43 5 E0 at 93119
+pair 145 3 after 0 cost 1171013
+pair 144 4 after 1171013 cost 518749
+pair 143 5 after 1689762 cost 1410487
+pair 142 6 after 3100249 cost 497723
+pair 141 7 after 3597972 cost 786371
+pair 140 8 after 4384343 cost 477273
+pair 139 9 after 4861616 cost 1522267
+pair 138 10 after 6383883 cost 457391
+pair 137 11 after 6841274 cost 1459545
+row 148 first 137 11 E0 at 8300819
+return 4 8 to 3 9 cost 51
+return 2 6 to 1 7 cost 117
+return 2 8 to 1 9 cost 199
+return 3 9 to 2 10 cost 419
+return 13 25 to 12 26 cost 9007
+return 139 9 to 138 10 cost 1522267

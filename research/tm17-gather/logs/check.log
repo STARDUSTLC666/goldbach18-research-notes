@@ -1,0 +1,69 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+checking GatherCore
+'TM17.Gather.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gather.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gather.primeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking GatherLift
+'TM17.Gather.synthetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gather.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking GatherReturn
+'TM17.Gather.leftReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gather.rightReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gather.primeOutlet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gather.edge' depends on axioms: [propext]
+checking GatherTiming
+'TM17.Gather.pairTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gather.positiveTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking GatherRow
+'TM17.Gather.arrive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gather.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gather.miss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gather.stopsIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gather.inputIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking GatherOrbit
+'TM17.Gather.orbitIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gather.allRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Gather148
+'TM17.Gather.first148' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gather.row148' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking GatherBlank
+'TM17.Gather.blankIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+replaying SplitBase
+replaying SplitView
+replaying SplitTrial
+replaying SplitJoin
+replaying GatherCore
+replaying GatherLift
+replaying GatherReturn
+replaying GatherTiming
+replaying GatherRow
+replaying GatherOrbit
+replaying Gather148
+replaying GatherBlank
+kernel replay complete

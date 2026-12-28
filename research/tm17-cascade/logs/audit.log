@@ -1,0 +1,69 @@
+Blank A after 6 moves reaches E0 at offset 6.
+Blank B after 6 moves reaches B0 at offset 6.
+Blank C after 6 moves reaches J0 at offset -6.
+Blank D after 6 moves reaches E0 at offset 6.
+Blank E after 6 moves reaches E0 at offset 6.
+Blank F after 6 moves reaches G0 at offset -6.
+Blank G after 6 moves reaches G0 at offset -6.
+Blank H after 6 moves reaches B0 at offset 2.
+Blank I after 6 moves reaches B0 at offset 4.
+Blank J after 6 moves reaches J0 at offset -6.
+Blank K after 6 moves reaches E0 at offset 6.
+Blank L after 6 moves reaches B0 at offset 4.
+Blank M after 6 moves reaches G0 at offset -6.
+Blank N after 6 moves reaches B0 at offset 6.
+Blank O after 6 moves reaches J0 at offset -2.
+Blank P after 6 moves reaches G0 at offset -4.
+Blank Q after 6 moves reaches B0 at offset 4.
+row  6 start         0 attempt         0 at (3,3)
+row  8 start       144 attempt       144 at (5,3)
+row 10 start       424 attempt       424 at (7,3)
+row 12 start       936 attempt      1492 at (7,5)
+row 14 start      2116 attempt      2116 at (11,3)
+row 16 start      3480 attempt      3480 at (13,3)
+row 18 start      5520 attempt      7576 at (13,5)
+row 20 start     10110 attempt     10110 at (17,3)
+row 22 start     14122 attempt     14122 at (19,3)
+row 24 start     19484 attempt     24606 at (19,5)
+row 26 start     30098 attempt     30098 at (23,3)
+row 28 start     39024 attempt     49330 at (23,5)
+row 30 start     58392 attempt     79016 at (23,7)
+row 32 start     88310 attempt     88310 at (29,3)
+row 34 start    105130 attempt    105130 at (31,3)
+row 36 start    125370 attempt    143578 at (31,5)
+row 38 start    163966 attempt    208808 at (31,7)
+row 40 start    235620 attempt    235620 at (37,3)
+row 42 start    268838 attempt    298194 at (37,5)
+row 44 start    333470 attempt    333470 at (41,3)
+row 46 start    377856 attempt    377856 at (43,3)
+row 48 start    428678 attempt    473004 at (43,5)
+row 50 start    523992 attempt    523992 at (47,3)
+row 52 start    589474 attempt    665884 at (47,5)
+row 54 start    731538 attempt    871630 at (47,7)
+row 56 start    937560 attempt    937560 at (53,3)
+row 58 start   1029962 attempt   1127832 at (53,5)
+row 60 start   1227616 attempt   1413474 at (53,7)
+row 62 start   1506344 attempt   1506344 at (59,3)
+row 64 start   1632186 attempt   1632186 at (61,3)
+row 66 start   1770752 attempt   1888560 at (61,5)
+row 68 start   2031900 attempt   2308898 at (61,7)
+row 70 start   2457426 attempt   2457426 at (67,3)
+row 72 start   2639264 attempt   2792970 at (67,5)
+row 74 start   2975010 attempt   2975010 at (71,3)
+row 76 start   3190148 attempt   3190148 at (73,3)
+row 78 start   3423420 attempt   3619666 at (73,5)
+row 80 start   3859502 attempt   4340720 at (73,7)
+row 82 start   4581014 attempt   4581014 at (79,3)
+row 84 start   4874606 attempt   5120598 at (79,5)
+row 86 start   5414410 attempt   5414410 at (83,3)
+row 88 start   5753544 attempt   6102814 at (83,5)
+row 90 start   6442174 attempt   7094952 at (83,7)
+row 92 start   7434654 attempt   7434654 at (89,3)
+row 94 start   7850508 attempt   8315878 at (89,5)
+row 96 start   8750424 attempt   9585152 at (89,7)
+row 98 start  10001594 attempt  11320764 at (89,9)
+Last right-composite gate reached at 11727837
+Final E0 ray reached at 11728362
+Left-composite decrements before the 98 exit 68
+Number of executed instructions 34
+First use of each instruction B1=0 M0=1 G0=2 G1=3 H0=4 I1=5 A1=6 A0=7 K1=8 N0=9 I0=14 L1=15 L0=16 F0=17 M1=18 B0=19 H1=23 K0=29 D1=30 Q0=31 Q1=68 O0=69 P0=70 O1=71 E1=72 C1=73 P1=76 F1=85 D0=126 C0=128 J0=129 J1=135 N1=155 E0=1287

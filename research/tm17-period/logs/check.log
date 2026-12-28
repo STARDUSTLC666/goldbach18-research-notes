@@ -1,0 +1,65 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking PeriodCore
+'TM17.Period.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Period.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Period.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Period.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PeriodCore
+checking PeriodStep
+'TM17.Period.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Period.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Period.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Period.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PeriodStep
+checking PeriodWatch
+'TM17.Period.leftGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Period.rightGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Period.successGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Period.failureSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PeriodWatch
+checking PeriodRows
+'TM17.Period.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Period.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Period.unsafeRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PeriodRows
+checking PeriodTail
+'TM17.Period.periodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Period.oneStream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Period.twoStreams' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PeriodTail
+checking PeriodLive
+'TM17.Period.liveEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Period.liveStream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Period.blankLoop' depends on axioms: [propext, Quot.sound]
+replaying PeriodLive
+kernel replay complete
