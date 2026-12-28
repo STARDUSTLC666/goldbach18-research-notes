@@ -1,0 +1,45 @@
+Sparse records 4401
+Point records 6171
+checked 10572 {'drift': 3789, 'early': 4435, 'stop': 2348}
+multiplicity {0: 6, 1: 54472, 2: 13975, 3: 505, 4: 8}
+One 68966 covered 68960 left 6
+tail6 [(45, 27, 5, 45), (48, 25, 47, 41), (52, 25, 17, 51), (52, 25, 37, 51), (52, 25, 53, 51), (52, 45, 25, 51)]
+G transitions 12 returns 16 last step 327674
+L transitions 20 returns 201 last step 205071
+plain 0 23 3 -1
+plain 1 151 3 -2
+plain 2 407 3 -3
+plain 3 919 3 -4
+plain 4 1943 3 -5
+plain 5 3991 3 -6
+plain 6 8087 3 -7
+plain 7 16279 3 -8
+plain 8 32663 3 -9
+plain 9 65431 3 -10
+plain 10 130967 3 -11
+plain 11 262039 3 -12
+plain 12 524183 3 -13
+spaced 0 25 -5 -5
+spaced 1 37 -5 -7
+spaced 2 61 -5 -9
+spaced 3 109 -5 -11
+spaced 4 205 -5 -13
+spaced 5 397 -5 -15
+spaced 6 781 -5 -17
+spaced 7 1549 -5 -19
+spaced 8 3085 -5 -21
+spaced 9 6157 -5 -23
+spaced 10 12301 -5 -25
+spaced 11 24589 -5 -27
+spaced 12 49165 -5 -29
+circuit (43, 44, 23, 45) KL [(1, 768), (2, 128), (4, 128)]
+circuit (47, 44, 23, 45) KL [(1, 768), (2, 128), (4, 128)]
+circuit (52, 23, 43, 41) KM [(1, 768), (2, 128), (4, 128)]
+circuit (52, 23, 51, 41) KM [(1, 768), (2, 128), (4, 128)]
+orbit (52, 41, 23, 43) 151 points last 68568 -302 -300
+orbit (52, 23, 51, 41) 15 points last 262161 -3 -31
+orbit (52, 23, 51, 29) 15 points last 327696 -4 -46
+Fast edges removed 208 rows 114956 to 95108 tables 6942884
+Mid edges removed 236 rows 122513 to 98019 tables 7155387
+pair certificates {'drift': 5, 'early': 425, 'stop': 14}
+before 17404203 remaining 14098271 decrease 3305932 excluded 4160443156

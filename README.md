@@ -7,6 +7,13 @@
 
 ---
 
+## [R66　整个 one 四槽改写族不满足精确停机规范](research/r66/README.md)
+
+* [通用排除定理](research/r66/new/Terminal66.lean)覆盖 one 底表上 G0、K0、L0、M0 的 28,398,241 种取值。入口为 O，启动和停机状态任意。最后六项由[二进制进位、交替块扩展](research/r66/growth.md)及[两种间距的计数器](research/r66/counting.md)排除。
+* [合计上界](research/r66/new/Result66.lean)从 17,404,203 降至 14,098,271，仅剩 fast 和 mid 两张底表。34 个新增 Lean 模块已通过内核重放。结论限于 R62 指定空间，#9250 仍开放。
+
+---
+
 ## [R65　三张底表的四项都必须改](research/r65/README.md)
 
 * [三改分支全部排除](research/r65/new/Result65.lean)。在 R62 限定的 4,174,541,427 张表中，G0、K0、L0、M0 只要保留任一原动作就会失败。尚有 17,404,203 张四改表未排除。见[连续增长和交替增长](research/r65/growth.md)与[离线回放](research/r65/Orbit65.html)。

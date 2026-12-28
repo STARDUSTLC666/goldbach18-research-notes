@@ -1,0 +1,1096 @@
+import Sets66
+set_option autoImplicit false
+set_option maxHeartbeats 95000000
+set_option maxRecDepth 33000
+namespace Goldbach18.Sets66
+open Masks61 RMask64
+
+def sparse02p0 : Batch :=
+  [(some 26,some 17,[
+    (⟨some 26,some 17,none,some 58,none⟩,.early 2 4 49 2 5 22),
+    (⟨some 26,some 17,none,some 22,none⟩,.early 3 2 50 3 2 0),
+    (⟨some 26,some 17,none,some 46,none⟩,.early 2 4 34 2 5 25),
+    (⟨some 26,some 17,none,some 52,none⟩,.early 2 4 36 2 5 25)]),
+   (some 26,some 32,[
+    (⟨some 26,some 32,some 25,none,none⟩,.drift 3 2 12 false 1 0),
+    (⟨some 26,some 32,some 60,none,none⟩,.early 2 3 18 2 2 45)]),
+   (some 26,some 43,[
+    (⟨some 26,some 43,some 25,none,none⟩,.early 1 3 0 2 2 28)]),
+   (some 26,some 44,[
+    (⟨some 26,some 44,none,some 25,none⟩,.drift 3 2 17 false 1 0),
+    (⟨some 26,some 44,some 25,none,none⟩,.drift 2 2 24 false 1 0)]),
+   (some 26,some 45,[
+    (⟨some 26,some 45,some 25,none,none⟩,.drift 3 2 10 false 1 0),
+    (⟨some 26,some 45,some 27,none,none⟩,.drift 2 4 23 false 1 0),
+    (⟨some 26,some 45,some 59,none,none⟩,.early 2 4 0 3 3 34),
+    (⟨some 26,some 45,none,some 7,none⟩,.stop 5 2 34 (-6)),
+    (⟨some 26,some 45,some 58,none,none⟩,.early 2 4 27 2 5 0),
+    (⟨some 26,some 45,some 60,none,none⟩,.early 4 3 3 3 3 14),
+    (⟨some 26,some 45,some 24,none,none⟩,.early 2 4 35 3 6 0),
+    (⟨some 26,some 45,some 22,none,none⟩,.early 2 4 58 4 6 0)]),
+   (some 26,some 46,[
+    (⟨some 26,some 46,some 25,none,none⟩,.drift 3 2 10 false 1 0),
+    (⟨some 26,some 46,some 60,none,none⟩,.early 2 3 18 2 2 43)]),
+   (some 26,some 47,[
+    (⟨some 26,some 47,some 25,none,none⟩,.early 1 3 0 2 2 26)]),
+   (some 26,some 49,[
+    (⟨some 26,some 49,none,some 25,none⟩,.drift 3 2 10 false 1 0),
+    (⟨some 26,some 49,some 25,none,none⟩,.drift 7 2 20 false 1 0),
+    (⟨some 26,some 49,none,some 58,none⟩,.drift 3 2 4 false 74 0),
+    (⟨some 26,some 49,some 22,none,none⟩,.early 2 4 25 4 5 0)]),
+   (some 26,some 50,[
+    (⟨some 26,some 50,none,some 25,none⟩,.drift 3 2 10 false 1 0),
+    (⟨some 26,some 50,some 25,none,none⟩,.drift 7 2 20 false 1 0),
+    (⟨some 26,some 50,some 60,none,none⟩,.early 2 4 41 2 5 22)]),
+   (some 26,some 52,[
+    (⟨some 26,some 52,some 25,none,none⟩,.drift 2 4 27 false 1 0),
+    (⟨some 26,some 52,some 17,none,none⟩,.early 2 4 28 2 5 25)]),
+   (some 27,none,[
+    (⟨some 27,none,some 5,some 43,none⟩,.early 2 2 20 2 2 2),
+    (⟨some 27,none,some 25,some 46,none⟩,.early 5 2 30 5 2 0),
+    (⟨some 27,none,some 25,some 52,none⟩,.early 5 2 32 5 2 0),
+    (⟨some 27,none,some 25,some 45,none⟩,.stop 5 2 43 3),
+    (⟨some 27,none,some 32,some 45,none⟩,.early 2 4 40 4 4 0),
+    (⟨some 27,none,none,some 29,none⟩,.early 5 8 0 2 11 80),
+    (⟨some 27,none,some 7,some 33,none⟩,.stop 7 2 44 (-8)),
+    (⟨some 27,none,some 27,some 45,none⟩,.stop 5 2 39 3),
+    (⟨some 27,none,some 8,some 45,none⟩,.stop 2 2 20 (-4)),
+    (⟨some 27,none,some 17,some 43,none⟩,.stop 2 2 22 (-6)),
+    (⟨some 27,none,some 58,some 45,none⟩,.stop 2 2 22 (-4)),
+    (⟨some 27,none,some 5,some 22,none⟩,.early 2 4 61 2 3 2),
+    (⟨some 27,none,some 49,some 22,none⟩,.stop 2 4 30 (-4)),
+    (⟨some 27,none,some 50,some 25,none⟩,.early 7 2 38 7 2 0),
+    (⟨some 27,none,some 44,some 25,none⟩,.early 7 2 40 7 2 0),
+    (⟨some 27,none,some 49,some 25,none⟩,.stop 7 2 45 5),
+    (⟨some 27,none,some 49,some 8,none⟩,.stop 2 4 24 (-4)),
+    (⟨some 27,none,some 50,some 32,none⟩,.early 2 4 41 2 5 28),
+    (⟨some 27,none,some 44,some 32,none⟩,.early 2 4 43 2 5 28),
+    (⟨some 27,none,some 5,some 32,none⟩,.early 2 4 45 2 5 28),
+    (⟨some 27,none,some 8,some 32,none⟩,.early 2 4 57 2 5 28),
+    (⟨some 27,none,some 60,some 45,none⟩,.stop 2 2 20 (-6))]),
+   (some 27,some 24,[
+    (⟨some 27,some 24,none,some 33,none⟩,.stop 5 2 40 (-6)),
+    (⟨some 27,some 24,some 33,none,none⟩,.early 2 4 38 4 4 0)]),
+   (some 27,some 32,[
+    (⟨some 27,some 32,some 5,none,none⟩,.early 2 3 26 2 3 2),
+    (⟨some 27,some 32,none,some 25,none⟩,.stop 2 2 53 (-7)),
+    (⟨some 27,some 32,some 25,none,none⟩,.early 3 2 24 3 2 0),
+    (⟨some 27,some 32,none,some 42,none⟩,.early 2 3 20 2 2 33),
+    (⟨some 27,some 32,none,some 48,none⟩,.early 2 3 20 2 2 35)]),
+   (some 27,some 45,[
+    (⟨some 27,some 45,some 27,none,none⟩,.early 2 3 24 2 2 4),
+    (⟨some 27,some 45,some 59,none,none⟩,.drift 2 3 27 true 1 0),
+    (⟨some 27,some 45,none,some 7,none⟩,.drift 2 2 18 true 1 0),
+    (⟨some 27,some 45,some 24,none,none⟩,.drift 2 3 31 true 1 0),
+    (⟨some 27,some 45,some 60,none,none⟩,.drift 2 3 27 true 1 0),
+    (⟨some 27,some 45,some 5,none,none⟩,.early 2 3 24 2 2 2)]),
+   (some 27,some 46,[
+    (⟨some 27,some 46,some 25,none,none⟩,.early 3 2 22 3 2 0),
+    (⟨some 27,some 46,none,some 25,none⟩,.stop 2 2 49 (-7))]),
+   (some 27,some 49,[
+    (⟨some 27,some 49,none,some 25,none⟩,.early 3 4 49 3 5 68)]),
+   (some 27,some 50,[
+    (⟨some 27,some 50,none,some 25,none⟩,.early 3 2 22 3 2 0),
+    (⟨some 27,some 50,some 30,none,none⟩,.early 2 4 20 3 4 9)]),
+   (some 27,some 52,[
+    (⟨some 27,some 52,none,some 51,none⟩,.drift 2 3 20 true 1 0),
+    (⟨some 27,some 52,none,some 42,none⟩,.early 3 4 7 2 5 33),
+    (⟨some 27,some 52,none,some 48,none⟩,.early 3 4 8 2 5 34)]),
+   (some 28,none,[
+    (⟨some 28,none,some 27,some 45,none⟩,.early 2 2 43 3 2 0),
+    (⟨some 28,none,some 7,some 41,none⟩,.early 2 2 48 2 2 0),
+    (⟨some 28,none,some 7,some 33,none⟩,.early 2 2 52 2 2 0),
+    (⟨some 28,none,some 32,some 45,none⟩,.early 7 4 92 10 5 0),
+    (⟨some 28,none,some 58,some 45,none⟩,.early 2 2 47 3 2 0),
+    (⟨some 28,none,some 22,some 41,none⟩,.early 2 2 53 5 2 0),
+    (⟨some 28,none,some 8,some 32,none⟩,.early 2 3 16 2 2 37)]),
+   (some 28,some 45,[
+    (⟨some 28,some 45,some 59,none,none⟩,.drift 2 4 28 true 1 0),
+    (⟨some 28,some 45,none,some 7,none⟩,.drift 2 2 18 true 1 0),
+    (⟨some 28,some 45,some 60,none,none⟩,.early 2 5 18 3 3 27),
+    (⟨some 28,some 45,some 24,none,none⟩,.drift 2 4 36 true 1 0)]),
+   (some 28,some 47,[
+    (⟨some 28,some 47,some 27,none,none⟩,.drift 3 3 24 true 1 0)]),
+   (some 28,some 49,[
+    (⟨some 28,some 49,none,some 58,none⟩,.drift 3 2 4 false 64 0)]),
+   (some 28,some 50,[
+    (⟨some 28,some 50,none,some 8,none⟩,.early 2 3 16 2 2 37),
+    (⟨some 28,some 50,some 60,none,none⟩,.early 2 4 33 2 5 4)])]
+
+theorem sparse02p0Ok : safe .one sparse02p0=true := by decide +kernel
+
+def sparse02p1 : Batch :=
+  [(some 30,none,[
+    (⟨some 30,none,some 22,some 17,none⟩,.drift 5 2 6 false 64 0),
+    (⟨some 30,none,some 8,some 17,none⟩,.drift 5 2 32 false 11 0),
+    (⟨some 30,none,some 64,some 17,none⟩,.early 2 3 21 2 2 40),
+    (⟨some 30,none,some 7,some 58,none⟩,.early 2 4 23 2 5 44),
+    (⟨some 30,none,some 7,some 17,none⟩,.stop 5 2 39 1),
+    (⟨some 30,none,some 42,some 51,none⟩,.early 2 3 20 2 2 35),
+    (⟨some 30,none,some 48,some 51,none⟩,.early 2 3 20 2 2 37),
+    (⟨some 30,none,some 53,some 17,none⟩,.early 5 6 58 7 6 0),
+    (⟨some 30,none,some 62,some 17,none⟩,.early 2 3 21 2 2 38),
+    (⟨some 30,none,some 39,some 17,none⟩,.early 2 3 21 2 2 40),
+    (⟨some 30,none,some 4,some 17,none⟩,.early 2 3 21 2 2 48),
+    (⟨some 30,none,some 35,some 17,none⟩,.early 2 3 21 2 2 48),
+    (⟨some 30,none,some 49,some 8,none⟩,.early 7 4 62 9 4 0),
+    (⟨some 30,none,some 49,some 58,none⟩,.early 7 4 52 9 4 0),
+    (⟨some 30,none,some 8,some 45,none⟩,.early 5 6 54 7 6 0),
+    (⟨some 30,none,some 47,some 17,none⟩,.early 5 6 60 7 6 0),
+    (⟨some 30,none,some 60,some 45,none⟩,.early 5 6 68 6 7 0),
+    (⟨some 30,none,some 7,some 8,none⟩,.early 2 4 25 2 5 44),
+    (⟨some 30,none,some 64,some 45,none⟩,.early 5 6 48 7 6 0)]),
+   (some 30,some 17,[
+    (⟨some 30,some 17,none,some 7,none⟩,.stop 2 3 40 1),
+    (⟨some 30,some 17,none,some 22,none⟩,.drift 5 2 3 false 53 3),
+    (⟨some 30,some 17,some 60,none,none⟩,.drift 3 2 0 false 35 4),
+    (⟨some 30,some 17,some 26,none,none⟩,.early 2 5 33 1 11 0),
+    (⟨some 30,some 17,some 58,none,none⟩,.drift 3 2 0 false 36 4),
+    (⟨some 30,some 17,some 10,none,none⟩,.drift 3 2 0 false 38 4),
+    (⟨some 30,some 17,some 42,none,none⟩,.drift 3 2 0 false 38 4),
+    (⟨some 30,some 17,some 12,none,none⟩,.drift 3 2 0 false 40 4),
+    (⟨some 30,some 17,some 48,none,none⟩,.drift 3 2 0 false 40 4),
+    (⟨some 30,some 17,some 51,none,none⟩,.early 7 4 70 9 4 0),
+    (⟨some 30,some 17,some 28,none,none⟩,.drift 3 2 3 false 48 1),
+    (⟨some 30,some 17,some 4,none,none⟩,.drift 3 2 4 false 48 0),
+    (⟨some 30,some 17,some 64,none,none⟩,.drift 3 2 0 false 40 4),
+    (⟨some 30,some 17,some 62,none,none⟩,.drift 3 2 4 false 50 0),
+    (⟨some 30,some 17,some 39,none,none⟩,.drift 3 2 4 false 52 0),
+    (⟨some 30,some 17,some 22,none,none⟩,.early 2 4 61 6 5 0),
+    (⟨some 30,some 17,some 53,none,none⟩,.early 2 4 70 2 6 0),
+    (⟨some 30,some 17,some 35,none,none⟩,.drift 3 2 4 false 60 0)]),
+   (some 30,some 43,[
+    (⟨some 30,some 43,some 25,none,none⟩,.drift 3 2 16 false 6 0)]),
+   (some 30,some 45,[
+    (⟨some 30,some 45,some 26,none,none⟩,.drift 3 2 9 false 4 0),
+    (⟨some 30,some 45,some 25,none,none⟩,.drift 3 2 9 false 4 0),
+    (⟨some 30,some 45,some 10,none,none⟩,.early 2 4 58 2 6 0),
+    (⟨some 30,some 45,some 12,none,none⟩,.early 2 4 60 2 6 0),
+    (⟨some 30,some 45,none,some 7,none⟩,.early 5 2 18 5 2 4),
+    (⟨some 30,some 45,some 8,none,none⟩,.early 2 4 66 2 6 0),
+    (⟨some 30,some 45,some 58,none,none⟩,.early 2 4 56 2 6 0),
+    (⟨some 30,some 45,some 22,none,none⟩,.early 2 4 48 5 5 0),
+    (⟨some 30,some 45,some 64,none,none⟩,.early 2 4 60 2 6 0)]),
+   (some 30,some 47,[
+    (⟨some 30,some 47,some 25,none,none⟩,.drift 3 2 15 false 4 0),
+    (⟨some 30,some 47,some 42,none,none⟩,.early 2 4 40 3 4 7),
+    (⟨some 30,some 47,some 48,none,none⟩,.early 2 4 38 3 4 7)]),
+   (some 30,some 49,[
+    (⟨some 30,some 49,none,some 25,none⟩,.drift 3 2 9 false 4 0),
+    (⟨some 30,some 49,none,some 58,none⟩,.early 2 4 56 2 6 0),
+    (⟨some 30,some 49,none,some 8,none⟩,.early 2 4 66 2 6 0),
+    (⟨some 30,some 49,none,some 43,none⟩,.early 2 13 41 2 13 39)]),
+   (some 30,some 50,[
+    (⟨some 30,some 50,none,some 25,none⟩,.drift 3 2 9 false 4 0),
+    (⟨some 30,some 50,some 41,none,none⟩,.early 2 2 37 3 3 9),
+    (⟨some 30,some 50,none,some 43,none⟩,.early 2 4 45 2 5 22)]),
+   (some 31,none,[
+    (⟨some 31,none,some 7,some 41,none⟩,.early 7 2 26 7 2 16),
+    (⟨some 31,none,some 7,some 33,none⟩,.early 7 2 28 7 2 16),
+    (⟨some 31,none,some 27,some 45,none⟩,.early 5 2 23 5 2 15),
+    (⟨some 31,none,some 32,some 45,none⟩,.early 7 2 42 11 2 4),
+    (⟨some 31,none,some 49,some 22,none⟩,.early 2 3 21 5 3 0),
+    (⟨some 31,none,some 60,some 45,none⟩,.early 5 6 64 7 6 0),
+    (⟨some 31,none,some 8,some 45,none⟩,.early 2 13 59 2 14 0),
+    (⟨some 31,none,some 49,some 8,none⟩,.early 2 3 39 2 4 0)]),
+   (some 31,some 32,[
+    (⟨some 31,some 32,some 25,none,none⟩,.drift 3 2 10 false 6 0),
+    (⟨some 31,some 32,none,some 25,none⟩,.early 2 25 76 4 25 0),
+    (⟨some 31,some 32,none,some 41,none⟩,.early 2 25 72 4 25 0)]),
+   (some 31,some 43,[
+    (⟨some 31,some 43,some 25,none,none⟩,.early 3 2 10 3 2 4)]),
+   (some 31,some 45,[
+    (⟨some 31,some 45,some 25,none,none⟩,.drift 3 2 9 false 4 0),
+    (⟨some 31,some 45,some 59,none,none⟩,.early 3 2 14 3 2 4),
+    (⟨some 31,some 45,some 8,none,none⟩,.early 4 3 4 3 3 35),
+    (⟨some 31,some 45,some 24,none,none⟩,.early 3 2 18 3 2 4)])]
+
+theorem sparse02p1Ok : safe .one sparse02p1=true := by decide +kernel
+
+def sparse02p2 : Batch :=
+  [(some 31,some 45,[
+    (⟨some 31,some 45,some 58,none,none⟩,.early 4 3 4 3 3 25),
+    (⟨some 31,some 45,some 22,none,none⟩,.early 2 5 25 5 5 0),
+    (⟨some 31,some 45,none,some 7,none⟩,.early 5 2 18 5 2 12)]),
+   (some 31,some 46,[
+    (⟨some 31,some 46,some 25,none,none⟩,.drift 3 2 9 false 4 0)]),
+   (some 31,some 47,[
+    (⟨some 31,some 47,some 25,none,none⟩,.early 3 2 8 3 2 4),
+    (⟨some 31,some 47,some 27,none,none⟩,.drift 3 3 21 true 4 1),
+    (⟨some 31,some 47,some 48,none,none⟩,.early 3 4 7 2 5 15),
+    (⟨some 31,some 47,some 42,none,none⟩,.early 3 4 7 2 5 17),
+    (⟨some 31,some 47,some 44,none,none⟩,.early 3 4 8 2 5 18),
+    (⟨some 31,some 47,some 50,none,none⟩,.early 3 4 7 2 5 19)]),
+   (some 31,some 49,[
+    (⟨some 31,some 49,none,some 25,none⟩,.drift 3 2 9 false 4 0),
+    (⟨some 31,some 49,none,some 8,none⟩,.early 4 3 4 3 3 35),
+    (⟨some 31,some 49,none,some 58,none⟩,.early 4 3 4 3 3 25)]),
+   (some 31,some 50,[
+    (⟨some 31,some 50,none,some 25,none⟩,.drift 3 2 9 false 4 0),
+    (⟨some 31,some 50,some 41,none,none⟩,.early 3 3 9 2 3 18)]),
+   (some 31,some 52,[
+    (⟨some 31,some 52,none,some 42,none⟩,.early 3 4 7 2 5 19),
+    (⟨some 31,some 52,none,some 48,none⟩,.early 3 4 8 2 5 18),
+    (⟨some 31,some 52,none,some 46,none⟩,.early 2 5 23 3 3 12),
+    (⟨some 31,some 52,none,some 52,none⟩,.early 2 5 21 3 3 14),
+    (⟨some 31,some 52,none,some 51,none⟩,.early 2 5 21 3 3 18)]),
+   (some 32,none,[
+    (⟨some 32,none,some 47,some 25,none⟩,.drift 2 3 16 false 6 0),
+    (⟨some 32,none,some 49,some 25,none⟩,.drift 7 2 17 false 5 0),
+    (⟨some 32,none,some 22,some 17,none⟩,.drift 5 2 6 false 62 0),
+    (⟨some 32,none,some 8,some 17,none⟩,.drift 5 2 30 false 11 0),
+    (⟨some 32,none,some 7,some 17,none⟩,.stop 5 2 37 1),
+    (⟨some 32,none,some 7,some 58,none⟩,.early 2 4 21 2 5 42),
+    (⟨some 32,none,some 7,some 41,none⟩,.early 7 2 26 7 2 6),
+    (⟨some 32,none,some 62,some 25,none⟩,.early 2 3 23 1 7 0),
+    (⟨some 32,none,some 39,some 25,none⟩,.early 2 3 25 1 7 0),
+    (⟨some 32,none,some 49,some 8,none⟩,.early 7 4 60 9 4 0),
+    (⟨some 32,none,some 35,some 25,none⟩,.early 2 3 23 2 3 19),
+    (⟨some 32,none,some 49,some 58,none⟩,.early 7 4 50 9 4 0),
+    (⟨some 32,none,some 8,some 45,none⟩,.early 5 6 52 7 6 0),
+    (⟨some 32,none,some 47,some 17,none⟩,.early 5 6 56 7 6 0),
+    (⟨some 32,none,some 60,some 25,none⟩,.stop 2 3 23 (-2)),
+    (⟨some 32,none,some 26,some 46,none⟩,.early 5 2 33 8 2 0),
+    (⟨some 32,none,some 26,some 52,none⟩,.early 5 2 35 8 2 0),
+    (⟨some 32,none,some 22,some 25,none⟩,.early 2 3 25 3 7 0),
+    (⟨some 32,none,some 7,some 8,none⟩,.early 2 4 23 2 5 42),
+    (⟨some 32,none,some 64,some 45,none⟩,.early 5 6 46 7 6 0),
+    (⟨some 32,none,some 60,some 45,none⟩,.early 5 6 66 6 7 0),
+    (⟨some 32,none,some 8,some 22,none⟩,.early 2 4 21 2 5 46)]),
+   (some 32,some 17,[
+    (⟨some 32,some 17,none,some 7,none⟩,.stop 2 3 38 1),
+    (⟨some 32,some 17,none,some 22,none⟩,.drift 5 2 3 false 51 3),
+    (⟨some 32,some 17,some 60,none,none⟩,.drift 3 2 0 false 33 4),
+    (⟨some 32,some 17,some 58,none,none⟩,.drift 3 2 0 false 34 4),
+    (⟨some 32,some 17,some 42,none,none⟩,.drift 3 2 0 false 36 4),
+    (⟨some 32,some 17,some 48,none,none⟩,.drift 3 2 0 false 38 4),
+    (⟨some 32,some 17,some 10,none,none⟩,.drift 3 2 0 false 36 4),
+    (⟨some 32,some 17,some 4,none,none⟩,.drift 3 2 4 false 46 0),
+    (⟨some 32,some 17,some 12,none,none⟩,.drift 3 2 0 false 38 4),
+    (⟨some 32,some 17,some 64,none,none⟩,.drift 3 2 0 false 38 4),
+    (⟨some 32,some 17,some 51,none,none⟩,.early 7 4 66 9 4 0),
+    (⟨some 32,some 17,some 26,none,none⟩,.early 2 4 69 6 5 0),
+    (⟨some 32,some 17,some 28,none,none⟩,.drift 3 2 3 false 46 1),
+    (⟨some 32,some 17,some 62,none,none⟩,.drift 3 2 4 false 48 0),
+    (⟨some 32,some 17,some 39,none,none⟩,.drift 3 2 4 false 50 0),
+    (⟨some 32,some 17,some 35,none,none⟩,.drift 3 2 4 false 58 0),
+    (⟨some 32,some 17,some 22,none,none⟩,.early 2 4 57 6 5 0),
+    (⟨some 32,some 17,some 53,none,none⟩,.early 2 4 66 2 6 0)]),
+   (some 32,some 25,[
+    (⟨some 32,some 25,some 28,none,none⟩,.drift 3 2 9 false 10 1),
+    (⟨some 32,some 25,some 26,none,none⟩,.drift 3 2 14 false 12 0),
+    (⟨some 32,some 25,some 22,none,none⟩,.drift 3 2 0 false 22 4),
+    (⟨some 32,some 25,some 58,none,none⟩,.stop 3 2 27 5),
+    (⟨some 32,some 25,some 41,none,none⟩,.drift 3 2 14 false 5 0),
+    (⟨some 32,some 25,some 42,none,none⟩,.drift 3 2 14 false 5 0),
+    (⟨some 32,some 25,some 48,none,none⟩,.drift 3 2 14 false 7 0),
+    (⟨some 32,some 25,some 10,none,none⟩,.stop 3 2 29 5),
+    (⟨some 32,some 25,some 53,none,none⟩,.stop 3 2 25 3),
+    (⟨some 32,some 25,some 12,none,none⟩,.stop 3 2 31 5),
+    (⟨some 32,some 25,some 64,none,none⟩,.stop 3 2 31 5),
+    (⟨some 32,some 25,some 51,none,none⟩,.drift 3 2 14 false 6 0),
+    (⟨some 32,some 25,some 35,none,none⟩,.early 3 2 20 3 2 16),
+    (⟨some 32,some 25,some 4,none,none⟩,.stop 3 2 45 7),
+    (⟨some 32,some 25,some 62,none,none⟩,.early 2 13 43 1 17 0),
+    (⟨some 32,some 25,some 60,none,none⟩,.stop 3 2 20 (-2)),
+    (⟨some 32,some 25,some 39,none,none⟩,.early 2 13 45 1 17 0)]),
+   (some 32,some 45,[
+    (⟨some 32,some 45,none,some 7,none⟩,.early 5 2 18 5 2 6),
+    (⟨some 32,some 45,some 26,none,none⟩,.early 2 25 70 2 29 0),
+    (⟨some 32,some 45,some 10,none,none⟩,.early 2 4 56 2 6 0),
+    (⟨some 32,some 45,some 12,none,none⟩,.early 2 4 58 2 6 0),
+    (⟨some 32,some 45,some 8,none,none⟩,.early 2 4 64 2 6 0),
+    (⟨some 32,some 45,some 58,none,none⟩,.early 2 4 54 2 6 0),
+    (⟨some 32,some 45,some 22,none,none⟩,.early 2 4 46 5 5 0),
+    (⟨some 32,some 45,some 64,none,none⟩,.early 2 4 58 2 6 0)]),
+   (some 32,some 47,[
+    (⟨some 32,some 47,some 42,none,none⟩,.early 2 4 38 3 4 7),
+    (⟨some 32,some 47,some 48,none,none⟩,.early 2 4 36 3 4 7)]),
+   (some 32,some 49,[
+    (⟨some 32,some 49,none,some 58,none⟩,.early 2 4 54 2 6 0),
+    (⟨some 32,some 49,none,some 8,none⟩,.early 2 4 64 2 6 0)]),
+   (some 32,some 50,[
+    (⟨some 32,some 50,some 41,none,none⟩,.early 2 2 35 3 3 9)])]
+
+theorem sparse02p2Ok : safe .one sparse02p2=true := by decide +kernel
+
+def sparse02p3 : Batch :=
+  [(some 32,some 50,[
+    (⟨some 32,some 50,some 51,none,none⟩,.early 2 3 14 2 2 33)]),
+   (some 33,none,[
+    (⟨some 33,none,some 7,some 41,none⟩,.early 7 2 28 7 2 22),
+    (⟨some 33,none,some 7,some 33,none⟩,.early 7 2 28 7 2 22),
+    (⟨some 33,none,some 25,some 45,none⟩,.stop 5 2 19 2),
+    (⟨some 33,none,some 25,some 46,none⟩,.stop 5 2 19 2),
+    (⟨some 33,none,some 25,some 52,none⟩,.stop 5 2 21 2),
+    (⟨some 33,none,some 49,some 25,none⟩,.stop 7 2 23 2),
+    (⟨some 33,none,some 50,some 25,none⟩,.stop 7 2 23 2),
+    (⟨some 33,none,some 44,some 25,none⟩,.stop 7 2 25 2),
+    (⟨some 33,none,some 27,some 45,none⟩,.stop 5 2 27 1),
+    (⟨some 33,none,some 32,some 25,none⟩,.stop 7 2 33 2),
+    (⟨some 33,none,some 8,some 4,none⟩,.early 7 2 77 7 3 0),
+    (⟨some 33,none,some 26,some 45,none⟩,.stop 5 2 19 1),
+    (⟨some 33,none,some 26,some 46,none⟩,.stop 5 2 19 1),
+    (⟨some 33,none,some 26,some 52,none⟩,.stop 5 2 21 1),
+    (⟨some 33,none,some 8,some 5,none⟩,.drift 7 2 29 false 5 0)]),
+   (some 33,some 5,[
+    (⟨some 33,some 5,none,some 51,none⟩,.drift 2 2 8 false 7 0),
+    (⟨some 33,some 5,none,some 5,none⟩,.drift 2 2 10 false 5 2),
+    (⟨some 33,some 5,none,some 25,none⟩,.stop 2 2 20 2),
+    (⟨some 33,some 5,none,some 37,none⟩,.stop 2 2 18 5),
+    (⟨some 33,some 5,none,some 65,none⟩,.stop 2 2 18 5),
+    (⟨some 33,some 5,none,some 22,none⟩,.early 2 4 18 6 4 0),
+    (⟨some 33,some 5,none,some 19,none⟩,.stop 2 2 19 4),
+    (⟨some 33,some 5,none,some 17,none⟩,.early 2 2 27 2 3 0),
+    (⟨some 33,some 5,none,some 20,none⟩,.stop 2 2 29 4),
+    (⟨some 33,some 5,none,some 58,none⟩,.early 2 4 28 3 5 0),
+    (⟨some 33,some 5,none,some 4,none⟩,.early 2 4 15 4 4 1),
+    (⟨some 33,some 5,none,some 18,none⟩,.early 2 4 16 4 4 0)]),
+   (some 33,some 28,[
+    (⟨some 33,some 28,none,some 58,none⟩,.early 2 2 17 3 2 0),
+    (⟨some 33,some 28,none,some 17,none⟩,.stop 2 2 21 1),
+    (⟨some 33,some 28,none,some 18,none⟩,.stop 2 2 21 4),
+    (⟨some 33,some 28,none,some 20,none⟩,.drift 2 2 0 false 22 3),
+    (⟨some 33,some 28,none,some 65,none⟩,.stop 2 2 23 4),
+    (⟨some 33,some 28,none,some 29,none⟩,.stop 2 2 32 3),
+    (⟨some 33,some 28,none,some 37,none⟩,.stop 2 2 30 3),
+    (⟨some 33,some 28,none,some 19,none⟩,.stop 2 2 30 3),
+    (⟨some 33,some 28,none,some 8,none⟩,.early 3 2 2 2 2 17),
+    (⟨some 33,some 28,none,some 4,none⟩,.early 3 2 6 2 2 19),
+    (⟨some 33,some 28,some 41,none,none⟩,.drift 3 2 12 false 6 0),
+    (⟨some 33,some 28,some 25,none,none⟩,.stop 3 2 19 2),
+    (⟨some 33,some 28,some 26,none,none⟩,.stop 3 2 19 1),
+    (⟨some 33,some 28,some 18,none,none⟩,.early 3 2 15 4 2 0),
+    (⟨some 33,some 28,some 30,none,none⟩,.drift 3 2 12 false 7 0),
+    (⟨some 33,some 28,some 29,none,none⟩,.drift 3 2 12 false 7 0),
+    (⟨some 33,some 28,some 62,none,none⟩,.early 3 2 15 4 2 0),
+    (⟨some 33,some 28,some 39,none,none⟩,.early 3 2 17 4 2 0),
+    (⟨some 33,some 28,some 65,none,none⟩,.stop 3 2 17 5),
+    (⟨some 33,some 28,some 22,none,none⟩,.early 3 2 17 6 2 0),
+    (⟨some 33,some 28,some 19,none,none⟩,.stop 3 2 18 4),
+    (⟨some 33,some 28,some 17,none,none⟩,.early 2 4 0 3 3 26),
+    (⟨some 33,some 28,some 58,none,none⟩,.early 3 2 27 3 3 0),
+    (⟨some 33,some 28,some 35,none,none⟩,.early 3 2 25 4 2 0),
+    (⟨some 33,some 28,some 4,none,none⟩,.early 4 3 1 3 3 14),
+    (⟨some 33,some 28,some 28,none,none⟩,.early 4 3 11 3 3 24),
+    (⟨some 33,some 28,some 51,none,none⟩,.early 4 3 11 3 3 26),
+    (⟨some 33,some 28,some 7,none,none⟩,.early 3 2 15 2 2 10),
+    (⟨some 33,some 28,some 20,none,none⟩,.stop 3 2 28 4),
+    (⟨some 33,some 28,some 2,none,none⟩,.stop 3 2 14 (-1)),
+    (⟨some 33,some 28,some 10,none,none⟩,.early 4 3 11 3 3 14),
+    (⟨some 33,some 28,some 12,none,none⟩,.early 4 3 9 3 3 14),
+    (⟨some 33,some 28,some 64,none,none⟩,.early 4 3 10 3 3 15),
+    (⟨some 33,some 28,some 33,none,none⟩,.stop 3 2 18 1),
+    (⟨some 33,some 28,some 37,none,none⟩,.stop 3 2 17 5)]),
+   (some 33,some 43,[
+    (⟨some 33,some 43,some 25,none,none⟩,.stop 2 2 17 2),
+    (⟨some 33,some 43,some 65,none,none⟩,.stop 2 2 15 4),
+    (⟨some 33,some 43,some 22,none,none⟩,.early 2 2 15 5 2 0),
+    (⟨some 33,some 43,some 32,none,none⟩,.early 2 4 22 4 4 0)]),
+   (some 33,some 44,[
+    (⟨some 33,some 44,none,some 25,none⟩,.stop 2 2 18 2),
+    (⟨some 33,some 44,none,some 17,none⟩,.early 2 2 25 2 3 0)]),
+   (some 33,some 45,[
+    (⟨some 33,some 45,some 25,none,none⟩,.stop 3 2 15 2),
+    (⟨some 33,some 45,some 26,none,none⟩,.stop 3 2 15 1),
+    (⟨some 33,some 45,some 22,none,none⟩,.drift 2 2 0 false 14 3),
+    (⟨some 33,some 45,some 27,none,none⟩,.stop 2 2 16 1),
+    (⟨some 33,some 45,some 10,none,none⟩,.early 2 2 17 3 2 0),
+    (⟨some 33,some 45,some 12,none,none⟩,.early 2 2 19 3 2 0),
+    (⟨some 33,some 45,some 59,none,none⟩,.early 1 3 0 2 2 20),
+    (⟨some 33,some 45,some 24,none,none⟩,.early 2 2 25 4 3 0),
+    (⟨some 33,some 45,some 58,none,none⟩,.early 2 2 15 3 2 0),
+    (⟨some 33,some 45,some 60,none,none⟩,.stop 2 2 30 (-4))]),
+   (some 33,some 47,[
+    (⟨some 33,some 47,none,some 25,none⟩,.stop 2 2 17 2),
+    (⟨some 33,some 47,none,some 18,none⟩,.early 2 2 13 3 2 0),
+    (⟨some 33,some 47,none,some 17,none⟩,.early 1 3 0 2 2 22),
+    (⟨some 33,some 47,none,some 5,none⟩,.drift 2 2 10 false 5 0),
+    (⟨some 33,some 47,none,some 65,none⟩,.stop 2 2 15 4),
+    (⟨some 33,some 47,none,some 20,none⟩,.stop 2 2 26 3),
+    (⟨some 33,some 47,none,some 19,none⟩,.stop 2 2 16 3),
+    (⟨some 33,some 47,none,some 8,none⟩,.early 2 2 33 2 3 0),
+    (⟨some 33,some 47,none,some 4,none⟩,.early 3 2 1 2 2 12),
+    (⟨some 33,some 47,none,some 58,none⟩,.early 2 2 23 2 3 0),
+    (⟨some 33,some 47,none,some 22,none⟩,.early 2 2 15 5 2 0),
+    (⟨some 33,some 47,none,some 7,none⟩,.early 1 3 0 2 2 30),
+    (⟨some 33,some 47,none,some 37,none⟩,.stop 2 2 15 4),
+    (⟨some 33,some 47,none,some 32,none⟩,.early 2 4 22 4 4 0)]),
+   (some 33,some 49,[
+    (⟨some 33,some 49,none,some 25,none⟩,.stop 3 2 15 2),
+    (⟨some 33,some 49,none,some 58,none⟩,.early 2 2 15 3 2 0),
+    (⟨some 33,some 49,some 25,none,none⟩,.stop 7 2 25 2)]),
+   (some 33,some 52,[
+    (⟨some 33,some 52,some 25,none,none⟩,.stop 2 2 18 2),
+    (⟨some 33,some 52,some 26,none,none⟩,.stop 2 2 18 1),
+    (⟨some 33,some 52,none,some 5,none⟩,.early 3 2 13 2 2 10),
+    (⟨some 33,some 52,none,some 41,none⟩,.early 3 2 9 2 2 10),
+    (⟨some 33,some 52,some 17,none,none⟩,.early 2 2 25 2 3 0)]),
+   (some 34,none,[
+    (⟨some 34,none,some 27,some 45,none⟩,.stop 5 2 27 4),
+    (⟨some 34,none,some 42,some 65,none⟩,.early 5 2 35 7 2 17),
+    (⟨some 34,none,some 48,some 65,none⟩,.early 5 2 35 7 2 17),
+    (⟨some 34,none,some 65,some 43,none⟩,.stop 5 2 40 8),
+    (⟨some 34,none,some 22,some 65,none⟩,.early 5 6 38 9 6 0),
+    (⟨some 34,none,some 65,some 65,none⟩,.stop 5 2 38 8),
+    (⟨some 34,none,some 8,some 45,none⟩,.early 5 6 90 6 7 0),
+    (⟨some 34,none,some 8,some 65,none⟩,.early 5 6 72 6 7 0),
+    (⟨some 34,none,some 60,some 45,none⟩,.early 5 6 32 7 6 0),
+    (⟨some 34,none,some 47,some 65,none⟩,.stop 5 2 40 8)]),
+   (some 34,some 43,[
+    (⟨some 34,some 43,some 65,none,none⟩,.stop 7 2 48 10)]),
+   (some 34,some 45,[
+    (⟨some 34,some 45,some 60,none,none⟩,.early 3 6 17 6 5 27),
+    (⟨some 34,some 45,some 58,none,none⟩,.early 2 4 60 2 6 0),
+    (⟨some 34,some 45,some 22,none,none⟩,.early 2 4 26 2 8 0)]),
+   (some 34,some 47,[
+    (⟨some 34,some 47,some 29,none,none⟩,.drift 2 2 17 false 3 0),
+    (⟨some 34,some 47,some 27,none,none⟩,.stop 2 3 103 (-10))]),
+   (some 34,some 49,[
+    (⟨some 34,some 49,none,some 8,none⟩,.drift 3 2 4 false 100 0),
+    (⟨some 34,some 49,none,some 58,none⟩,.early 2 4 60 2 6 0)]),
+   (some 34,some 52,[
+    (⟨some 34,some 52,none,some 48,none⟩,.early 2 4 22 3 4 11)]),
+   (some 34,some 65,[
+    (⟨some 34,some 65,none,some 51,none⟩,.stop 3 2 32 6)])]
+
+theorem sparse02p3Ok : safe .one sparse02p3=true := by decide +kernel
+
+def sparse02p4 : Batch :=
+  [(some 34,some 65,[
+    (⟨some 34,some 65,some 29,none,none⟩,.stop 2 2 23 2),
+    (⟨some 34,some 65,none,some 65,none⟩,.stop 3 2 30 6),
+    (⟨some 34,some 65,none,some 29,none⟩,.stop 3 2 32 2),
+    (⟨some 34,some 65,none,some 37,none⟩,.stop 3 2 30 6),
+    (⟨some 34,some 65,none,some 22,none⟩,.early 5 2 57 6 2 0),
+    (⟨some 34,some 65,none,some 8,none⟩,.drift 5 2 14 false 82 1),
+    (⟨some 34,some 65,none,some 58,none⟩,.drift 5 2 16 false 68 1),
+    (⟨some 34,some 65,none,some 46,none⟩,.early 3 2 27 5 2 13),
+    (⟨some 34,some 65,none,some 52,none⟩,.early 3 2 27 5 2 13),
+    (⟨some 34,some 65,some 51,none,none⟩,.stop 7 2 48 10)]),
+   (some 35,none,[
+    (⟨some 35,none,some 27,some 45,none⟩,.early 2 4 36 2 4 0),
+    (⟨some 35,none,some 7,some 41,none⟩,.stop 7 2 58 6),
+    (⟨some 35,none,some 7,some 33,none⟩,.stop 7 2 60 6),
+    (⟨some 35,none,some 32,some 45,none⟩,.early 2 4 30 4 4 0),
+    (⟨some 35,none,some 49,some 25,none⟩,.stop 7 2 23 4),
+    (⟨some 35,none,some 50,some 25,none⟩,.stop 7 2 23 9),
+    (⟨some 35,none,some 44,some 25,none⟩,.stop 7 2 25 9),
+    (⟨some 35,none,some 25,some 45,none⟩,.stop 5 2 19 4),
+    (⟨some 35,none,some 25,some 46,none⟩,.stop 5 2 19 7),
+    (⟨some 35,none,some 25,some 52,none⟩,.stop 5 2 21 7),
+    (⟨some 35,none,some 49,some 22,none⟩,.early 2 4 64 5 3 0),
+    (⟨some 35,none,some 30,some 25,none⟩,.stop 7 2 35 9),
+    (⟨some 35,none,some 8,some 45,none⟩,.early 2 4 41 2 5 0),
+    (⟨some 35,none,some 49,some 8,none⟩,.early 7 2 93 7 3 0),
+    (⟨some 35,none,some 60,some 45,none⟩,.early 5 2 47 5 3 0)]),
+   (some 35,some 32,[
+    (⟨some 35,some 32,some 25,none,none⟩,.stop 3 2 17 5),
+    (⟨some 35,some 32,none,some 25,none⟩,.early 2 4 34 4 4 0),
+    (⟨some 35,some 32,none,some 41,none⟩,.early 2 4 30 4 4 0)]),
+   (some 35,some 43,[
+    (⟨some 35,some 43,some 25,none,none⟩,.early 2 4 0 3 3 28)]),
+   (some 35,some 45,[
+    (⟨some 35,some 45,some 25,none,none⟩,.stop 3 2 15 5),
+    (⟨some 35,some 45,some 22,none,none⟩,.early 2 2 19 5 2 0),
+    (⟨some 35,some 45,some 59,none,none⟩,.early 2 2 16 2 2 0),
+    (⟨some 35,some 45,some 24,none,none⟩,.early 2 2 20 2 2 0),
+    (⟨some 35,some 45,some 8,none,none⟩,.early 2 2 37 2 3 0),
+    (⟨some 35,some 45,some 58,none,none⟩,.early 2 2 27 2 3 0),
+    (⟨some 35,some 45,some 60,none,none⟩,.early 4 3 9 3 3 18),
+    (⟨some 35,some 45,none,some 7,none⟩,.stop 5 2 46 4)]),
+   (some 35,some 46,[
+    (⟨some 35,some 46,some 25,none,none⟩,.stop 3 2 15 5),
+    (⟨some 35,some 46,none,some 25,none⟩,.early 2 4 22 3 4 9),
+    (⟨some 35,some 46,none,some 41,none⟩,.early 2 4 20 3 4 9)]),
+   (some 35,some 47,[
+    (⟨some 35,some 47,some 25,none,none⟩,.early 2 4 0 3 3 26),
+    (⟨some 35,some 47,some 27,none,none⟩,.stop 3 3 29 (-11)),
+    (⟨some 35,some 47,some 42,none,none⟩,.early 2 4 14 3 3 8),
+    (⟨some 35,some 47,some 48,none,none⟩,.early 2 4 14 3 3 10)]),
+   (some 35,some 49,[
+    (⟨some 35,some 49,none,some 25,none⟩,.stop 3 2 15 5),
+    (⟨some 35,some 49,none,some 8,none⟩,.early 2 2 37 2 3 0),
+    (⟨some 35,some 49,none,some 58,none⟩,.early 2 2 27 2 3 0),
+    (⟨some 35,some 49,some 25,none,none⟩,.stop 7 2 25 4)]),
+   (some 35,some 50,[
+    (⟨some 35,some 50,none,some 25,none⟩,.stop 3 2 15 5),
+    (⟨some 35,some 50,some 25,none,none⟩,.stop 7 2 25 4),
+    (⟨some 35,some 50,none,some 8,none⟩,.early 2 3 16 2 2 31)]),
+   (some 35,some 52,[
+    (⟨some 35,some 52,none,some 41,none⟩,.early 2 4 20 3 4 9),
+    (⟨some 35,some 52,none,some 42,none⟩,.early 2 4 20 3 4 9),
+    (⟨some 35,some 52,none,some 48,none⟩,.early 2 4 22 3 4 11),
+    (⟨some 35,some 52,none,some 33,none⟩,.early 2 4 22 3 4 11),
+    (⟨some 35,some 52,none,some 51,none⟩,.early 2 4 21 3 2 18)]),
+   (some 36,none,[
+    (⟨some 36,none,some 42,some 65,none⟩,.early 5 2 33 7 2 17),
+    (⟨some 36,none,some 48,some 65,none⟩,.early 5 2 33 7 2 17),
+    (⟨some 36,none,some 65,some 43,none⟩,.stop 5 2 38 8),
+    (⟨some 36,none,some 22,some 65,none⟩,.early 5 6 36 9 6 0),
+    (⟨some 36,none,some 65,some 65,none⟩,.stop 5 2 36 8),
+    (⟨some 36,none,some 8,some 45,none⟩,.early 5 6 88 6 7 0),
+    (⟨some 36,none,some 8,some 65,none⟩,.early 5 6 70 6 7 0),
+    (⟨some 36,none,some 60,some 45,none⟩,.early 5 6 30 7 6 0),
+    (⟨some 36,none,some 47,some 65,none⟩,.stop 5 2 38 8)]),
+   (some 36,some 43,[
+    (⟨some 36,some 43,some 65,none,none⟩,.stop 7 2 46 10)]),
+   (some 36,some 45,[
+    (⟨some 36,some 45,some 60,none,none⟩,.early 3 6 15 6 5 27),
+    (⟨some 36,some 45,some 58,none,none⟩,.early 2 4 58 2 6 0),
+    (⟨some 36,some 45,some 22,none,none⟩,.early 2 4 24 2 8 0)]),
+   (some 36,some 47,[
+    (⟨some 36,some 47,some 29,none,none⟩,.drift 2 2 15 false 3 0),
+    (⟨some 36,some 47,some 27,none,none⟩,.drift 3 3 22 true 11 0)]),
+   (some 36,some 49,[
+    (⟨some 36,some 49,none,some 8,none⟩,.drift 3 2 4 false 98 0),
+    (⟨some 36,some 49,none,some 58,none⟩,.early 2 4 58 2 6 0)]),
+   (some 36,some 52,[
+    (⟨some 36,some 52,none,some 48,none⟩,.early 2 4 20 3 4 11)]),
+   (some 36,some 65,[
+    (⟨some 36,some 65,some 29,none,none⟩,.stop 2 2 21 2),
+    (⟨some 36,some 65,none,some 51,none⟩,.stop 3 2 30 6),
+    (⟨some 36,some 65,none,some 65,none⟩,.stop 3 2 28 6),
+    (⟨some 36,some 65,none,some 29,none⟩,.stop 3 2 30 2),
+    (⟨some 36,some 65,none,some 37,none⟩,.stop 3 2 28 6),
+    (⟨some 36,some 65,none,some 22,none⟩,.early 5 2 55 6 2 0),
+    (⟨some 36,some 65,none,some 8,none⟩,.drift 5 2 14 false 80 1),
+    (⟨some 36,some 65,none,some 58,none⟩,.drift 5 2 16 false 66 1),
+    (⟨some 36,some 65,none,some 46,none⟩,.early 3 2 25 5 2 13),
+    (⟨some 36,some 65,none,some 52,none⟩,.early 3 2 25 5 2 13),
+    (⟨some 36,some 65,some 51,none,none⟩,.stop 7 2 46 10)]),
+   (some 38,none,[
+    (⟨some 38,none,some 50,some 25,none⟩,.stop 7 2 31 9),
+    (⟨some 38,none,some 44,some 25,none⟩,.stop 7 2 33 9),
+    (⟨some 38,none,some 32,some 45,none⟩,.early 2 2 47 2 7 0),
+    (⟨some 38,none,some 49,some 25,none⟩,.stop 7 2 31 4),
+    (⟨some 38,none,some 32,some 25,none⟩,.stop 7 2 41 9),
+    (⟨some 38,none,some 25,some 46,none⟩,.stop 5 2 27 7),
+    (⟨some 38,none,some 25,some 45,none⟩,.stop 5 2 27 4)])]
+
+theorem sparse02p4Ok : safe .one sparse02p4=true := by decide +kernel
+
+def sparse02p5 : Batch :=
+  [(some 38,none,[
+    (⟨some 38,none,some 25,some 52,none⟩,.stop 5 2 29 7),
+    (⟨some 38,none,some 30,some 25,none⟩,.stop 7 2 43 9),
+    (⟨some 38,none,some 8,some 45,none⟩,.early 5 6 44 7 6 0),
+    (⟨some 38,none,some 49,some 8,none⟩,.early 7 4 48 9 4 0),
+    (⟨some 38,none,some 60,some 45,none⟩,.early 5 6 24 7 6 0)]),
+   (some 38,some 32,[
+    (⟨some 38,some 32,some 25,none,none⟩,.stop 3 2 25 5)]),
+   (some 38,some 43,[
+    (⟨some 38,some 43,some 25,none,none⟩,.early 3 2 15 4 2 0)]),
+   (some 38,some 45,[
+    (⟨some 38,some 45,some 25,none,none⟩,.stop 3 2 23 5),
+    (⟨some 38,some 45,some 59,none,none⟩,.early 3 2 19 4 2 0),
+    (⟨some 38,some 45,some 24,none,none⟩,.early 3 2 23 4 2 0),
+    (⟨some 38,some 45,some 8,none,none⟩,.early 2 4 52 2 6 0),
+    (⟨some 38,some 45,some 60,none,none⟩,.early 3 6 14 6 5 28),
+    (⟨some 38,some 45,some 58,none,none⟩,.early 2 4 42 2 6 0),
+    (⟨some 38,some 45,some 22,none,none⟩,.early 2 4 34 5 5 0)]),
+   (some 38,some 46,[
+    (⟨some 38,some 46,some 25,none,none⟩,.stop 3 2 23 5)]),
+   (some 38,some 47,[
+    (⟨some 38,some 47,some 25,none,none⟩,.early 3 2 13 4 2 0),
+    (⟨some 38,some 47,some 27,none,none⟩,.drift 3 3 22 true 9 0),
+    (⟨some 38,some 47,some 48,none,none⟩,.early 2 4 24 3 4 7),
+    (⟨some 38,some 47,some 42,none,none⟩,.early 2 4 26 3 4 7)]),
+   (some 38,some 49,[
+    (⟨some 38,some 49,none,some 25,none⟩,.stop 3 2 23 5),
+    (⟨some 38,some 49,none,some 8,none⟩,.early 2 4 52 2 6 0),
+    (⟨some 38,some 49,none,some 58,none⟩,.early 2 4 42 2 6 0),
+    (⟨some 38,some 49,some 25,none,none⟩,.stop 7 2 33 4)]),
+   (some 38,some 50,[
+    (⟨some 38,some 50,none,some 25,none⟩,.stop 3 2 23 5),
+    (⟨some 38,some 50,some 25,none,none⟩,.stop 7 2 33 4),
+    (⟨some 38,some 50,some 41,none,none⟩,.early 2 2 27 3 3 9)]),
+   (some 38,some 52,[
+    (⟨some 38,some 52,some 25,none,none⟩,.early 2 4 36 1 9 0)]),
+   (some 39,none,[
+    (⟨some 39,none,some 7,some 41,none⟩,.stop 7 2 54 6),
+    (⟨some 39,none,some 7,some 33,none⟩,.stop 7 2 56 6),
+    (⟨some 39,none,some 27,some 45,none⟩,.early 2 2 106 3 2 0),
+    (⟨some 39,none,some 50,some 25,none⟩,.early 7 2 21 8 2 0),
+    (⟨some 39,none,some 44,some 25,none⟩,.early 7 2 23 8 2 0),
+    (⟨some 39,none,some 32,some 45,none⟩,.early 7 4 76 10 5 0),
+    (⟨some 39,none,some 25,some 46,none⟩,.early 5 2 17 6 2 0),
+    (⟨some 39,none,some 25,some 52,none⟩,.early 5 2 19 6 2 0),
+    (⟨some 39,none,some 32,some 25,none⟩,.early 7 2 31 8 2 0),
+    (⟨some 39,none,some 30,some 25,none⟩,.early 7 2 33 8 2 0),
+    (⟨some 39,none,some 8,some 45,none⟩,.early 5 2 63 5 3 0),
+    (⟨some 39,none,some 49,some 8,none⟩,.early 7 2 71 7 3 0),
+    (⟨some 39,none,some 60,some 45,none⟩,.early 5 2 43 5 3 0)]),
+   (some 39,some 32,[
+    (⟨some 39,some 32,some 25,none,none⟩,.early 3 2 15 4 2 0)]),
+   (some 39,some 43,[
+    (⟨some 39,some 43,some 25,none,none⟩,.drift 3 2 17 true 1 0)]),
+   (some 39,some 44,[
+    (⟨some 39,some 44,none,some 25,none⟩,.early 5 2 23 6 2 0)]),
+   (some 39,some 45,[
+    (⟨some 39,some 45,some 25,none,none⟩,.drift 3 2 0 false 13 4),
+    (⟨some 39,some 45,some 59,none,none⟩,.stop 3 2 33 (-9)),
+    (⟨some 39,some 45,some 8,none,none⟩,.early 4 3 6 3 3 35),
+    (⟨some 39,some 45,some 24,none,none⟩,.stop 3 2 41 (-9)),
+    (⟨some 39,some 45,some 58,none,none⟩,.early 4 3 6 3 3 25),
+    (⟨some 39,some 45,some 60,none,none⟩,.stop 3 2 33 (-10)),
+    (⟨some 39,some 45,none,some 7,none⟩,.stop 5 4 41 (-13))]),
+   (some 39,some 46,[
+    (⟨some 39,some 46,some 25,none,none⟩,.early 3 2 13 4 2 0)]),
+   (some 39,some 47,[
+    (⟨some 39,some 47,some 25,none,none⟩,.stop 3 2 21 (-9)),
+    (⟨some 39,some 47,some 22,none,none⟩,.early 2 5 15 3 3 8),
+    (⟨some 39,some 47,some 27,none,none⟩,.stop 3 3 28 (-12))]),
+   (some 39,some 49,[
+    (⟨some 39,some 49,none,some 25,none⟩,.drift 3 2 0 false 13 4),
+    (⟨some 39,some 49,none,some 8,none⟩,.early 4 3 6 3 3 35),
+    (⟨some 39,some 49,none,some 58,none⟩,.early 4 3 6 3 3 25),
+    (⟨some 39,some 49,some 25,none,none⟩,.stop 7 2 65 7)]),
+   (some 39,some 50,[
+    (⟨some 39,some 50,none,some 25,none⟩,.early 3 2 13 4 2 0)]),
+   (some 40,none,[
+    (⟨some 40,none,some 32,some 45,none⟩,.early 2 2 49 2 7 0),
+    (⟨some 40,none,some 49,some 25,none⟩,.early 4 3 11 2 2 32),
+    (⟨some 40,none,some 50,some 25,none⟩,.early 7 4 46 8 5 0),
+    (⟨some 40,none,some 44,some 25,none⟩,.early 7 4 48 8 5 0),
+    (⟨some 40,none,some 25,some 46,none⟩,.early 5 6 38 6 7 0),
+    (⟨some 40,none,some 25,some 52,none⟩,.early 5 6 40 6 7 0),
+    (⟨some 40,none,some 58,some 45,none⟩,.early 5 6 36 7 6 0),
+    (⟨some 40,none,some 8,some 45,none⟩,.early 5 6 46 7 6 0),
+    (⟨some 40,none,some 49,some 8,none⟩,.early 7 4 50 9 4 0),
+    (⟨some 40,none,some 32,some 25,none⟩,.early 7 4 56 8 5 0),
+    (⟨some 40,none,some 30,some 25,none⟩,.early 7 4 58 8 5 0),
+    (⟨some 40,none,some 60,some 45,none⟩,.early 5 6 26 7 6 0)]),
+   (some 40,some 32,[
+    (⟨some 40,some 32,some 25,none,none⟩,.early 2 2 43 4 3 0)]),
+   (some 40,some 43,[
+    (⟨some 40,some 43,some 25,none,none⟩,.early 3 3 13 2 3 28)]),
+   (some 40,some 45,[
+    (⟨some 40,some 45,some 25,none,none⟩,.drift 3 2 0 false 28 4),
+    (⟨some 40,some 45,none,some 7,none⟩,.early 1 6 0 5 2 36),
+    (⟨some 40,some 45,some 59,none,none⟩,.early 2 4 33 2 5 0),
+    (⟨some 40,some 45,some 8,none,none⟩,.early 2 4 54 2 6 0),
+    (⟨some 40,some 45,some 24,none,none⟩,.early 2 4 37 2 5 0),
+    (⟨some 40,some 45,some 60,none,none⟩,.early 3 4 18 2 5 32),
+    (⟨some 40,some 45,some 22,none,none⟩,.early 2 4 36 5 5 0),
+    (⟨some 40,some 45,some 58,none,none⟩,.early 2 4 44 2 6 0)]),
+   (some 40,some 46,[
+    (⟨some 40,some 46,some 25,none,none⟩,.early 2 2 31 3 3 9)]),
+   (some 40,some 47,[
+    (⟨some 40,some 47,some 25,none,none⟩,.early 3 3 11 2 3 28),
+    (⟨some 40,some 47,some 27,none,none⟩,.stop 3 3 37 (-11)),
+    (⟨some 40,some 47,some 48,none,none⟩,.early 2 4 26 3 4 7),
+    (⟨some 40,some 47,some 42,none,none⟩,.early 2 4 28 3 4 7)]),
+   (some 40,some 49,[
+    (⟨some 40,some 49,none,some 25,none⟩,.drift 3 2 0 false 28 4),
+    (⟨some 40,some 49,none,some 8,none⟩,.early 2 4 54 2 6 0),
+    (⟨some 40,some 49,none,some 58,none⟩,.early 2 4 44 2 6 0)]),
+   (some 40,some 50,[
+    (⟨some 40,some 50,none,some 25,none⟩,.drift 3 2 4 false 56 0),
+    (⟨some 40,some 50,some 25,none,none⟩,.early 4 3 11 2 2 34),
+    (⟨some 40,some 50,some 41,none,none⟩,.early 2 2 29 3 3 9)]),
+   (some 40,some 52,[
+    (⟨some 40,some 52,none,some 42,none⟩,.early 2 4 30 3 4 7),
+    (⟨some 40,some 52,none,some 48,none⟩,.early 2 4 29 3 4 8)])]
+
+theorem sparse02p5Ok : safe .one sparse02p5=true := by decide +kernel
+
+def sparse02p6 : Batch :=
+  [(some 40,some 52,[
+    (⟨some 40,some 52,none,some 51,none⟩,.early 2 4 32 3 3 18)]),
+   (some 41,none,[
+    (⟨some 41,none,some 7,some 41,none⟩,.early 7 2 26 7 2 22),
+    (⟨some 41,none,some 7,some 33,none⟩,.early 7 2 28 7 2 24),
+    (⟨some 41,none,some 8,some 4,none⟩,.early 7 2 75 7 3 0),
+    (⟨some 41,none,some 8,some 5,none⟩,.drift 7 2 27 false 5 0)]),
+   (some 41,some 5,[
+    (⟨some 41,some 5,none,some 51,none⟩,.drift 2 2 6 false 7 0),
+    (⟨some 41,some 5,none,some 5,none⟩,.drift 2 2 8 false 5 2),
+    (⟨some 41,some 5,none,some 37,none⟩,.stop 2 2 16 5),
+    (⟨some 41,some 5,none,some 65,none⟩,.stop 2 2 16 5),
+    (⟨some 41,some 5,none,some 22,none⟩,.early 2 4 16 6 4 0),
+    (⟨some 41,some 5,none,some 19,none⟩,.stop 2 2 17 4),
+    (⟨some 41,some 5,none,some 17,none⟩,.early 2 2 25 2 3 0),
+    (⟨some 41,some 5,none,some 20,none⟩,.stop 2 2 27 4),
+    (⟨some 41,some 5,none,some 58,none⟩,.early 2 4 26 3 5 0),
+    (⟨some 41,some 5,none,some 4,none⟩,.early 2 4 13 4 4 1),
+    (⟨some 41,some 5,none,some 18,none⟩,.early 2 4 14 4 4 0)]),
+   (some 41,some 28,[
+    (⟨some 41,some 28,none,some 58,none⟩,.early 2 2 15 3 2 0),
+    (⟨some 41,some 28,none,some 17,none⟩,.stop 2 2 19 1),
+    (⟨some 41,some 28,none,some 18,none⟩,.stop 2 2 19 4),
+    (⟨some 41,some 28,none,some 20,none⟩,.drift 2 2 0 false 20 3),
+    (⟨some 41,some 28,none,some 65,none⟩,.stop 2 2 21 4),
+    (⟨some 41,some 28,none,some 29,none⟩,.stop 2 2 30 3),
+    (⟨some 41,some 28,none,some 37,none⟩,.stop 2 2 28 3),
+    (⟨some 41,some 28,none,some 19,none⟩,.stop 2 2 28 3),
+    (⟨some 41,some 28,none,some 8,none⟩,.early 3 2 2 2 2 15),
+    (⟨some 41,some 28,none,some 4,none⟩,.early 3 2 6 2 2 17),
+    (⟨some 41,some 28,some 41,none,none⟩,.drift 3 2 10 false 4 0),
+    (⟨some 41,some 28,some 25,none,none⟩,.drift 3 2 10 false 5 0),
+    (⟨some 41,some 28,some 26,none,none⟩,.drift 3 2 10 false 5 0),
+    (⟨some 41,some 28,some 18,none,none⟩,.early 3 2 13 4 2 0),
+    (⟨some 41,some 28,some 30,none,none⟩,.drift 3 2 10 false 5 0),
+    (⟨some 41,some 28,some 29,none,none⟩,.drift 3 2 10 false 5 0),
+    (⟨some 41,some 28,some 62,none,none⟩,.early 3 2 13 4 2 0),
+    (⟨some 41,some 28,some 39,none,none⟩,.early 3 2 15 4 2 0),
+    (⟨some 41,some 28,some 65,none,none⟩,.stop 3 2 15 5),
+    (⟨some 41,some 28,some 22,none,none⟩,.early 3 2 15 6 2 0),
+    (⟨some 41,some 28,some 19,none,none⟩,.stop 3 2 16 4),
+    (⟨some 41,some 28,some 17,none,none⟩,.early 2 4 0 3 3 24),
+    (⟨some 41,some 28,some 58,none,none⟩,.early 3 2 25 3 3 0),
+    (⟨some 41,some 28,some 35,none,none⟩,.early 3 2 23 4 2 0),
+    (⟨some 41,some 28,some 28,none,none⟩,.early 4 3 11 3 3 22),
+    (⟨some 41,some 28,some 51,none,none⟩,.early 4 3 11 3 3 24),
+    (⟨some 41,some 28,some 7,none,none⟩,.early 3 2 13 2 2 8),
+    (⟨some 41,some 28,some 20,none,none⟩,.stop 3 2 26 4),
+    (⟨some 41,some 28,some 2,none,none⟩,.stop 3 2 12 (-1)),
+    (⟨some 41,some 28,some 4,none,none⟩,.early 4 3 1 3 3 12),
+    (⟨some 41,some 28,some 10,none,none⟩,.early 4 3 11 3 3 12),
+    (⟨some 41,some 28,some 12,none,none⟩,.early 4 3 9 3 3 12),
+    (⟨some 41,some 28,some 64,none,none⟩,.early 4 3 10 3 3 13),
+    (⟨some 41,some 28,some 33,none,none⟩,.stop 3 2 16 1),
+    (⟨some 41,some 28,some 37,none,none⟩,.stop 3 2 15 5)]),
+   (some 41,some 43,[
+    (⟨some 41,some 43,some 65,none,none⟩,.stop 2 2 13 4),
+    (⟨some 41,some 43,some 22,none,none⟩,.early 2 2 13 5 2 0),
+    (⟨some 41,some 43,some 25,none,none⟩,.early 2 2 13 2 2 7),
+    (⟨some 41,some 43,some 32,none,none⟩,.early 2 4 20 4 4 0)]),
+   (some 41,some 44,[
+    (⟨some 41,some 44,none,some 17,none⟩,.early 2 2 23 2 3 0)]),
+   (some 41,some 45,[
+    (⟨some 41,some 45,some 25,none,none⟩,.drift 2 2 7 false 3 0),
+    (⟨some 41,some 45,some 26,none,none⟩,.drift 2 2 7 false 3 0),
+    (⟨some 41,some 45,some 27,none,none⟩,.drift 2 2 7 false 3 0),
+    (⟨some 41,some 45,some 22,none,none⟩,.drift 2 2 0 false 12 3),
+    (⟨some 41,some 45,some 10,none,none⟩,.early 2 2 15 3 2 0),
+    (⟨some 41,some 45,some 12,none,none⟩,.early 2 2 17 3 2 0),
+    (⟨some 41,some 45,some 59,none,none⟩,.early 1 3 0 2 2 18),
+    (⟨some 41,some 45,some 24,none,none⟩,.early 2 2 23 4 3 0),
+    (⟨some 41,some 45,some 58,none,none⟩,.early 2 2 13 3 2 0),
+    (⟨some 41,some 45,some 60,none,none⟩,.stop 2 2 28 (-4))]),
+   (some 41,some 47,[
+    (⟨some 41,some 47,none,some 18,none⟩,.early 2 2 11 3 2 0),
+    (⟨some 41,some 47,none,some 32,none⟩,.early 2 4 20 4 4 0),
+    (⟨some 41,some 47,none,some 17,none⟩,.early 1 3 0 2 2 20),
+    (⟨some 41,some 47,none,some 5,none⟩,.drift 2 2 8 false 5 0),
+    (⟨some 41,some 47,none,some 65,none⟩,.stop 2 2 13 4),
+    (⟨some 41,some 47,none,some 19,none⟩,.stop 2 2 14 3),
+    (⟨some 41,some 47,none,some 20,none⟩,.stop 2 2 24 3),
+    (⟨some 41,some 47,none,some 4,none⟩,.early 3 2 1 2 2 10),
+    (⟨some 41,some 47,none,some 8,none⟩,.early 2 2 31 2 3 0),
+    (⟨some 41,some 47,none,some 58,none⟩,.early 2 2 21 2 3 0),
+    (⟨some 41,some 47,none,some 22,none⟩,.early 2 2 13 5 2 0),
+    (⟨some 41,some 47,none,some 7,none⟩,.early 1 3 0 2 2 28),
+    (⟨some 41,some 47,some 30,none,none⟩,.early 3 4 8 2 5 4),
+    (⟨some 41,some 47,none,some 37,none⟩,.stop 2 2 13 4),
+    (⟨some 41,some 47,some 27,none,none⟩,.drift 3 3 22 true 3 0)]),
+   (some 41,some 49,[
+    (⟨some 41,some 49,none,some 25,none⟩,.drift 2 2 7 false 3 0),
+    (⟨some 41,some 49,none,some 58,none⟩,.early 2 2 13 3 2 0),
+    (⟨some 41,some 49,none,some 52,none⟩,.early 5 2 13 2 2 14),
+    (⟨some 41,some 49,none,some 43,none⟩,.early 2 2 9 2 2 7)]),
+   (some 41,some 52,[
+    (⟨some 41,some 52,none,some 5,none⟩,.early 3 2 11 2 2 8),
+    (⟨some 41,some 52,none,some 41,none⟩,.early 3 2 9 2 2 8),
+    (⟨some 41,some 52,none,some 33,none⟩,.early 3 2 11 2 2 8),
+    (⟨some 41,some 52,some 17,none,none⟩,.early 2 2 23 2 3 0)]),
+   (some 42,none,[
+    (⟨some 42,none,some 28,some 45,none⟩,.drift 5 2 12 false 13 3),
+    (⟨some 42,none,some 7,some 41,none⟩,.early 7 2 26 7 2 12),
+    (⟨some 42,none,some 7,some 33,none⟩,.early 7 2 28 7 2 12),
+    (⟨some 42,none,some 8,some 5,none⟩,.drift 7 2 27 false 5 0),
+    (⟨some 42,none,some 7,some 5,none⟩,.early 7 2 24 7 2 12),
+    (⟨some 42,none,some 60,some 45,none⟩,.early 5 6 60 6 7 0)]),
+   (some 42,some 5,[
+    (⟨some 42,some 5,none,some 51,none⟩,.drift 2 2 6 false 7 0),
+    (⟨some 42,some 5,none,some 25,none⟩,.drift 2 2 7 false 7 1),
+    (⟨some 42,some 5,none,some 5,none⟩,.drift 2 2 8 false 5 2),
+    (⟨some 42,some 5,none,some 20,none⟩,.early 2 2 17 1 6 0),
+    (⟨some 42,some 5,none,some 18,none⟩,.early 5 2 29 8 2 0),
+    (⟨some 42,some 5,none,some 65,none⟩,.stop 3 2 20 6),
+    (⟨some 42,some 5,none,some 37,none⟩,.stop 3 2 20 6),
+    (⟨some 42,some 5,none,some 7,none⟩,.early 4 3 11 3 3 28),
+    (⟨some 42,some 5,none,some 58,none⟩,.early 5 2 41 5 3 0),
+    (⟨some 42,some 5,none,some 19,none⟩,.stop 3 2 21 5),
+    (⟨some 42,some 5,none,some 8,none⟩,.early 2 3 10 2 2 31),
+    (⟨some 42,some 5,none,some 17,none⟩,.drift 3 2 0 false 31 4),
+    (⟨some 42,some 5,none,some 46,none⟩,.early 3 2 17 5 2 13),
+    (⟨some 42,some 5,none,some 52,none⟩,.early 3 2 17 5 2 13)]),
+   (some 42,some 28,[
+    (⟨some 42,some 28,none,some 29,none⟩,.early 2 4 32 1 7 0),
+    (⟨some 42,some 28,none,some 17,none⟩,.stop 2 4 31 1),
+    (⟨some 42,some 28,none,some 37,none⟩,.early 2 4 30 1 7 0),
+    (⟨some 42,some 28,some 41,none,none⟩,.drift 3 2 10 false 4 0),
+    (⟨some 42,some 28,none,some 20,none⟩,.early 2 4 32 2 6 0),
+    (⟨some 42,some 28,none,some 25,none⟩,.early 2 4 31 3 4 10),
+    (⟨some 42,some 28,none,some 5,none⟩,.early 2 4 29 3 4 10),
+    (⟨some 42,some 28,none,some 19,none⟩,.early 5 2 69 5 3 0),
+    (⟨some 42,some 28,none,some 18,none⟩,.early 5 6 74 6 7 0),
+    (⟨some 42,some 28,none,some 65,none⟩,.early 5 6 76 6 7 0),
+    (⟨some 42,some 28,some 30,none,none⟩,.drift 3 2 10 false 5 0),
+    (⟨some 42,some 28,some 29,none,none⟩,.drift 3 2 10 false 5 0)])]
+
+theorem sparse02p6Ok : safe .one sparse02p6=true := by decide +kernel
+
+def sparse02p7 : Batch :=
+  [(some 42,some 28,[
+    (⟨some 42,some 28,some 51,none,none⟩,.early 3 4 12 2 5 6),
+    (⟨some 42,some 28,some 28,none,none⟩,.early 3 4 12 2 5 8),
+    (⟨some 42,some 28,some 25,none,none⟩,.early 7 2 63 7 3 0),
+    (⟨some 42,some 28,some 5,none,none⟩,.early 7 2 61 7 3 0),
+    (⟨some 42,some 28,some 17,none,none⟩,.early 3 3 13 2 3 28),
+    (⟨some 42,some 28,some 4,none,none⟩,.early 3 4 34 2 5 30),
+    (⟨some 42,some 28,some 18,none,none⟩,.early 3 4 36 2 5 30),
+    (⟨some 42,some 28,some 7,none,none⟩,.early 3 2 13 2 2 8),
+    (⟨some 42,some 28,some 62,none,none⟩,.early 3 4 36 2 5 30),
+    (⟨some 42,some 28,some 39,none,none⟩,.early 3 4 38 2 5 30),
+    (⟨some 42,some 28,some 20,none,none⟩,.stop 7 2 73 9),
+    (⟨some 42,some 28,some 19,none,none⟩,.early 7 2 81 7 3 0),
+    (⟨some 42,some 28,some 35,none,none⟩,.early 2 4 4 3 3 28),
+    (⟨some 42,some 28,some 32,none,none⟩,.early 2 4 4 3 2 27),
+    (⟨some 42,some 28,some 2,none,none⟩,.stop 3 2 12 (-1)),
+    (⟨some 42,some 28,some 58,none,none⟩,.early 3 4 12 2 5 32),
+    (⟨some 42,some 28,some 33,none,none⟩,.stop 3 2 16 1),
+    (⟨some 42,some 28,some 37,none,none⟩,.stop 7 2 34 10),
+    (⟨some 42,some 28,some 10,none,none⟩,.early 3 4 12 2 5 30),
+    (⟨some 42,some 28,some 60,none,none⟩,.early 3 4 48 2 5 30),
+    (⟨some 42,some 28,some 12,none,none⟩,.early 3 4 14 2 5 30),
+    (⟨some 42,some 28,some 64,none,none⟩,.early 3 4 14 2 5 30),
+    (⟨some 42,some 28,none,some 46,none⟩,.early 2 4 29 3 5 11),
+    (⟨some 42,some 28,none,some 52,none⟩,.early 2 4 31 3 5 9)]),
+   (some 42,some 43,[
+    (⟨some 42,some 43,some 25,none,none⟩,.drift 2 2 7 false 4 1),
+    (⟨some 42,some 43,some 65,none,none⟩,.stop 3 2 28 6),
+    (⟨some 42,some 43,some 32,none,none⟩,.early 2 4 4 2 3 25)]),
+   (some 42,some 45,[
+    (⟨some 42,some 45,some 25,none,none⟩,.drift 2 2 7 false 3 0),
+    (⟨some 42,some 45,some 26,none,none⟩,.drift 2 2 7 false 3 0),
+    (⟨some 42,some 45,some 27,none,none⟩,.drift 2 2 7 false 3 0),
+    (⟨some 42,some 45,some 22,none,none⟩,.drift 2 2 0 false 12 3),
+    (⟨some 42,some 45,some 59,none,none⟩,.early 2 4 0 3 3 30),
+    (⟨some 42,some 45,some 10,none,none⟩,.early 2 4 50 2 6 0),
+    (⟨some 42,some 45,some 12,none,none⟩,.early 2 4 54 2 6 0),
+    (⟨some 42,some 45,some 58,none,none⟩,.early 2 4 46 2 6 0),
+    (⟨some 42,some 45,some 24,none,none⟩,.early 3 2 39 5 3 0),
+    (⟨some 42,some 45,some 64,none,none⟩,.early 2 4 74 2 6 0),
+    (⟨some 42,some 45,some 60,none,none⟩,.drift 3 2 4 false 74 0)]),
+   (some 42,some 46,[
+    (⟨some 42,some 46,some 25,none,none⟩,.drift 2 2 7 false 3 0),
+    (⟨some 42,some 46,some 26,none,none⟩,.drift 2 2 7 false 3 0)]),
+   (some 42,some 47,[
+    (⟨some 42,some 47,none,some 25,none⟩,.drift 2 2 7 false 4 1),
+    (⟨some 42,some 47,none,some 5,none⟩,.drift 2 2 8 false 5 0),
+    (⟨some 42,some 47,none,some 20,none⟩,.early 2 4 14 1 7 0),
+    (⟨some 42,some 47,none,some 65,none⟩,.stop 5 2 30 8),
+    (⟨some 42,some 47,none,some 18,none⟩,.early 5 6 26 7 6 0),
+    (⟨some 42,some 47,none,some 19,none⟩,.stop 5 2 42 6),
+    (⟨some 42,some 47,none,some 17,none⟩,.early 5 2 65 5 3 0),
+    (⟨some 42,some 47,none,some 32,none⟩,.early 2 4 4 2 3 25)]),
+   (some 42,some 49,[
+    (⟨some 42,some 49,none,some 25,none⟩,.drift 2 2 7 false 3 0),
+    (⟨some 42,some 49,none,some 58,none⟩,.early 2 4 46 2 6 0),
+    (⟨some 42,some 49,none,some 43,none⟩,.early 2 2 9 2 2 7)]),
+   (some 42,some 50,[
+    (⟨some 42,some 50,none,some 25,none⟩,.drift 2 2 7 false 3 0)]),
+   (some 42,some 52,[
+    (⟨some 42,some 52,some 25,none,none⟩,.drift 2 2 7 false 5 1),
+    (⟨some 42,some 52,some 26,none,none⟩,.drift 2 2 7 false 5 1),
+    (⟨some 42,some 52,none,some 5,none⟩,.early 3 2 11 2 2 8),
+    (⟨some 42,some 52,none,some 48,none⟩,.early 3 2 11 2 2 8),
+    (⟨some 42,some 52,none,some 51,none⟩,.early 3 4 16 2 5 6)]),
+   (some 43,none,[
+    (⟨some 43,none,some 47,some 5,none⟩,.early 2 2 8 2 2 2),
+    (⟨some 43,none,some 49,some 18,none⟩,.early 2 2 11 3 2 0),
+    (⟨some 43,none,some 47,some 18,none⟩,.early 2 2 13 2 3 0),
+    (⟨some 43,none,some 47,some 29,none⟩,.early 2 2 15 3 2 0),
+    (⟨some 43,none,some 47,some 65,none⟩,.early 2 2 15 2 3 0),
+    (⟨some 43,none,some 47,some 20,none⟩,.early 2 3 15 4 2 0),
+    (⟨some 43,none,some 49,some 4,none⟩,.early 3 2 1 2 2 10),
+    (⟨some 43,none,some 49,some 22,none⟩,.early 2 2 13 5 2 0),
+    (⟨some 43,none,some 47,some 37,none⟩,.early 2 2 13 3 2 0),
+    (⟨some 43,none,some 47,some 19,none⟩,.early 2 2 26 2 2 0),
+    (⟨some 43,none,some 49,some 58,none⟩,.early 2 2 21 2 3 0),
+    (⟨some 43,none,some 49,some 8,none⟩,.early 2 2 31 2 3 0),
+    (⟨some 43,none,some 47,some 7,none⟩,.early 1 3 0 2 2 30),
+    (⟨some 43,none,some 8,some 41,none⟩,.early 2 5 71 6 2 0),
+    (⟨some 43,none,some 47,some 22,none⟩,.early 2 4 47 2 3 4),
+    (⟨some 43,none,some 47,some 4,none⟩,.early 2 4 15 2 3 91),
+    (⟨some 43,none,some 8,some 45,none⟩,.early 5 2 71 5 3 0),
+    (⟨some 43,none,some 27,some 58,none⟩,.stop 2 2 32 (-6)),
+    (⟨some 43,none,some 8,some 37,none⟩,.early 2 11 59 7 7 0),
+    (⟨some 43,none,some 8,some 29,none⟩,.early 2 11 61 7 7 0),
+    (⟨some 43,none,some 8,some 4,none⟩,.early 2 3 15 2 2 51),
+    (⟨some 43,none,some 8,some 19,none⟩,.early 6 7 0 2 11 80),
+    (⟨some 43,none,some 27,some 45,none⟩,.stop 5 2 41 3),
+    (⟨some 43,none,some 8,some 18,none⟩,.early 2 3 21 4 2 0),
+    (⟨some 43,none,some 8,some 65,none⟩,.early 2 3 23 4 2 0),
+    (⟨some 43,none,some 58,some 18,none⟩,.early 2 3 23 4 2 0),
+    (⟨some 43,none,some 58,some 65,none⟩,.early 2 3 25 4 2 0),
+    (⟨some 43,none,some 60,some 5,none⟩,.stop 5 2 24 (-6)),
+    (⟨some 43,none,some 8,some 20,none⟩,.early 2 11 61 8 6 0),
+    (⟨some 43,none,some 58,some 37,none⟩,.early 2 11 63 7 7 0),
+    (⟨some 43,none,some 58,some 29,none⟩,.early 2 11 65 7 7 0),
+    (⟨some 43,none,some 58,some 20,none⟩,.early 2 11 65 8 6 0),
+    (⟨some 43,none,some 58,some 45,none⟩,.early 5 2 63 5 3 0),
+    (⟨some 43,none,some 58,some 4,none⟩,.early 2 3 16 2 2 54),
+    (⟨some 43,none,some 60,some 45,none⟩,.stop 5 2 30 (-7)),
+    (⟨some 43,none,some 50,some 17,none⟩,.early 2 4 104 5 2 0)])]
+
+theorem sparse02p7Ok : safe .one sparse02p7=true := by decide +kernel
+
+def sparse02p8 : Batch :=
+  [(some 43,none,[
+    (⟨some 43,none,some 44,some 17,none⟩,.early 2 4 108 5 2 0),
+    (⟨some 43,none,some 58,some 19,none⟩,.early 6 7 0 2 11 84),
+    (⟨some 43,none,some 58,some 41,none⟩,.early 2 5 57 6 2 0)]),
+   (some 43,some 2,[
+    (⟨some 43,some 2,some 25,none,none⟩,.early 2 2 9 2 2 1),
+    (⟨some 43,some 2,some 60,none,none⟩,.stop 2 2 11 (-7)),
+    (⟨some 43,some 2,some 17,none,none⟩,.stop 2 2 16 (-3)),
+    (⟨some 43,some 2,some 49,none,none⟩,.stop 3 2 16 (-1)),
+    (⟨some 43,some 2,some 51,none,none⟩,.early 2 4 19 3 3 9),
+    (⟨some 43,some 2,some 44,none,none⟩,.stop 3 2 18 (-1)),
+    (⟨some 43,some 2,some 50,none,none⟩,.stop 3 2 16 (-1)),
+    (⟨some 43,some 2,none,some 17,none⟩,.stop 5 2 20 (-3))]),
+   (some 43,some 5,[
+    (⟨some 43,some 5,some 51,none,none⟩,.early 2 2 8 2 2 2),
+    (⟨some 43,some 5,some 60,none,none⟩,.drift 2 2 8 true 6 0),
+    (⟨some 43,some 5,some 59,none,none⟩,.drift 2 2 8 true 6 0),
+    (⟨some 43,some 5,some 53,none,none⟩,.drift 2 2 10 true 6 0),
+    (⟨some 43,some 5,some 24,none,none⟩,.drift 2 2 12 true 6 0),
+    (⟨some 43,some 5,some 17,none,none⟩,.early 3 2 6 2 2 13),
+    (⟨some 43,some 5,some 47,none,none⟩,.early 3 4 12 2 5 6),
+    (⟨some 43,some 5,some 27,none,none⟩,.drift 2 3 21 true 6 1),
+    (⟨some 43,some 5,none,some 43,none⟩,.early 3 4 14 2 5 4),
+    (⟨some 43,some 5,none,some 51,none⟩,.early 3 4 16 2 5 2),
+    (⟨some 43,some 5,none,some 17,none⟩,.drift 3 2 6 false 15 3),
+    (⟨some 43,some 5,none,some 29,none⟩,.drift 3 2 0 false 21 5),
+    (⟨some 43,some 5,none,some 5,none⟩,.early 3 4 14 2 5 2),
+    (⟨some 43,some 5,none,some 18,none⟩,.early 3 2 19 2 4 0),
+    (⟨some 43,some 5,none,some 65,none⟩,.early 3 2 21 2 4 0),
+    (⟨some 43,some 5,none,some 8,none⟩,.drift 3 2 25 true 6 1),
+    (⟨some 43,some 5,none,some 37,none⟩,.drift 3 2 0 false 19 5),
+    (⟨some 43,some 5,none,some 7,none⟩,.drift 3 2 25 true 6 1),
+    (⟨some 43,some 5,none,some 4,none⟩,.drift 3 3 24 true 6 0),
+    (⟨some 43,some 5,none,some 19,none⟩,.early 2 4 0 3 3 32),
+    (⟨some 43,some 5,none,some 30,none⟩,.early 2 5 2 3 3 51),
+    (⟨some 43,some 5,none,some 58,none⟩,.drift 3 2 29 true 6 1),
+    (⟨some 43,some 5,none,some 20,none⟩,.early 3 2 21 4 2 0),
+    (⟨some 43,some 5,none,some 22,none⟩,.drift 3 2 37 true 6 1)]),
+   (some 43,some 17,[
+    (⟨some 43,some 17,some 51,none,none⟩,.stop 2 2 38 (-7)),
+    (⟨some 43,some 17,none,some 51,none⟩,.stop 5 2 31 (-6)),
+    (⟨some 43,some 17,none,some 17,none⟩,.stop 5 2 29 (-6)),
+    (⟨some 43,some 17,some 17,none,none⟩,.stop 2 2 36 (-7)),
+    (⟨some 43,some 17,some 27,none,none⟩,.stop 3 2 48 (-6)),
+    (⟨some 43,some 17,some 60,none,none⟩,.stop 3 2 42 (-6)),
+    (⟨some 43,some 17,some 8,none,none⟩,.drift 3 2 4 false 69 0),
+    (⟨some 43,some 17,some 58,none,none⟩,.drift 3 2 4 false 71 0),
+    (⟨some 43,some 17,some 59,none,none⟩,.stop 3 2 42 (-6)),
+    (⟨some 43,some 17,some 24,none,none⟩,.stop 3 2 46 (-6)),
+    (⟨some 43,some 17,some 53,none,none⟩,.stop 3 2 44 (-6)),
+    (⟨some 43,some 17,some 42,none,none⟩,.drift 3 2 4 false 78 0),
+    (⟨some 43,some 17,some 48,none,none⟩,.drift 3 2 4 false 80 0),
+    (⟨some 43,some 17,some 47,none,none⟩,.early 3 2 32 5 2 8)]),
+   (some 43,some 18,[
+    (⟨some 43,some 18,some 41,none,none⟩,.early 2 2 11 3 2 0),
+    (⟨some 43,some 18,some 51,none,none⟩,.early 2 2 13 2 3 0),
+    (⟨some 43,some 18,some 60,none,none⟩,.stop 2 2 13 (-9)),
+    (⟨some 43,some 18,some 33,none,none⟩,.early 2 2 13 3 2 0),
+    (⟨some 43,some 18,some 59,none,none⟩,.stop 2 2 13 (-9)),
+    (⟨some 43,some 18,some 53,none,none⟩,.stop 2 2 15 (-9)),
+    (⟨some 43,some 18,some 24,none,none⟩,.stop 2 2 17 (-9)),
+    (⟨some 43,some 18,some 8,none,none⟩,.early 2 5 16 3 3 19),
+    (⟨some 43,some 18,some 58,none,none⟩,.early 2 5 18 3 3 21),
+    (⟨some 43,some 18,some 17,none,none⟩,.stop 3 2 38 (-6)),
+    (⟨some 43,some 18,some 27,none,none⟩,.stop 3 2 22 (-5)),
+    (⟨some 43,some 18,none,some 17,none⟩,.stop 11 2 77 11)]),
+   (some 43,some 24,[
+    (⟨some 43,some 24,some 41,none,none⟩,.early 2 2 14 2 2 0),
+    (⟨some 43,some 24,some 33,none,none⟩,.early 2 2 16 2 2 0),
+    (⟨some 43,some 24,some 17,none,none⟩,.stop 2 3 73 7),
+    (⟨some 43,some 24,none,some 17,none⟩,.stop 5 2 34 (-7)),
+    (⟨some 43,some 24,some 58,none,none⟩,.early 2 4 30 3 2 7),
+    (⟨some 43,some 24,some 8,none,none⟩,.early 2 4 28 3 2 7)]),
+   (some 43,some 27,[
+    (⟨some 43,some 27,some 60,none,none⟩,.drift 2 2 9 true 2 0),
+    (⟨some 43,some 27,some 41,none,none⟩,.early 3 2 9 3 2 5),
+    (⟨some 43,some 27,some 59,none,none⟩,.drift 2 2 9 true 2 0),
+    (⟨some 43,some 27,some 53,none,none⟩,.drift 2 2 11 true 2 0),
+    (⟨some 43,some 27,some 24,none,none⟩,.drift 2 2 13 true 2 0),
+    (⟨some 43,some 27,some 51,none,none⟩,.early 2 4 17 3 3 7),
+    (⟨some 43,some 27,some 27,none,none⟩,.early 2 4 15 3 3 7),
+    (⟨some 43,some 27,some 25,none,none⟩,.drift 3 3 26 true 2 0),
+    (⟨some 43,some 27,some 8,none,none⟩,.early 1 4 0 3 2 32),
+    (⟨some 43,some 27,some 58,none,none⟩,.drift 3 2 29 true 2 0),
+    (⟨some 43,some 27,some 33,none,none⟩,.stop 3 4 38 (-5)),
+    (⟨some 43,some 27,some 17,none,none⟩,.stop 3 2 29 (-7)),
+    (⟨some 43,some 27,none,some 17,none⟩,.stop 5 2 36 (-7))]),
+   (some 43,some 28,[
+    (⟨some 43,some 28,some 25,none,none⟩,.early 2 2 9 2 2 3),
+    (⟨some 43,some 28,some 60,none,none⟩,.drift 2 2 9 true 2 0),
+    (⟨some 43,some 28,some 41,none,none⟩,.drift 3 2 12 false 6 0),
+    (⟨some 43,some 28,some 33,none,none⟩,.stop 3 2 20 1),
+    (⟨some 43,some 28,some 51,none,none⟩,.early 2 4 17 3 3 7),
+    (⟨some 43,some 28,some 17,none,none⟩,.early 2 3 41 1 5 0),
+    (⟨some 43,some 28,some 44,none,none⟩,.early 3 6 12 3 5 39),
+    (⟨some 43,some 28,some 50,none,none⟩,.early 3 6 12 3 5 37),
+    (⟨some 43,some 28,none,some 17,none⟩,.stop 5 2 51 5),
+    (⟨some 43,some 28,some 49,none,none⟩,.early 4 3 11 3 3 24)]),
+   (some 43,some 30,[
+    (⟨some 43,some 30,some 8,none,none⟩,.drift 2 13 67 false 2 0),
+    (⟨some 43,some 30,some 60,none,none⟩,.drift 2 13 77 false 2 0)]),
+   (some 43,some 32,[
+    (⟨some 43,some 32,some 60,none,none⟩,.stop 2 2 15 (-9)),
+    (⟨some 43,some 32,some 25,none,none⟩,.early 2 4 24 4 4 0),
+    (⟨some 43,some 32,some 51,none,none⟩,.early 2 3 4 2 2 33)]),
+   (some 43,some 43,[
+    (⟨some 43,some 43,some 25,none,none⟩,.early 3 2 10 3 2 6)]),
+   (some 43,some 44,[
+    (⟨some 43,some 44,none,some 25,none⟩,.drift 3 2 13 false 5 1),
+    (⟨some 43,some 44,none,some 17,none⟩,.drift 5 2 7 false 13 0),
+    (⟨some 43,some 44,some 25,none,none⟩,.early 2 5 13 3 3 14)]),
+   (some 43,some 45,[
+    (⟨some 43,some 45,some 25,none,none⟩,.drift 3 2 9 false 3 0),
+    (⟨some 43,some 45,some 27,none,none⟩,.early 2 3 24 2 2 4),
+    (⟨some 43,some 45,some 59,none,none⟩,.early 2 3 14 2 2 4),
+    (⟨some 43,some 45,some 8,none,none⟩,.early 2 5 16 3 3 39),
+    (⟨some 43,some 45,some 58,none,none⟩,.early 2 13 47 5 11 0),
+    (⟨some 43,some 45,some 60,none,none⟩,.stop 3 3 34 (-11)),
+    (⟨some 43,some 45,some 24,none,none⟩,.early 2 3 18 2 2 4)]),
+   (some 43,some 46,[
+    (⟨some 43,some 46,some 25,none,none⟩,.drift 3 2 9 false 3 0),
+    (⟨some 43,some 46,some 60,none,none⟩,.stop 2 2 13 (-9))]),
+   (some 43,some 47,[
+    (⟨some 43,some 47,some 27,none,none⟩,.early 2 4 16 3 3 6),
+    (⟨some 43,some 47,none,some 17,none⟩,.stop 5 2 31 (-6))]),
+   (some 43,some 49,[
+    (⟨some 43,some 49,none,some 25,none⟩,.drift 3 2 9 false 3 0)]),
+   (some 43,some 50,[
+    (⟨some 43,some 50,none,some 25,none⟩,.drift 3 2 9 false 3 0),
+    (⟨some 43,some 50,some 25,none,none⟩,.early 3 2 9 2 2 14),
+    (⟨some 43,some 50,some 41,none,none⟩,.early 3 2 9 2 2 10)]),
+   (some 43,some 52,[
+    (⟨some 43,some 52,some 17,none,none⟩,.drift 2 2 4 false 13 0)]),
+   (some 43,some 65,[
+    (⟨some 43,some 65,some 51,none,none⟩,.early 2 2 15 2 3 0)])]
+
+theorem sparse02p8Ok : safe .one sparse02p8=true := by decide +kernel
+
+def sparse02 : Batch := (((sparse02p0 ++ sparse02p1) ++ (sparse02p2 ++ sparse02p3)) ++ ((sparse02p4 ++ sparse02p5) ++ (sparse02p6 ++ (sparse02p7 ++ sparse02p8))))
+
+theorem sparse02Ok : safe .one sparse02=true :=
+  (plus (plus (plus sparse02p0Ok sparse02p1Ok) (plus sparse02p2Ok sparse02p3Ok)) (plus (plus sparse02p4Ok sparse02p5Ok) (plus sparse02p6Ok (plus sparse02p7Ok sparse02p8Ok))))
+
+end Goldbach18.Sets66
+#print axioms Goldbach18.Sets66.sparse02p0Ok
+#print axioms Goldbach18.Sets66.sparse02p1Ok
+#print axioms Goldbach18.Sets66.sparse02p2Ok
+#print axioms Goldbach18.Sets66.sparse02p3Ok
+#print axioms Goldbach18.Sets66.sparse02p4Ok
+#print axioms Goldbach18.Sets66.sparse02p5Ok
+#print axioms Goldbach18.Sets66.sparse02p6Ok
+#print axioms Goldbach18.Sets66.sparse02p7Ok
+#print axioms Goldbach18.Sets66.sparse02p8Ok
+#print axioms Goldbach18.Sets66.sparse02Ok
