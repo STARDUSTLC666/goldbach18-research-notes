@@ -1,0 +1,6 @@
+checking ShuttleMemory
+'TM17.Shuttle.Memory.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.Memory.delay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.Memory.firstIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.Memory.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShuttleMemory

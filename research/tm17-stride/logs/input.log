@@ -1,0 +1,6 @@
+Verified all 34 instruction slots against StrideTrial.lean
+Checked 121 odd inputs against the least permitted pair or E1
+(89,9) Stride17 / Dual17 / saved: 1617663 2149603 531940
+(95,3) Stride17 / Dual17 / saved: 2520675 3468395 947720
+20,000 steps, blank to any standard odd p,q >= 3, hit / halt / unresolved: 0 60 1113
+20,000 steps, signal(7,5) to pair(11,3), hit / halt / unresolved: 0 30 39

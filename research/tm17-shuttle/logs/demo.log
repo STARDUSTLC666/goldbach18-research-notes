@@ -1,0 +1,20 @@
+0RA0RK_0RB1LM_1LJ1LP_0RE1RO_0RE1RD_0RF0LM_0LG1LH_0LI0LH_0RL1RA_0LJ1RO_1RN0RD_1RL1RF_1LG1RB_0RN0RB_0RQ1LQ_0LP0LC_1RB1LC
+ right composite 89 9 starts 1476279 returns in 407269
+ right composite 83 15 starts 2658097 returns in 332623
+ row 98 first observation 3626696 yes 79 19
+ transitions used 34
+ row 98 adjacent and one-bit observation 3626697 O11
+ right composite 139 9 starts 5402781 returns in 1522265
+ row 148 first observation 8841232 yes 137 11
+ transitions used 34
+ row 148 adjacent and one-bit observation 8841233 O11
+ right composite 7 4 starts 578 returns in 371
+ right composite 5 6 starts 1062 returns in 237
+ right composite 3 8 starts 1364 returns in 223
+ right composite 2 9 starts 1587 returns in 393
+ row 11 first observation 1980 no
+ transitions used 34
+ row 11 adjacent and one-bit observation 1981 M11
+ visits 7 58 B1 M0 G0 G1 H0 I1 A0 A1 K0 N0 N1 I0 L0 L1 F0 F1 H1 B0 M1
+ visits 8 103 B1 M0 G0 G1 H0 I1 A0 A1 K0 N0 N1 I0 L0 L1 F0 F1 H1 B0 K1 D0 E0 E1 D1 O1 Q1 C1 P0 P1 C0 J0 J1 O0 Q0
+ visits 11 378 B1 M0 G0 G1 H0 I1 A0 A1 K0 N0 N1 I0 L0 L1 F0 F1 H1 B0 M1 K1 D0 E0 E1 D1 O1 Q1 C1 P0 P1 C0 J0 J1 O0 Q0

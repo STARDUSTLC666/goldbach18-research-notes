@@ -1,0 +1,93 @@
+Stride17 blank-tape classification
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The Stride17 sources, including all required earlier modules, are
+bundled unchanged. New modules BirthPath, BirthGrow and BirthTools adapt
+the path certificates, moving windows and counter re-entry analysis of
+DualPath, DualLoop and DualGrow for the C0/Q0 two-cell update. BirthWays
+and BirthSmall0 to BirthSmall3 certify individual trajectories. BirthAll
+aggregates blank starts. BirthGoal adapts DualBarrier and DualRun to the
+present exact classification and the finite interval through 1314.
+Research, coding and review assisted by OpenAI Codex.
+
+The following attribution is preserved from Stride17.
+
+Stride17: an odd-pair Goldbach scan on a supplied unary input
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+StrideTrial, StrideDrop and StrideLine adapt the Dual17 proof below.
+StrideGain reuses the DualRun row-98 example and proves exact differences
+in run times. StrideDecision compares first outputs and establishes a
+timed halting criterion for individual even sums supplied as input.
+C0 and Q0 make two writes on rejection. J0 remains a parameter until
+one particular filling is used to give the input-dependent criterion.
+The blank-tape challenge is not solved. The finite audit adapts the
+absolute-coordinate simulator from Dual17. Research, implementation,
+and verification assisted by OpenAI Codex.
+
+Bundled unchanged dependencies from the Dual17 source package are
+Tape68, Row17, Driver17, Bound17, DualBase, DualTrial, DualView, DualJoin,
+DualTape, DualFirst and DualLine. No DualRun, Start17 or Target17 module
+is required here. The rest of this notice preserves the context and
+attribution of the earlier package.
+
+Dual17: one-row scan with two independent control slots
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The Dual*.lean files are modified and newly written work based on the
+18-state table and descending trial-division construction submitted by
+skayla2007 with OpenAI Codex, TmGoldbach18BlankHalt.lean. The upstream
+source used for this adaptation is the accepted Apache-2.0 submission
+in CGandGameEngineLearner/goldbach-proofs, commit
+72da4dbca55f66fa6244700cfb5bf848726a9e13.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/lean/Conjectures/Goldbach/TmGoldbach18BlankHalt.lean
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/LICENSE
+
+Changes in this adaptation:
+* Remove the old Q, call R by the vacated name Q, change K0, D0, D1
+  and the old R0. Compared with our Split17 package, route P0 to D
+  and O0 to J, and leave J0 and Q0 as independent parameters. This
+  adaptation includes modified code from SplitBase, SplitTrial, SplitView,
+  SplitJoin, SplitTape, SplitFirst and SplitLine.
+* Add one bit to the right word, use the same descending trial entry
+  on both sides, and make both failures converge to one decrement path.
+* Use the TM17 relative integer-tape semantics. Count every move, prove a
+  formula for the marker using Nat.minFac and characterize the first J0 or Q0
+  visit. The original 18-state boot, reset and Goldbach reduction proofs
+  are not included. The 17-state reduction remains open.
+* Row17, Driver17, Bound17, Target17 and Start17 are carried over
+  from earlier packages in this repository. Target17 quotes the
+  public task statement for comparison.
+  https://www.goldbach.tech/api/task?lemma=L-goldbach-tm-goldbach17-blank-search
+* DualRun proves the row-98 example, boot, premature halt and a finite
+  interval certificate refuting one explicit start-zero sample.
+* The absolute-coordinate audit and the documentation were written for
+  the new table. Research, implementation and verification assisted by
+  OpenAI Codex.
+
+Earlier work cited by the accepted submission:
+skayla2007/goldbach-18-blank-halt, revision
+c5627fe6946be89b01ee2d66e1cf713eb698d798. Its acknowledgements trace
+common arithmetic, tape conventions and descending division to the
+author's earlier GoldbachBounce work, and also cite a one-mark variant.
+No standalone source file from these separate projects is bundled or
+relicensed here.
+https://github.com/skayla2007/goldbach-18-blank-halt/blob/c5627fe6946be89b01ee2d66e1cf713eb698d798/THIRD_PARTY_NOTICES.md
+https://github.com/skayla2007/goldbach-18-blank-cycle/tree/3ac5f34cd59f1481446a34513178e3f90f324b50
+https://github.com/skayla2007/goldbach-18-one-mark/tree/d213786442300445db2086620d0ac983001b5814
+
+Tape68.lean is unchanged from the R68 source package of
+STARDUSTLC666/goldbach18-research-notes (Apache-2.0). It adapts the
+finite tape interface of FastCoreSkeleton in that repository, using
+the TM17 namespace and reduced imports. The earlier Google DeepMind
+Cryptids Goldbach19.lean credits Teruhashisama with Gemini-neon
+assistance, following the 25-state baseline of Andrew Yao and Yijun
+Leng and the 21-state machine of Maxence Faldor and Moritz Firsching.
+Copyright (c) 2026 Google LLC. All rights reserved.
+Apache License, Version 2.0.
+https://github.com/google-deepmind/cryptids/blob/e525a72eafd243c034206e4a1ac2220f63661518/Cryptids/Goldbach19.lean
+
+Lean and Mathlib are separate dependencies under their respective licenses.

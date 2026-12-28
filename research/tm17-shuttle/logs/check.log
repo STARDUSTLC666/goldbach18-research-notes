@@ -1,0 +1,72 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking ShuttleWatch
+'TM17.Shuttle.Track.earlier' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShuttleWatch
+checking ShuttleCore
+'TM17.Shuttle.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShuttleCore
+checking ShuttleGuard
+'TM17.Shuttle.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.doublePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShuttleGuard
+checking ShuttleRow
+'TM17.Shuttle.firstTwoUnique' depends on axioms: [propext]
+'TM17.Shuttle.jointRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.decideTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.synchronized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.shiftIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.twoYesIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.twoNoIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.stalled' depends on axioms: [propext]
+'TM17.Shuttle.firstUnique' depends on axioms: [propext]
+'TM17.Shuttle.decideRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.yesIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.noIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShuttleRow
+checking ShuttleClock
+'TM17.Shuttle.first98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.adjacent98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.first148' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.adjacent148' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.first11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.adjacent11' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShuttleClock
+checking ShuttleOne
+'TM17.Shuttle.One.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shuttle.One.cannot' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShuttleOne
+kernel replay complete

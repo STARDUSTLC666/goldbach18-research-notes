@@ -7,6 +7,17 @@
 
 ---
 
+## R77 · 17 态机的换行障碍和空带分类
+
+[官方空带停机题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach17-blank-search)仍未解决。本轮按起点区分预置行、成功信号和全零纸带。每个目录都附有 Lean 源码、内核重放记录、独立复核程序和校验清单。
+
+* **[Dual17 两格穷举](research/tm17-dual-reset/README.md)**　从第 12 行的 (7,5) 成功信号出发，固定其余 32 格，任填 J0、Q0。[全部 4,761 种](research/tm17-dual-reset/src/DualStats.lean)中 1,675 种停机，3,086 种一直运行，最晚停在第 170,522 步。[任意跳行障碍](research/tm17-dual-reset/src/DualBarrier.lean)排除了第 14 行及之后每个偶数行的合法入口，包括假设中没有分解的行。[离线查询表](research/tm17-dual-reset/Dual17.html)可逐项查看。
+* **[Stride17 奇数步进](research/tm17-stride/INPUT.md)**　固定一张表，从指定的 (n−3,3) 出发，对所有偶数 n ≥ 6，停机当且仅当 n 没有两素数分解，且停机时满足 n ≤ 2t+4。[空带分类](research/tm17-stride/README.md)证明，任填 J0 和初态都到不了该奇数对入口。60 种组合停得过早，1,113 种一直运行。
+* **[六标记表的读出条件](research/tm17-shuttle/README.md)**　对任意预置行 n ≥ 4，观察状态和两格即可判定。只看状态和当前格时，一位外部记忆足够。无记忆规则的下界用到奇数行。这台机器没有停机指令。
+* **[Recover17 七种跨行控制](research/tm17-cross/README.md)**　七种填法都能使总和增加 4，左项同时减少 2。给出了下一行成功的充要条件，也证明这些机器从标准预置偶数行出发最终都会停机。
+
+---
+
 ## [17 态 Recover17 的 1,173 种空带组合全部判定](research/tm17-clock/README.md)
 
 * [Lean 总定理](research/tm17-clock/src/WheelResult.lean)固定其余 33 格，穷尽 Q0 和初态。53 种组合停机，1,120 种永不停机。最晚停机为 1,509 步，只有原始 K 起态与 Q0 = 0RG 达到。所有停机都早于官网条件允许的时间。

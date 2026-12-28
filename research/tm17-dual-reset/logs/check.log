@@ -1,0 +1,182 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking Row17
+'TM17.Rows.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.beginThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Row17
+checking Driver17
+'TM17.Rows.arrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.haltOfFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Driver17
+checking Bound17
+'TM17.Rows.timedWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.badIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.timedCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Bound17
+checking DualBase
+'TM17.Dual.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.wrap' depends on axioms: [propext, Quot.sound]
+replaying DualBase
+checking DualTrial
+'TM17.Dual.count' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.found' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualTrial
+checking DualView
+'TM17.Dual.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualView
+checking DualJoin
+'TM17.Dual.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying DualJoin
+checking DualTape
+'TM17.Dual.rightTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.rightFail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.restore' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.doublePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.openExit' depends on axioms: [propext, Quot.sound]
+replaying DualTape
+checking DualFirst
+'TM17.Dual.independence' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.firstSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.noSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualFirst
+checking DualLine
+'TM17.Dual.lineTime_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.atBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.lineAlternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.visitIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.firstSlotIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.exhaustedIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualLine
+checking DualGuard
+'TM17.Dual.Reset.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualGuard
+checking DualPath
+'TM17.Dual.Reset.forever' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.Reset.Result.clearAll' depends on axioms: [propext, Quot.sound]
+replaying DualPath
+checking DualCells
+'TM17.Dual.Reset.firstView' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualCells
+checking DualLoop
+'TM17.Dual.Reset.pump' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualLoop
+checking DualSteps0
+'TM17.Dual.Reset.gf134' depends on axioms: [propext]
+replaying DualSteps0
+checking DualSteps1
+'TM17.Dual.Reset.gf257' depends on axioms: [propext]
+replaying DualSteps1
+checking DualSteps2
+'TM17.Dual.Reset.gf357' depends on axioms: [propext]
+replaying DualSteps2
+checking DualSteps3
+'TM17.Dual.Reset.gf425' depends on axioms: [propext]
+replaying DualSteps3
+checking DualSteps4
+'TM17.Dual.Reset.gf468' depends on axioms: [propext]
+replaying DualSteps4
+checking DualSteps5
+'TM17.Dual.Reset.gf650' depends on axioms: [propext]
+replaying DualSteps5
+checking DualSteps6
+'TM17.Dual.Reset.gf699' depends on axioms: [propext]
+replaying DualSteps6
+checking DualHalt
+'TM17.Dual.Reset.Path.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualHalt
+checking DualGrow
+'TM17.Dual.Reset.lower' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.Reset.extra' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.Reset.sustain' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualGrow
+checking DualExtend
+'TM17.Dual.Reset.case0LQ0LK' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualExtend
+checking DualLate
+'TM17.Dual.Reset.case0RQ0RG' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualLate
+checking DualWindow0
+'TM17.Dual.Reset.case0RQ0RD' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualWindow0
+checking DualWindow1
+'TM17.Dual.Reset.case1LP0LI' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualWindow1
+checking DualWindow2
+'TM17.Dual.Reset.case1RP0LJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualWindow2
+checking DualWindow3
+'TM17.Dual.Reset.case1RQ1RM' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualWindow3
+checking DualWindow4
+'TM17.Dual.Reset.case1RQ1RQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualWindow4
+checking DualStop0
+'TM17.Dual.Reset.case0RMX' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualStop0
+checking DualStop1
+'TM17.Dual.Reset.case1LO0RE' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualStop1
+checking DualStop2
+'TM17.Dual.Reset.case1LQ0LB' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualStop2
+checking DualStop3
+'TM17.Dual.Reset.case1RP0RF' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualStop3
+checking DualStop4
+'TM17.Dual.Reset.case1RQ1RP' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualStop4
+checking DualStrip0
+'TM17.Dual.Reset.case0LQ0RL' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualStrip0
+checking DualStrip1
+'TM17.Dual.Reset.case1LP0RB' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualStrip1
+checking DualStrip2
+'TM17.Dual.Reset.case1RQ1LM' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualStrip2
+checking DualZig
+'TM17.Dual.Reset.every' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualZig
+checking DualBlock
+'TM17.Dual.Reset.zeroAtStop' depends on axioms: [propext, Quot.sound]
+'TM17.Dual.Reset.smallRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.Reset.blockLater' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualBlock
+checking DualTotal
+'TM17.Dual.Reset.verdict' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualTotal
+checking DualBarrier
+'TM17.Dual.Reset.exactClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.Reset.endless' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.Reset.signalBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.Reset.noLaterEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.Reset.noFourteenEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.Reset.twoSlotObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DualBarrier
+checking DualStats
+'TM17.Dual.Reset.indexed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dual.Reset.totals' does not depend on any axioms
+'TM17.Dual.Reset.delays' does not depend on any axioms
+replaying DualStats
+kernel replay complete
