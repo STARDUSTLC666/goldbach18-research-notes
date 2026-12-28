@@ -1,0 +1,2 @@
+trimRight (5, frozenset({0, -1, -6, -5, -4, -2})) (5, frozenset({0, -1, -6, -5, -4, -2}))
+6 regression assertions passed

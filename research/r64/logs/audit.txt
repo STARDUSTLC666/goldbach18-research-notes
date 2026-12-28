@@ -1,0 +1,12 @@
+One G unchanged 466 minus 466 leaves 0
+One K unchanged 71 minus 71 leaves 0
+One four 68966
+Fast G unchanged 810 minus 493 leaves 317
+Fast K unchanged 369 minus 67 leaves 302
+Fast four 114956
+Mid G unchanged 890 minus 517 leaves 373
+Mid K unchanged 350 minus 63 leaves 287
+Mid four 122513
+traces Counter({'drift': 1484, 'early': 1309, 'stop': 558}) total 3351
+three 93367 four 17404203 total 17497570
+new exclusions 24976535 excluded at least 4157043857

@@ -7,6 +7,13 @@
 
 ---
 
+## [R64　第一张底表必须四项全改](research/r64/README.md)
+
+* [one 底表的三改分支全部排除](research/r64/new/FourRequired64.lean)。三张底表合计，改三项的筛后表从 973,875 张降至 93,367 张，改四项仍有 17,404,203 张。[R64 的精确差集](research/r64/new/Result64.lean)比上轮多排除 24,976,535 张。
+* [两条输入轨迹何时能相遇](research/r64/rule.md)和[任意合法输入上的局部漂移排除](research/r64/wide.md)适用于满足规定数对规则的任意状态数机器。46 个 Lean 模块重放通过。#9250 和指定原机的无重复问题仍开放。
+
+---
+
 ## [R63　六组动作配对联合筛](research/r63/README.md)
 
 * 在 R62 的四项联调空间内，[六组配对共同留下 42,474,105 张表](research/r63/new/Combined63.lean)，至少排除 4,132,067,322 张。筛后恰好改动三项的分支剩 [973,875 张](research/r63/new/Narrow63.lean)。这些数字只描述指定底表和筛选条件。
