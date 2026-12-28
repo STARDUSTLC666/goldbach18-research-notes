@@ -1,0 +1,15 @@
+PowersCount58
+PowersRealize58
+PowersExact58
+PowersWindow58
+PowersShort58
+PowersMedium58
+PowersLong58
+PowersLow58
+PowersTable58
+PowersPrime58
+PowersPair58
+DirectedLine58
+DirectedStretch58
+DirectedPort58
+DirectedCount58

@@ -1,0 +1,275 @@
+OK FlowEdge58
+'New18.Room.Flow58.earlyAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.earlyWrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowWest58
+'New18.Room.Flow58.west_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.first_inner' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.west_trial' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowReset58
+'New18.Room.Flow58.q_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.down_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowJoin58
+'New18.Room.Flow58.merge_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.good_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowBounce58
+'New18.Room.Flow58.on_left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.on_both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.miss_visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowLedger58
+'New18.Room.Flow58.exact_charge' depends on axioms: [propext, Quot.sound]
+'New18.Room.Flow58.first_failed' depends on axioms: [propext, Quot.sound]
+'New18.Room.Flow58.first_success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowSilent58
+'New18.Room.Flow58.silent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.stable' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowSensor58
+'New18.Room.Flow58.sensor' depends on axioms: [propext, Quot.sound]
+'New18.Room.Flow58.lifetime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.successful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.failed' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowAlarm58
+'New18.Room.Flow58.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.overload' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.alarm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.one_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.clocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowEarly58
+'New18.Room.Flow58.checkpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.travel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow58.warning' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowAudit58
+New18.Room.Flow58.low_empty   declarations=1580   monitored=[]   tick=0
+New18.Room.Flow58.outbound   declarations=1965   monitored=[]   tick=0
+New18.Room.Flow58.via   declarations=1675   monitored=[]   tick=0
+New18.Room.Flow58.final_step   declarations=1529   monitored=[]   tick=0
+New18.Room.Flow58.pad   declarations=717   monitored=[]   tick=0
+New18.Room.Flow58.earlyAdvance   declarations=1984   monitored=[]   tick=0
+New18.Room.Flow58.earlyWrap   declarations=1986   monitored=[]   tick=0
+New18.Room.Flow58.first_inner   declarations=2026   monitored=[]   tick=0
+New18.Room.Flow58.lead_blank   declarations=2121   monitored=[]   tick=0
+New18.Room.Flow58.west_trial   declarations=2304   monitored=[]   tick=0
+New18.Room.Flow58.west_entry   declarations=2327   monitored=[]   tick=0
+New18.Room.Flow58.low_last   declarations=1938   monitored=[]   tick=0
+New18.Room.Flow58.to_low   declarations=1922   monitored=[]   tick=0
+New18.Room.Flow58.q_pass   declarations=2032   monitored=[]   tick=0
+New18.Room.Flow58.core   declarations=2069   monitored=[]   tick=0
+New18.Room.Flow58.launchC   declarations=1896   monitored=[]   tick=0
+New18.Room.Flow58.tailR_visits   declarations=218   monitored=[]   tick=0
+New18.Room.Flow58.down_visits   declarations=2100   monitored=[]   tick=0
+New18.Room.Flow58.descend_end   declarations=2053   monitored=[]   tick=0
+New18.Room.Flow58.merge_visits   declarations=2073   monitored=[]   tick=0
+New18.Room.Flow58.good_visits   declarations=2421   monitored=[]   tick=0
+New18.Room.Flow58.on_left   declarations=2382   monitored=[]   tick=0
+New18.Room.Flow58.on_both   declarations=2408   monitored=[]   tick=0
+New18.Room.Flow58.miss_visits   declarations=2450   monitored=[]   tick=0
+New18.Room.Flow58.charge_add   declarations=140   monitored=[]   tick=0
+New18.Room.Flow58.charge_idle   declarations=90   monitored=[]   tick=0
+New18.Room.Flow58.charge_mono   declarations=1656   monitored=[]   tick=0
+New18.Room.Flow58.exact_charge   declarations=1502   monitored=[]   tick=0
+New18.Room.Flow58.first_failed   declarations=1515   monitored=[]   tick=0
+New18.Room.Flow58.first_success   declarations=2713   monitored=[]   tick=0
+New18.Room.Flow58.down_box   declarations=2303   monitored=[]   tick=0
+New18.Room.Flow58.ledger   declarations=2586   monitored=[]   tick=0
+New18.Room.Flow58.spark_add   declarations=148   monitored=[]   tick=0
+New18.Room.Flow58.spark_mono   declarations=1657   monitored=[]   tick=0
+New18.Room.Flow58.spark_idle   declarations=98   monitored=[]   tick=0
+New18.Room.Flow58.exact_spark   declarations=1489   monitored=[]   tick=0
+New18.Room.Flow58.up_box   declarations=2175   monitored=[]   tick=0
+New18.Room.Flow58.at_unit   declarations=1683   monitored=[]   tick=0
+New18.Room.Flow58.ticks_pos   declarations=1483   monitored=[]   tick=0
+New18.Room.Flow58.silent   declarations=2600   monitored=[]   tick=0
+New18.Room.Flow58.stable   declarations=2618   monitored=[]   tick=0
+New18.Room.Flow58.pulse_add   declarations=196   monitored=[]   tick=0
+New18.Room.Flow58.pulse_mono   declarations=1484   monitored=[]   tick=0
+New18.Room.Flow58.sensor   declarations=2053   monitored=[]   tick=0
+New18.Room.Flow58.lifetime   declarations=3860   monitored=[]   tick=0
+New18.Room.Flow58.successful   declarations=4869   monitored=[]   tick=0
+New18.Room.Flow58.failed   declarations=3867   monitored=[]   tick=0
+New18.Room.Flow58.launch   declarations=3563   monitored=[]   tick=0
+New18.Room.Flow58.source   declarations=4043   monitored=[]   tick=0
+New18.Room.Flow58.overload   declarations=5271   monitored=[]   tick=0
+New18.Room.Flow58.alarm   declarations=6369   monitored=[]   tick=0
+New18.Room.Flow58.one_square   declarations=5273   monitored=[]   tick=0
+New18.Room.Flow58.clocked   declarations=5274   monitored=[]   tick=0
+New18.Room.Flow58.checkpoint   declarations=4736   monitored=[]   tick=0
+New18.Room.Flow58.travel   declarations=4687   monitored=[]   tick=0
+New18.Room.Flow58.warning   declarations=6600   monitored=[]   tick=0
+New18.Room.Flow39.hit   declarations=6183   monitored=[New18.GB,
+ New18.Represents,
+ New18.FirstBad,
+ New18.Tick.schedule,
+ New18.Tick.at_bad,
+ New18.Ordinary,
+ New18.ordinary_checked,
+ Nat.Prime,
+ New18.Orbit.Winning,
+ New18.Head.block,
+ New18.Tick.layer,
+ New18.Tick.scan,
+ New18.Tick.Prior,
+ New18.Tick.turn,
+ New18.Tick.layer_exact]   tick=131
+New18.full_equivalence   declarations=2399   monitored=[New18.GB,
+ New18.Represents,
+ New18.FirstBad,
+ New18.full_equivalence,
+ New18.actual_equivalence,
+ New18.Ordinary,
+ New18.ordinary_checked,
+ Nat.Prime]   tick=0
+OK FlowPhase58
+'New18.Room.Flow58.exact_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowPhaseAudit58
+New18.Room.Flow58.exact_phase   declarations=2597   monitored=[]   tick=0
+New18.Room.Flow39.hit   declarations=6183   monitored=[New18.GB,
+ New18.Represents,
+ New18.FirstBad,
+ New18.Tick.schedule,
+ New18.Tick.at_bad,
+ New18.Ordinary,
+ New18.ordinary_checked,
+ Nat.Prime,
+ New18.Orbit.Winning,
+ New18.Head.block,
+ New18.Tick.layer,
+ New18.Tick.scan,
+ New18.Tick.Prior,
+ New18.Tick.turn,
+ New18.Tick.layer_exact]   tick=131
+New18.full_equivalence   declarations=2399   monitored=[New18.GB,
+ New18.Represents,
+ New18.FirstBad,
+ New18.full_equivalence,
+ New18.actual_equivalence,
+ New18.Ordinary,
+ New18.ordinary_checked,
+ Nat.Prime]   tick=0
+OK SeedEuler58
+'Goldbach18.Seed58.euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedValuation58
+'Goldbach18.Seed58.first_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedDensity58
+'Goldbach18.Seed58.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedLevels58
+'Goldbach18.Seed58.test_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed58.level_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedMean58
+'Goldbach18.Seed58.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed58.scales' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedTrajectory58
+'Goldbach18.Seed58.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed58.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedWindow58
+'Goldbach18.Seed58.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedLayer58
+'Goldbach18.Seed58.layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedSlow58
+'Goldbach18.Seed58.harmonic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed58.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed58.slow' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedConcrete58
+'Goldbach18.Seed58.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedCount58
+'Goldbach18.Seed58.chebyshev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed58.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedBudget58
+'Goldbach18.Seed58.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed58.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedBlank58
+'Goldbach18.Seed58.finite_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed58.blank_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedEndpoint58
+'Goldbach18.Seed58.choices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed58.must_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed58.finite_output' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedScale58
+'Goldbach18.Seed58.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed58.terminal_growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootStrip58
+'Goldbach18.Strip58.Line.liftR' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.Line.liftL' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootStretch58
+'Goldbach18.Strip58.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootGuard58
+'Goldbach18.Strip58.families' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.mustWriteRise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.mustWriteDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootTrace58
+'Goldbach18.Strip58.record' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Strip58.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.density' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootChallenge58
+'Goldbach18.Strip58.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.square' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.probes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.Probe.twoWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootNarrow58
+'Goldbach18.Strip58.narrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.denseRise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.mergeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PowersCount58
+'Goldbach18.Powers58.reserve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.paid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.reached' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PowersRealize58
+'Goldbach18.Powers58.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PowersExact58
+'Goldbach18.Powers58.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.full_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PowersWindow58
+'Goldbach18.Powers58.compat' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Powers58.refute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.make' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PowersShort58
+'Goldbach18.Powers58.fail11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.fail13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.fail14' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PowersMedium58
+'Goldbach18.Powers58.fail15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.fail16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.fail18' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PowersLong58
+'Goldbach18.Powers58.fail21' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.fail22' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PowersLow58
+'Goldbach18.Powers58.pass10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.pass12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.pass14' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.pass15' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.pass16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.pass17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.pass19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.pass22' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PowersTable58
+'Goldbach18.Powers58.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.budget215' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.budget35' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.eighteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PowersPrime58
+'Goldbach18.Powers58.large23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.large29' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.large31' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.not37' depends on axioms: [propext, Quot.sound]
+OK PowersPair58
+'Goldbach18.Powers58.bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Powers58.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DirectedLine58
+'Goldbach18.Strip58.Line.shortLoop' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DirectedStretch58
+'Goldbach18.Strip58.Room.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DirectedPort58
+'Goldbach18.Strip58.Probe.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.Probe.required' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DirectedCount58
+'Goldbach18.Strip58.packWindows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.Room.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.Room.mergeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.Probe.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.Probe.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.Probe.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Strip58.Probe.large' depends on axioms: [propext, Classical.choice, Quot.sound]
