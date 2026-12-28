@@ -1,0 +1,31 @@
+OK Masks61
+'Goldbach18.Masks61.halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Masks61.invalid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Masks61.faithful' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Patterns61
+'Goldbach18.Masks61.eightyNine' does not depend on any axioms
+'Goldbach18.Masks61.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Masks61.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Volume61
+'Goldbach18.Masks61.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Masks61.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Slice61
+'Goldbach18.Masks61.totalIn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Masks61.coincide' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Total61
+'Goldbach18.Masks61.disjoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Masks61.sum' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Masks61.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Masks61.labelled' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SliceCount61
+'Goldbach18.Masks61.one' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Masks61.fast' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Masks61.mid' depends on axioms: [propext, Quot.sound]
+OK SliceUnion61
+'Goldbach18.Masks61.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Masks61.addBack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Masks61.denominator' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SliceFinal61
+'Goldbach18.Masks61.net' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Masks61.inside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Masks61.finalCount' depends on axioms: [propext, Classical.choice, Quot.sound]

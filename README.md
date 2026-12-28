@@ -7,6 +7,13 @@
 
 ---
 
+## [R61　89 条错误合并路径与接线排除](research/r61/README.md)
+
+* 在 R60 的三张底表上，分别放开 G0、K0 或 L0、M0。去重后共有 1,566,579 张表，Lean 严格排除其中 72,131 张。其余表的可行性仍待判定。
+* [89 份证据](research/r61/new/Patterns61.lean)和[按表计数的证明](research/r61/new/SliceFinal61.lean)均通过内核重放。[手机离线回放](research/r61/Masks61.html)可下载后打开，默认展示 C(2,25) 在第 174 步错误合并的路径。
+
+---
+
 ## [R60　18 态启动修复与 25 的接线限制](research/r60/README.md)
 
 * [17 态底表](research/r60/boot.md)至少需要两个初始标记。[改一个旧动作再增一态](research/r60/ignite.md)即可在空带 31 步启动，单位输入 10 步停机。连续正确上限为 24，C(2,25) 仍出错。

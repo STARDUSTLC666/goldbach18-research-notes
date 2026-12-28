@@ -1,0 +1,10 @@
+distinct patterns 89 merge step range 128 457
+labelled completions fixing A0 650505033587400781215916160153
+first seven plus incorrect merge, settings 6055 distinct 5908
+base 0 slots 12 20 passed 29 excluded 299 prior 0
+base 0 slots 22 24 passed 12 excluded 152 prior 1
+base 1 slots 12 20 passed 2054 excluded 22133 prior 0
+base 1 slots 22 24 passed 906 excluded 11258 prior 73
+base 2 slots 12 20 passed 2156 excluded 27320 prior 0
+base 2 slots 22 24 passed 898 excluded 11116 prior 73
+distinct excluded in search 72131 beyond observed 66223
