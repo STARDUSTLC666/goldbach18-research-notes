@@ -1,0 +1,17 @@
+{
+  "id": "UnarySampleKit",
+  "kind": "lean",
+  "stage": "combinatorics",
+  "summary": "Decide whether a finite sample of accepted and rejected unary lengths fits a deterministic k-state orbit. Test at most k periods, construct a realization or extract a small obstruction.",
+  "path": "lean/GoldbachCircleToolkit/UnarySampleKit.lean",
+  "symbols": [
+    "orbit_period",
+    "position_eq_iff",
+    "realizable_iff",
+    "small_obstruction"
+  ],
+  "import": "GoldbachCircleToolkit.UnarySampleKit",
+  "imports": [
+    "Mathlib"
+  ]
+}
