@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>17 态机 Gap-J · 相隔一轮的纸带</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f0;color:#173733;font:16px/1.55 system-ui,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(690px,100%);margin:auto;padding:26px 16px 45px}
+header{border-top:3px solid #154842;padding-top:12px;display:flex;justify-content:space-between;font-size:13px;color:#146356;letter-spacing:.06em}
+h1{font-size:clamp(24px,5.8vw,35px);line-height:1.27;margin:22px 0 10px;letter-spacing:-.03em}
+p{margin:8px 0 13px}section{margin:16px 0;border:1px solid #d3ddd5;background:white;border-radius:15px;padding:16px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+input,button,select{font:inherit;accent-color:#007660}
+select,input[type=number],button{background:#fff;color:#155748;border:1px solid #c7d6d1;border-radius:8px;padding:7px 8px;min-height:41px;font-size:15px}
+input[type=number]{max-width:99px;text-align:right}input[type=range]{width:100%;height:31px;margin:7px 0}
+button{flex:1;cursor:pointer;font-size:14px}button[aria-pressed=true]{background:#11584d;border-color:#11584d;color:#fff}
+h2{font-size:16px;margin:0 0 7px}
+small,.sub{font-size:13px;color:#526961}strong{color:#005b50}
+.bits{display:grid;grid-template-columns:repeat(15,1fr);gap:2px;margin:8px 0}
+.bits span{text-align:center;background:#e9f0ed;color:#476359;border-radius:3px;line-height:29px;font:14px/29px monospace}
+.bits span.on{color:white;background:#14675b}.bits span.at{outline:2px solid #d37529;outline-offset:0}
+.tape+ .tape{border-top:1px dashed #cedbd6;margin-top:14px;padding-top:14px}
+svg{width:100%;height:27px;display:block}
+.readout{font-weight:600;color:#13433c;font-size:15px}.count{font-weight:700;color:#a0420e}
+#report{margin:12px -16px -16px;padding:12px 16px;background:#e6f2ed;border-radius:0 0 15px 15px;color:#184d43}
+details{padding:12px 0;border-top:1px solid #cfdcd6}summary{cursor:pointer;font-weight:650}
+a{color:#006655;text-underline-offset:.18em}code{word-break:break-all;font-size:13px}
+</style>
+</head>
+<body>
+<main>
+<header><b>TM17 &nbsp; / &nbsp; GAP-J</b><span>全零纸带 · 初态 0</span></header>
+<h1>读头看到同一画面，<br>纸带上多了多少个 1？</h1>
+<p>对照相隔 <strong>193,526</strong> 步的两个时刻。每次从空带逐步运行同一张转移表，读头始终对齐。</p>
+<section>
+<div class="row"><label for="round">起点</label><select id="round"><option value="0">第 88 步</option><option value="1" selected>第 193,614 步</option><option value="2">第 387,140 步</option></select>
+<label for="offset">再走</label><input value="0" id="offset" type="number" min="0" max="193525" step="1" inputmode="numeric" aria-label="再走多少步"></div>
+<input type="range" min="0" max="193525" value="0" id="slide" aria-label="轮内偏移">
+<div class="row" id="jumps"><button data-n="0">+0</button><button data-n="2">+2</button><button data-n="7862">+7,862</button><button data-n="104625">+104,625</button></div>
+</section>
+<section>
+<h2>两次观察</h2>
+<p class="sub">上排放大读头左右各 7 格。下排缩览整带有标记的区域，绿色为 1，橙色指示读头。</p>
+<div class="tape" id="first"></div><div class="tape" id="next"></div>
+<div id="report" aria-live="polite"></div>
+<noscript>互动对照需要启用 JavaScript。两次入口的标记数分别为 4 + 56n 和 4 + 56(n + 1)。</noscript>
+</section>
+<details open><summary>为什么周期不能更短？</summary>
+<p>试试上方四个偏移。各轮在这些时刻的状态编号依次是 <b>1、6、4、1</b>。前两处相差 2 步，后两处相差 96,763 步，状态都不同。</p>
+<p>两个最终周期的最大公约数也是最终周期。193,526 = 2 × 96,763，两个因数都是素数。上述四个状态已排除了 1、2 和 96,763。因此即使只看状态，最小最终周期也有 193,526 步。</p>
+</details>
+<details><summary>有限演示与证明范围</summary>
+<p>这里最多模拟四轮。下方缩览的相对坐标从 −256 到 +63，程序会检查是否包含所有的 1。</p>
+<p>Lean 独立证明这台机器一直运行，完整配置在不同时刻都不同。每轮入口都有 4 + 56n 个 1。任意 t ≥ 645,796,350，t + 193,526 时都比 t 时恰好多 56 个 1。这个起算界未必最优。</p>
+<p>机器会重新检查同一批数对。还没有证明若有哥德巴赫反例就一定停机，因此 17 态搜索题仍未解决。</p>
+<p>转移表按 A 至 Q 排列。每行先读 0 再读 1，未定义指令用三个短横表示。</p>
+<code id="label"></code>
+</details>
+<p class="sub"><a href="https://github.com/STARDUSTLC666/goldbach18-research-notes/tree/main/research/tm17-gap-j">Lean 源码与复验日志</a>　<a href="https://www.goldbach.tech/?lang=zh&amp;lemma=L-goldbach-tm-goldbach17-blank-search">官方题面</a></p>
+</main>
+<script>
+"use strict";
+const table="1LD1RK_0LE0RB_0RA1LC_0LQ1RD_0LG---_1LM0RF_1LG0LH_1LH1LI_0RJ1RL_1RK1RJ_0RD1RN_1RF0RL_0LG1RB_0RB0RN_1LO0LP_0LC1LP_1RC1RO";
+const P=193526, actions=table.split('_').flatMap(row=>[row.slice(0,3),row.slice(3)]).map(s=>
+  s==='---'?null:[Number(s[0]),s[1]==='R'?1:-1,s.charCodeAt(2)-65]);
+function compare(round,d) {
+  const bits=new Uint8Array(1024), t=88+P*round+d;
+  let state=0,head=512,weight=0,time=0;
+  function until(end){
+    while(time<end){
+      const bit=bits[head],op=actions[state*2+bit];
+      if(!op)throw Error("未定义指令");
+      bits[head]=op[0];weight+=op[0]-bit;head+=op[1];state=op[2];time++;
+      if(head<256||head>=960)throw Error("坐标超界");
+    }
+    const cells=bits.slice(head-256,head+64);
+    if(cells.reduce((a,b)=>a+b,0)!==weight)throw Error("有标记在缩览范围以外");
+    return {time,state,head:head-512,weight,cells,local:cells.slice(249,264).join('')};
+  }
+  return [until(t),until(t+P)];
+}
+const el=id=>document.getElementById(id);
+const fmt=n=>n.toLocaleString('en-US');
+function render(o) {
+  let squares='',bars='';
+  for(let i=0;i<o.local.length;i++)
+    squares+='<span class="'+(i===7?'at ':'')+(o.local[i]==='1'?'on':'')+'">'+o.local[i]+'</span>';
+  o.cells.forEach((b,i)=>{if(b)bars+='<rect x="'+i+'" width="1" y="5" height="16" fill="#14675b"/>'});
+  return '<div class="row readout"><b>'+fmt(o.time)+' 步</b><span>状态 '+o.state+'</span><span class="count">'+o.weight+' 个 1</span></div>'+
+    '<div class="bits">'+squares+'</div>'+
+    '<svg role="img" aria-label="相对读头的全带标记缩览" viewBox="0 0 320 26" preserveAspectRatio="none"><rect width="320" height="16" y="5" fill="#e9f0ed"/>'+bars+
+    '<rect x="255.4" y="1" width="2.2" height="24" fill="#d37529"/></svg>';
+}
+function update(d) {
+  d=Math.max(0,Math.min(P-1,Math.trunc(Number(d)||0)));
+  el('slide').value=el('offset').value=d;
+  const [a,b]=compare(Number(el('round').value),d);
+  el('first').innerHTML=render(a);el('next').innerHTML=render(b);
+  const same=a.local===b.local&&a.state===b.state;
+  el('report').textContent='状态和 15 格窗口'+(same?'相同':'存在差异')+'。整条纸带上的 1 恰好多了 '+(b.weight-a.weight)+' 个。';
+  document.querySelectorAll('button').forEach(btn=>btn.setAttribute('aria-pressed',String(+btn.dataset.n===d)));
+}
+el('label').textContent=table;
+el('round').onchange=()=>update(el('offset').value);
+el('slide').oninput=e=>update(e.target.value);
+el('offset').onchange=e=>update(e.target.value);
+document.querySelectorAll('button').forEach(btn=>btn.onclick=()=>update(btn.dataset.n));
+update(0);
+</script>
+</body>
+</html>
+

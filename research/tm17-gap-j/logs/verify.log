@@ -1,0 +1,9 @@
+state 0        1LD1RK_0LE0RB_0RA1LC_0LQ1RD_0LG---_1LM0RF_1LG0LH_1LH1LI_0RJ1RL_1RK1RJ_0RD1RN_1RF0RL_0LG1RB_0RB0RN_1LO0LP_0LC1LP_1RC1RO
+per round      193526 steps
+right rejects  [(31, 6), (23, 4)]
+round 0 time 88 head 4 ones 4 leftmost -6
+round 1 time 193614 head 62 ones 60 leftmost -64
+round 2 time 387140 head 120 ones 116 leftmost -122
+round 3 time 580666 head 178 ones 172 leftmost -180
+round 4 time 774192 head 236 ones 228 leftmost -238
+all 168 macro steps verified

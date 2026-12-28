@@ -1,0 +1,73 @@
+Gap-J, a 17-state blank-tape machine with periodic local observations
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+Split*.lean, Long*.lean and Gap*.lean are based on the
+18-state table and descending trial-division construction submitted by
+skayla2007 with OpenAI Codex, TmGoldbach18BlankHalt.lean. The upstream
+source used for this adaptation is the accepted Apache-2.0 submission
+in CGandGameEngineLearner/goldbach-proofs, commit
+72da4dbca55f66fa6244700cfb5bf848726a9e13.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/lean/Conjectures/Goldbach/TmGoldbach18BlankHalt.lean
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/LICENSE
+
+Changes in this adaptation
+* SplitBase, SplitView, SplitTrial and SplitJoin are unchanged from our
+  earlier Split17 package. They remove the old Q, rename R to Q, change
+  K0, D0, D1 and R0, and leave O0 free. Here those modules supply only
+  common definitions and arithmetic about descending trial division.
+* LongBase, LongFront, LongMoves and LongTape are unchanged from the
+  Long17 package. Here they supply common tape layouts, the descending
+  factor marker, and views of standard inputs on the integer tape.
+* GapBase, GapEntry, GapDown, GapReset, GapSkip, GapOrbit and GapLive use
+  a different 17-state program. They allow an arbitrary single gap in
+  the right word, use transitions C, D, J, K, N, O, P, Q for scanning
+  and packing, leave J0 free in the local tests, then specialize J0 to
+  0LO. All dynamic proofs are re-established for the new table. Bounds
+  on skips, conditional coverage, live entries and drift have been added.
+* The original blank-tape boot, reset and Goldbach reduction proofs
+  are not included. The 17-state reduction remains open.
+* Research, implementation and verification assisted by OpenAI Codex.
+
+Earlier work cited by the accepted submission:
+skayla2007/goldbach-18-blank-halt, revision
+c5627fe6946be89b01ee2d66e1cf713eb698d798. Its acknowledgements trace
+common arithmetic, tape conventions and descending division to the
+author's earlier GoldbachBounce work, and also cite a one-mark variant.
+No standalone source file from these separate projects is bundled or
+relicensed here.
+https://github.com/skayla2007/goldbach-18-blank-halt/blob/c5627fe6946be89b01ee2d66e1cf713eb698d798/THIRD_PARTY_NOTICES.md
+https://github.com/skayla2007/goldbach-18-blank-cycle/tree/3ac5f34cd59f1481446a34513178e3f90f324b50
+https://github.com/skayla2007/goldbach-18-one-mark/tree/d213786442300445db2086620d0ac983001b5814
+
+Tape68.lean is unchanged from the R68 source package of
+STARDUSTLC666/goldbach18-research-notes (Apache-2.0). It adapts the
+finite tape interface of FastCoreSkeleton in that repository, using
+the TM17 namespace and reduced imports. The earlier Google DeepMind
+Cryptids Goldbach19.lean credits Teruhashisama with Gemini-neon
+assistance, following the 25-state baseline of Andrew Yao and Yijun
+Leng and the 21-state machine of Maxence Faldor and Moritz Firsching.
+Copyright (c) 2026 Google LLC. All rights reserved.
+Apache License, Version 2.0.
+https://github.com/google-deepmind/cryptids/blob/e525a72eafd243c034206e4a1ac2220f63661518/Cryptids/Goldbach19.lean
+
+Lean and Mathlib are separate dependencies under their respective licenses.
+
+* GapJCore, GapJRound, GapJCycle and GapJCount instead take J0=1LD
+  and start in J. They establish local steps for this table, its
+  42-part return, indefinite execution, absence of exact repetitions
+  and unbounded growth of the marked set.
+* Row17, Driver17, Bound17 and Target17 reproduce the timed search
+  interface from the previous package in this repository. The public
+  statement in Target17 is included for comparison.
+  https://www.goldbach.tech/api/task?lemma=L-goldbach-tm-goldbach17-blank-search
+* Start17, GapJZero, Ray17, GapJWindow and GapJResult give a start-zero
+  version, the unit-speed observation theorem, its application and the
+  precise relationship to the blank-search task. The old state labels
+  A and J are interchanged for the explicit table in GapJResult.
+* The scripts regenerate the arithmetic route and check the explicit
+  table on a finite prefix without supplying assumptions to Lean.
+* GapJWeight proves the exact excess in the number of marked cells
+  at every sufficiently late phase. GapJPeriod proves that both the
+  control state and every ray observation have least eventual period
+  193526. The route generator exports two intermediate checkpoints.

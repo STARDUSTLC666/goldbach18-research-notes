@@ -7,6 +7,16 @@
 
 ---
 
+## [17 态机 Gap-J　局部观察有周期，完整配置从不重复](research/tm17-gap-j/README.md)
+
+* 这张表从初态 0 的空带自启动。每走完一轮 193,526 步，就回到局部数对 (5,2)，左侧多出 56 个 1。[Lean 总定理](research/tm17-gap-j/src/GapJResult.lean) 证明所有时刻都有配置，任意两个不同时刻的完整配置都不相同。
+* [半带观察定理](research/tm17-gap-j/src/GapJWindow.lean) 证明一个更细的现象。对任意固定 r，足够晚后，状态和相对位置 i ≥ −r 的所有符号每隔 193,526 步完全相同。有限窗口重复不足以判定整带循环。
+* [最小周期证明](research/tm17-gap-j/src/GapJPeriod.lean) 确定，单看状态就已经有最小最终周期 193,526。对于任意 t ≥ 645,796,350，运行这么多步后，整条纸带上的 1 都[恰好多出 56 个](research/tm17-gap-j/src/GapJWeight.lean)。
+* 对这张具体表，满足新题仍等价于强哥德巴赫猜想。该例说明局部观察的局限，尚未解决 17 态空带搜索。
+
+---
+
+
 ## [17 态空带搜索　六张表的限时反证](research/tm17-long/README.md)
 
 按[新题 #15484](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484)验证。研究仍在继续，尚未构造出合规机器。
