@@ -1,0 +1,28 @@
+checking Thin70
+'TM17.Uniform.smallModulus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Uniform.primeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Counting70
+'TM17.Uniform.Sparse.mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Uniform.countSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Uniform.boundedSparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Blocks70
+'TM17.Uniform.offsetLarge' depends on axioms: [propext, Quot.sound]
+'TM17.Uniform.offsetStep' depends on axioms: [propext]
+'TM17.Uniform.gap' depends on axioms: [propext, Quot.sound]
+checking Periodic70
+'TM17.Uniform.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Uniform.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking WheelRun70
+'TM17.Wheel.StageMerge.exactTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.StageMerge.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.stageMerge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.badStageIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.stageAlternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.coexist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.genuinePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.genuineAgain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.unboundedCorrect' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Result70
+'TM17.Wheel.sparseGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.streak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.result' depends on axioms: [propext, Classical.choice, Quot.sound]

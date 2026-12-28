@@ -7,6 +7,13 @@
 
 ---
 
+## [17 态专题　两张模 6 表在空带上几乎每轮都误合并](research/tm17-density/README.md)
+
+* [Lean 总定理](research/tm17-density/src/Result70.lean)证明正确轮次无穷多，且在任意足够长的连续区间里，正确比例都趋于零。另给出任意长连续误合并的显式起点。
+* [一般判据](research/tm17-density/src/Periodic70.lean)适用于从右数 2 开始递增、接受条件满足左项固定步长重复性的扫描策略。没有排除其他 17 态方案。
+
+---
+
 ## [17 态行为挑战　升序试除、模 6 控制器与空带反例](research/tm17/README.md)
 
 * [#14508](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/14508) 的两个 Core12_Upward 和 Core13_Halt 在任意 n≥2 上有精确出口。合数出口的空格位置由最小素因数确定。

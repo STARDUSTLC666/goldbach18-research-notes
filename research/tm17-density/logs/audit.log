@@ -1,0 +1,8 @@
+table False stages 256 ticks 359210 wrong 114 first 12
+table True stages 256 ticks 359210 wrong 114 first 12
+rows 100 correct 66 wrong 34 longest wrong streak 6
+rows 1000 correct 450 wrong 550 longest wrong streak 15
+rows 10000 correct 3386 wrong 6614 longest wrong streak 24
+rows 100000 correct 26971 wrong 73029 longest wrong streak 42
+rows 1000000 correct 223345 wrong 776655 longest wrong streak 65
+explicit blocks checked 32
