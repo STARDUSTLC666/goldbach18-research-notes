@@ -1,0 +1,42 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Wheel68
+'TM17.Wheel.primePass' depends on axioms: [propext, Quot.sound]
+'TM17.Wheel.window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wheel.scan' depends on axioms: [propext, Quot.sound]
+checking Local70
+'TM17.Local.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local.halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local.scan' depends on axioms: [propext, Quot.sound]
+checking LocalWrite70
+'TM17.Local.localShift' depends on axioms: [propext, Quot.sound]
+'TM17.Local.leftMiss' depends on axioms: [propext, Quot.sound]
+'TM17.Local.rightMiss' depends on axioms: [propext, Quot.sound]
+'TM17.Local.bothPass' depends on axioms: [propext, Quot.sound]
+checking LocalMoves70
+'TM17.Local.leftDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local.rightDrop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local.promote' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local.allPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local.wrongStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local.targetStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local.firstMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local.maxWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local.notSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+replaying Wheel68
+replaying Local70
+replaying LocalWrite70
+replaying LocalMoves70
+kernel replay complete

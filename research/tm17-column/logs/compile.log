@@ -1,0 +1,19 @@
+checking Gate71
+'TM17.Column.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Column.quiet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Column.column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Column.manyGaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Odd71
+'TM17.Column.need' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Column.exact53' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Column.exact55' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Sample71
+'TM17.Column.fixedPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Column.fixedGap' depends on axioms: [propext, Quot.sound]
+'TM17.Column.mergeIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Column.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Column.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Column.noTester' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Uniform71
+'TM17.Column.largeCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Column.noUniform' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,10 @@
+All 34 transition slots agree with src/Local70.lean
+start A, entry D, stop C 1RD1RE_1LI1RC_---1RA_0RB0RB_1RD1RF_0RG1RJ_0LL1LH_1LL0LE_1LH1LI_1RD1RN_0RD1LK_0LI0LM_1LK1LM_0RG1RO_1RD1RP_0RG1RQ_0RG1RF
+boot 23
+unit inputs 47 mod-6 ordered pairs 2209 original pairs through 24 529
+left rejection reads at most cell p+2 for p=4, q in 2.. 48
+C(3,4) (2, 5, 28) C(2,5) (7, 2, 29) C(4,2) (3, 3, 14)
+C(25,2) misses C(24,3), halts at H(29) after 1391
+Verified checkpoints in 2209 ordered pairs
+Left rejections with exterior bits 3840
+C(24,3) halts at H(29) after 2417 steps

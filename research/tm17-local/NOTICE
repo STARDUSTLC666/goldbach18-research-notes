@@ -1,0 +1,19 @@
+Local left rejection in a 17-state Turing machine
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+Apache License, Version 2.0. See LICENSE.
+
+Tape68.lean and Wheel68.lean are unchanged from the R68 source package
+in this repository. Local70.lean adapts the R68 mod-six scan to a new
+machine with a different write at the end of a successful segment.
+LocalWrite70.lean and LocalMoves70.lean implement its write-back and
+counterexample proofs. Research, implementation and verification
+assisted by OpenAI Codex.
+
+Tape68.lean adapts the finite-tape semantics of STARDUSTLC666's
+FastCoreSkeleton.lean (Apache-2.0). Changes include the TM17 namespace
+and reduced imports. Original machine conventions and earlier Lean
+work are based on Google DeepMind Cryptids (Apache-2.0), including
+Goldbach19.lean by Teruhashisama, with Gemini-neon assistance.
+https://github.com/google-deepmind/cryptids/blob/e525a72eafd243c034206e4a1ac2220f63661518/Cryptids/Goldbach19.lean
+
+Lean and Mathlib are separate dependencies under their respective licenses.
