@@ -1,0 +1,164 @@
+OK FlowShort59
+'New18.Room.Flow59.short_rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow59.no_later' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowMarker59
+'New18.Room.Flow59.entering' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow59.five' depends on axioms: [propext, Quot.sound]
+'New18.Room.Flow59.winning' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow59.marker' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowDevice59
+'New18.Room.Flow59.online' depends on axioms: [propext, Quot.sound]
+'New18.Room.Flow59.final_stamp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow59.restored' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow59.finish_by' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowRecover59
+'New18.Room.Flow59.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow59.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow59.finite_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow59.no_clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowLatch59
+'New18.Room.Flow59.finite_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow59.bounded_monitor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow59.bounded_sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowAudit59
+New18.Room.Flow59.counted   declarations=1518   monitored=[]   tick=0
+New18.Room.Flow59.two   declarations=1534   monitored=[]   tick=0
+New18.Room.Flow59.unique   declarations=1586   monitored=[]   tick=0
+New18.Room.Flow59.short_rise   declarations=2931   monitored=[]   tick=0
+New18.Room.Flow59.no_later   declarations=4463   monitored=[]   tick=0
+New18.Room.Flow59.entering   declarations=1946   monitored=[]   tick=0
+New18.Room.Flow59.at_time   declarations=1947   monitored=[]   tick=0
+New18.Room.Flow59.five   declarations=1986   monitored=[]   tick=0
+New18.Room.Flow59.winning   declarations=2420   monitored=[]   tick=0
+New18.Room.Flow59.marker   declarations=5215   monitored=[]   tick=0
+New18.Room.Flow59.not_boot   declarations=249   monitored=[]   tick=0
+New18.Room.Flow59.online   declarations=1455   monitored=[]   tick=0
+New18.Room.Flow59.stamp_iff   declarations=1598   monitored=[]   tick=0
+New18.Room.Flow59.final_stamp   declarations=5522   monitored=[]   tick=0
+New18.Room.Flow59.restored   declarations=5531   monitored=[]   tick=0
+New18.Room.Flow59.finish_by   declarations=2918   monitored=[]   tick=0
+New18.Room.Flow59.recovery   declarations=5990   monitored=[]   tick=0
+New18.Room.Flow59.calm   declarations=5999   monitored=[]   tick=0
+New18.Room.Flow59.loud   declarations=5996   monitored=[]   tick=0
+New18.Room.Flow59.prior   declarations=6002   monitored=[]   tick=0
+New18.Room.Flow59.first   declarations=6014   monitored=[]   tick=0
+New18.Room.Flow59.finite_sample   declarations=6012   monitored=[]   tick=0
+New18.Room.Flow59.no_clock   declarations=6009   monitored=[]   tick=0
+New18.Room.Flow59.shifting   declarations=1021   monitored=[]   tick=0
+New18.Room.Flow59.resetting   declarations=1646   monitored=[]   tick=0
+New18.Room.Flow59.finite_state   declarations=2057   monitored=[]   tick=0
+New18.Room.Flow59.bounded   declarations=2058   monitored=[]   tick=0
+New18.Room.Flow59.lamp   declarations=2102   monitored=[]   tick=0
+New18.Room.Flow59.bounded_monitor   declarations=6047   monitored=[]   tick=0
+New18.Room.Flow59.bounded_sample   declarations=6050   monitored=[]   tick=0
+New18.Room.Flow39.hit   declarations=6183   monitored=[New18.GB,
+ New18.Represents,
+ New18.FirstBad,
+ New18.Tick.schedule,
+ New18.Tick.at_bad,
+ New18.Ordinary,
+ New18.ordinary_checked,
+ Nat.Prime,
+ New18.Orbit.Winning,
+ New18.Head.block,
+ New18.Tick.layer,
+ New18.Tick.scan,
+ New18.Tick.Prior,
+ New18.Tick.turn,
+ New18.Tick.layer_exact]   tick=131
+New18.full_equivalence   declarations=2399   monitored=[New18.GB,
+ New18.Represents,
+ New18.FirstBad,
+ New18.full_equivalence,
+ New18.actual_equivalence,
+ New18.Ordinary,
+ New18.ordinary_checked,
+ Nat.Prime]   tick=0
+OK SeedTransfer59
+'Goldbach18.Seed59.transfer' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Seed59.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedParallel59
+'Goldbach18.Seed59.Shared.equal_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed59.Shared.skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedDistinct59
+'Goldbach18.Seed59.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed59.capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed59.escapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedMarks59
+'Goldbach18.Seed59.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedWire59
+'Goldbach18.Seed59.simple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed59.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed59.fresh_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedRay59
+'Goldbach18.Seed59.ray_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed59.ray_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootRec59
+'Goldbach18.Port56.Restore59.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Restore59.unitAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Restore59.halts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Restore59.second25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Restore59.first25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Restore59.stop82' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Restore59.noGrowth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Restore59.noSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootFinal59
+'Goldbach18.Port56.Restore59.at1904' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Restore59.exactly1904' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootFilter59
+'Goldbach18.Port56.Restore59.filter' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Port56.Restore59.behavior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Port56.Restore59.exactAtTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Drift59
+'Goldbach18.Drift59.rotate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.multiple' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DriftCost59
+'Goldbach18.Drift59.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DriftPath59
+'Goldbach18.Drift59.projected' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Drift59.primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DriftExtend59
+'Goldbach18.Drift59.Compatible.extend' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DriftWindow59
+'Goldbach18.Drift59.marked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.Marked.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.Marked.twelve' depends on axioms: [propext, Quot.sound]
+OK DriftPanel59
+'Goldbach18.Drift59.panel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.fixed19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.fixed47' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DriftHalt59
+'Goldbach18.Drift59.driftRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.wrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.saveTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DriftEight59
+'Goldbach18.Drift59.reserveCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DriftGap59
+'Goldbach18.Drift59.badGap' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DriftFront59
+'Goldbach18.Drift59.recover' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Drift59.frontier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.saveB' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DriftReturn59
+'Goldbach18.Drift59.passingO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.reserveB' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DriftSeven59
+'Goldbach18.Drift59.seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DriftReal59
+'Goldbach18.Drift59.witnessed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.paid25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.paid34' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DriftMatch59
+'Goldbach18.Drift59.menu' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.hits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DriftFour59
+'Goldbach18.Drift59.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.before25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.fixed23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drift59.windows23' depends on axioms: [propext, Classical.choice, Quot.sound]

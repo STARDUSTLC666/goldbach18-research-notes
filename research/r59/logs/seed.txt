@@ -1,0 +1,3 @@
+B=0LA1RG: no internal repetitions through t=200
+B=0LA0RH: no internal repetitions through t=200
+Cross-stream collision S(2) at 0 = S(3) at 22 ('O', 0, -9)

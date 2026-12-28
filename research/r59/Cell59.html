@@ -1,0 +1,116 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>R59 · 一格纸带</title>
+<style>
+:root{--green:#006452;--pale:#dcf3e7;--border:#d4dbd6;--dark:#142f2b;--blue:#4254a2}
+*{box-sizing:border-box}body{margin:0;color:var(--dark);background:#f4f5ef;font:16px/1.62 system-ui,-apple-system,"PingFang SC",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:700px;padding:26px 16px 30px;margin:auto}h1{font:700 clamp(29px,6vw,42px)/1.28 Georgia,"Songti SC",serif;letter-spacing:.02em;margin:8px 0}h2{font-size:17px;line-height:1.4;margin:0 0 9px}p{margin:8px 0}
+header{margin-bottom:18px}small,.sub{font-size:13px;color:#405e55}header small{font:bold 12px ui-monospace,monospace;letter-spacing:.1em;color:var(--green)}
+section{border:1px solid var(--border);border-radius:17px;padding:18px 16px;margin:12px 0;background:#fff}
+.row{display:flex;align-items:center;justify-content:space-between;gap:8px}.split{display:grid;grid-template-columns:1fr 1fr;gap:10px}.label{font-size:13px}.num{font:650 clamp(21px,5vw,30px) ui-monospace,monospace;display:block;letter-spacing:-1px}
+button,select,input{font:inherit;accent-color:var(--green);touch-action:manipulation}button,select{background:#fff;color:var(--dark);border:1px solid #b6c8be;border-radius:10px;min-height:44px;padding:6px 12px;cursor:pointer}button:disabled{opacity:.4}button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #e69c55;outline-offset:2px}
+input{display:block;width:100%;min-height:30px;margin:8px 0}#x{font-size:21px;font-weight:650;color:var(--green)}
+#track{display:flex;gap:3px;margin:14px 0 4px}#track b{height:10px;border-radius:2px;flex:1;background:#dde4df}#track .on{background:var(--green)}#track b:last-child{border:1px solid #a84429;background:#fff1dc}#track b.on:last-child{background:#a84429}
+#score{font-size:15px;font-weight:650;color:var(--green)}#t{font:600 21px ui-monospace,monospace}#tag{color:#fff;background:var(--green);border-radius:6px;padding:3px 9px;font-size:13px}
+#bits{display:grid;grid-template-columns:repeat(13,1fr);gap:2px;text-align:center;margin:17px 0 4px}#bits div{min-width:0}#bits b{font:600 17px/40px ui-monospace,monospace;background:#edf0eb;display:block;border-radius:5px}#bits .one b{color:var(--green);background:var(--pale)}#bits .now b{color:white;background:var(--green);box-shadow:0 0 0 1px white,0 0 0 2px var(--green)}#bits span{font:11px ui-monospace,monospace;color:#527168}
+#event{font-weight:650;color:var(--blue)}#pulses{display:flex;flex-wrap:wrap;gap:7px;margin-top:12px}#pulses button{font-size:14px}#pulses .selected{background:var(--green);color:#fff;border-color:var(--green)}
+#selectEvent{width:100%;font-size:15px;margin-top:8px}#helper{color:#39594f;font-size:14px}details{margin:16px 0 0}summary{cursor:pointer;font-weight:650}footer{font-size:14px;color:#415c53;padding:6px 2px}code{font:14px ui-monospace,monospace;overflow-wrap:anywhere}pre{font:14px/1.65 ui-monospace,monospace;white-space:pre-wrap}
+@media(max-width:360px){main{padding:17px 10px}section{padding:14px 12px}.num{font-size:19px}button{padding:5px 10px}}
+</style></head>
+<body><main>
+<header><small>TM18  /  R59  ──  01</small><h1>一格纸带能告诉我们什么</h1>
+<p>从全零纸带、R 状态出发。只观察一个固定位置，看看它怎样提示行入口和退回次数。</p></header>
+<section>
+<div class="row"><label for="cell">绝对格 <strong id="x"></strong></label><span id="rowInfo" class="sub"></span></div>
+<input id="cell" type="range" min="0" max="16" step="1" value="12" aria-label="选择固定格">
+<div class="row"><button id="prev">− 1 格</button><span class="sub">初始头在第 0 格</span><button id="next">＋ 1 格</button></div>
+<hr style="border:0;border-top:1px solid #e0e7e2;margin:16px 0 12px">
+<div class="split"><div><span class="label">规定读出时刻 D(x)</span><strong class="num" id="deadline"></strong></div><div><span class="label">读数 / 越限阈值</span><strong class="num" id="count"></strong></div></div>
+<div id="track"></div><span id="score" aria-live="polite"></span>
+</section>
+<section>
+<h2>回看同一格的连续 13 个时刻</h2>
+<div class="row"><span id="t"></span><span id="tag"></span></div>
+<div id="bits"></div><p id="helper">中心深色格是所选时刻，左右数字表示相差的步数。</p>
+<div class="row"><button id="back">上一步</button><strong id="event"></strong><button id="forward">下一步</button></div>
+<div id="pulses"></div>
+<details><summary>查看全部计数和清零记录</summary>
+<select id="selectEvent" aria-label="选择一次计数或清零"></select>
+<p class="sub">早先的计数可能被后面的 111110 清除。这里按实际时刻列出，最终结论使用规定时刻的读数。</p></details>
+</section>
+<section><h2>怎样读这条记录</h2>
+<p>前五步连续为 1，当前变为 0，就把计数清零。遇到 0 变 1 时加一，达到 x＋2 后饱和。计数器看不到机器状态、读头位置或行号。</p>
+<p>若第 x＋1 行实际到达，这一格的最后一次清零恰好发生在行入口。首个失败行会使对应格的计数达到阈值。只看早期的瞬间读数可能误判。</p>
+<details><summary>转移表和复算方法</summary>
+<p>读 0、读 1 各一列。1RA 表示写 1，向右走，进入 A。时刻 0 先记录初值，每执行一条转移再记一次。</p><pre id="table"></pre>
+<p>D(x) = ⌊5(2x＋15)⁵ / 432⌋。在最后六个时刻的图示中，还会计算读出时刻之后的至多六步，读出值只使用此前的样本。</p></details>
+</section>
+<footer>本页只模拟 x＝0 至 16。Lean 定理 <code>Flow59.bounded_sample</code> 涉及所有非负整数 x。有限记录不能证明原机永不重复。此处为指定原机，与 #9250 的候选表不同。无需联网。</footer>
+</main>
+<script id="core">
+"use strict";
+const rules="1RA 1RK 0RB 1LM 1LP 1RC 0RO 1LQ 0RJ 1LE 0LM 0RF 0LG 1LH 0LH 0LI 0RA 1RL 1RM 0RO 1RN 1RD 0RL 1RB 1LG 1RF 0RN 0RF 0RC 1RM 1LP 0LR 0LD 1LQ 1RE 1LR".split(" ");
+const ops=rules.map(t=>[+t[0],t[1]==="R"?1:-1,t.charCodeAt(2)-65]);
+function trace(x){
+ const end=Math.floor(5*(2*x+15)**5/432);
+ const bits=new Uint8Array(end+7), log=[], cells=new Set();
+ let p=0,s=17,reg=0,count=0,latest=-1;
+ for(let i=1;i<=end+6;i++){
+  const op=ops[2*s+Number(cells.has(p))];
+  if(op[0])cells.add(p);else cells.delete(p);
+  p+=op[1];s=op[2];
+  const z=bits[i]=Number(cells.has(x));
+  if(i>end)continue;
+  if(reg===31&&!z){count=0;latest=log.length;log.push([i,count,true])}
+  else if(!(reg&1)&&z){count=Math.min(x+2,count+1);log.push([i,count,false])}
+  reg=(2*reg+z)&31;
+ }
+ return {end,bits,log,latest,count}
+}
+</script>
+<script id="ui">
+const el=k=>document.getElementById(k), num=n=>n.toLocaleString("en-US");
+let cur,step;
+function show(t){
+ const {bits,end,log}=cur;
+ step=Math.max(0,Math.min(t,end));
+ el("back").disabled=step===0;el("forward").disabled=step===end;
+ el("t").textContent="t = "+num(step);
+ let j=log.length-1;while(j>=0&&log[j][0]>step)j--;
+ const z=j<0?[0,0,false]:log[j];
+ el("event").textContent="计数 "+z[1];
+ el("tag").textContent=step===end?"规定读出":j>=0&&z[0]===step?(z[2]?"清零":"加一"):"保持";
+ el("selectEvent").value=j>=0&&z[0]===step?String(step):"";
+ el("bits").innerHTML=Array.from({length:13},(_,a)=>{
+  const delta=a-6,i=step+delta;
+  return '<div class="'+(delta===0?"now":bits[i]?"one":"")+'"><b>'+(i<0?"·":bits[i])+'</b><span>'+(delta>0?"+":"")+delta+'</span></div>'
+ }).join("");
+ for(const b of el("pulses").children)b.classList.toggle("selected",b.value===String(step));
+}
+function loadCell(x){
+ el("cell").value=x;el("prev").disabled=x===0;el("next").disabled=x===16;
+ el("x").textContent="x = "+x;el("rowInfo").textContent="对应第 "+(x+1)+" 行";
+ cur=trace(x);
+ const {end,count,log,latest}=cur;
+ el("deadline").textContent=num(end);
+ el("count").textContent=count+" / "+(x+2);
+ el("score").textContent=count<x+2?"读出时未越限":"读出时达到阈值";
+ el("track").innerHTML=Array.from({length:x+2},(_,i)=>'<b class="'+(i<count?"on":"")+'"></b>').join("");
+ el("selectEvent").innerHTML='<option value="">选择记录</option>'+log.map(([t,c,r])=>'<option value="'+t+'">'+num(t)+' 步 · '+(r?"清零":"计数 "+c)+'</option>').join("");
+ const choices=log.slice(Math.max(0,latest)).map(([t,c,r])=>[t,r?"末次清零":"第 "+c+" 次"]);
+ choices.push([end,"到读出时刻"]);el("pulses").replaceChildren();
+ for(const [t,label] of choices){
+  const b=document.createElement("button");b.value=t;b.textContent=label;b.onclick=()=>show(t);
+  el("pulses").append(b)
+ }
+ show(choices[0][0])
+}
+el("cell").onchange=e=>loadCell(+e.target.value);
+el("cell").oninput=e=>el("x").textContent="x = "+e.target.value;
+el("prev").onclick=()=>loadCell(Math.max(0,+el("cell").value-1));
+el("next").onclick=()=>loadCell(Math.min(16,+el("cell").value+1));
+el("back").onclick=()=>show(step-1);el("forward").onclick=()=>show(step+1);
+el("selectEvent").onchange=e=>{if(e.target.value)show(+e.target.value)};
+el("table").textContent=Array.from({length:18},(_,i)=>String.fromCharCode(65+i)+"    "+rules[2*i]+"   "+rules[2*i+1]).join("\n");
+loadCell(12);
+</script></body></html>
