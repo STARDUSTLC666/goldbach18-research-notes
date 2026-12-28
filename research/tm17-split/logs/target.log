@@ -1,0 +1,28 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Row17
+'TM17.Rows.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.beginThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Driver17
+'TM17.Rows.arrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.haltOfFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Bound17
+'TM17.Rows.timedWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.badIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.timedCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Target17
+'TM17.Rows.matchesGoal' depends on axioms: [propext]
+'TM17.Rows.submissionCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+replaying Row17
+replaying Driver17
+replaying Bound17
+replaying Target17
+kernel replay complete

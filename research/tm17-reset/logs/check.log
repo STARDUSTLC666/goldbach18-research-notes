@@ -1,0 +1,64 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking ResetDBase
+'TM17.ResetD.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ResetD.primeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking ResetDJoin
+'TM17.ResetD.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ResetD.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ResetD.leftTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ResetD.rightTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ResetD.reset' depends on axioms: [propext, Quot.sound]
+'TM17.ResetD.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking ResetDGrowth
+'TM17.ResetD.east' depends on axioms: [propext, Quot.sound]
+'TM17.ResetD.west' depends on axioms: [propext, Quot.sound]
+'TM17.ResetD.grow' depends on axioms: [propext, Quot.sound]
+'TM17.ResetD.atClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ResetD.fromBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking ResetDOrbit
+'TM17.ResetD.pairForever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ResetD.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ResetD.highCell' depends on axioms: [propext, Quot.sound]
+'TM17.ResetD.nonrepeating' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking ResetDMiss
+'TM17.ResetD.stop33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ResetD.firstMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ResetD.blankMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ResetD.leftMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ResetD.rightMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking ResetDFree
+'TM17.ResetD.sameStep' depends on axioms: [propext]
+'TM17.ResetD.preserved' depends on axioms: [propext, Quot.sound]
+'TM17.ResetD.sameRun' depends on axioms: [propext, Quot.sound]
+'TM17.ResetD.allInputs' depends on axioms: [propext, Quot.sound]
+replaying Tape68
+replaying SplitBase
+replaying SplitView
+replaying SplitTrial
+replaying ResetDBase
+replaying ResetDJoin
+replaying ResetDGrowth
+replaying ResetDOrbit
+replaying ResetDMiss
+replaying ResetDFree
+kernel replay complete

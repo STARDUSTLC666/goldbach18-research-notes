@@ -1,0 +1,6 @@
+Fixed instructions agree with Lean. Abort on C0, C1 or Q1.
+Prime pairs with exact trial/merge times 81
+Boot after 87 moves, growing blocks verified for 40 rounds, elapsed 83832
+Halt after 545 moves from 3 3
+Halt after 1579 moves from 6 4
+Halt after 1474 moves from 3 9

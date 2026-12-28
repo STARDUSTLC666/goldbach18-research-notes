@@ -1,0 +1,10 @@
+O0 left undefined for cross-check
+1RK1RA_0LE0RB_1LB0RC_0RO1LP_0LG---_1LM0RF_1LG0LH_1LH1LI_0RA1RL_0RJ1RQ_1RD1RN_1RF0RL_0LG1RB_0RB0RN_---1RM_0LJ1LP_0LP1RC
+p=1..24, q=2..24 [('boundary', 23), ('left', 322), ('right', 126), ('success', 81)] moves 1140210
+2 2 success 21
+8 2 left 177
+7 3 success 342
+9 5 left 373
+5 9 right 513
+25 2 left 7335
+29 31 success 34380

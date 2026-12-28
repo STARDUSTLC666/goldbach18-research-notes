@@ -1,0 +1,114 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+checking SplitTape
+'TM17.Split.rightTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightFail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.restore' depends on axioms: [propext, Quot.sound]
+'TM17.Split.doublePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.openExit' depends on axioms: [propext, Quot.sound]
+checking SplitFirst
+'TM17.Split.independence' depends on axioms: [propext, Quot.sound]
+'TM17.Split.firstSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.noSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitLine
+'TM17.Split.lineTime_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.atBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.lineAlternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.visitIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.firstOIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.exhaustedIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Row17
+'TM17.Rows.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.beginThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Driver17
+'TM17.Rows.arrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.haltOfFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Guard17
+'TM17.Guard.Cert.add' depends on axioms: [propext, Quot.sound]
+'TM17.Guard.Cert.never' depends on axioms: [propext, Quot.sound]
+checking KStart17
+'TM17.Split.scanRules' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.coldBoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.coldSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.coldSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking KTrace17
+'TM17.Split.wrongStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.missesTwelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking KBlock17
+'TM17.Split.noTwelveEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.noReset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.bootButNoReset' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Orbit17
+'TM17.Split.Orbit.forever' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Orbit.quiet' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Orbit.drift' depends on axioms: [propext, Quot.sound]
+checking Finite17
+'TM17.Split.Orbit.safe1LC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.Orbit.safe0RQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Window17
+'TM17.Split.Orbit.pump' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Orbit.safe1RL' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Band17
+'TM17.Split.Orbit.repeatBand' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.Orbit.endBand' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Orbit.oddBand' depends on axioms: [propext, Quot.sound]
+checking Stretch17
+'TM17.Split.Orbit.safe0RC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.Orbit.safe0LO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.Orbit.safe1LF' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking Obstruction17
+'TM17.Split.signalBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.noFourteenEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.singleSlotObstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+replaying SplitBase
+replaying SplitView
+replaying SplitTrial
+replaying SplitJoin
+replaying SplitTape
+replaying SplitFirst
+replaying SplitLine
+replaying Row17
+replaying Driver17
+replaying Guard17
+replaying KStart17
+replaying KTrace17
+replaying KBlock17
+replaying Orbit17
+replaying Finite17
+replaying Window17
+replaying Band17
+replaying Stretch17
+replaying Obstruction17
+kernel replay complete
