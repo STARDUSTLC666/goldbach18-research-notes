@@ -1,0 +1,106 @@
+OK Screen63
+'Goldbach18.Screen63.specialize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Screen63.clear' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Net63
+'Goldbach18.Graph63.last' depends on axioms: [propext]
+OK Cost63
+'Goldbach18.Graph63.bits_eq' depends on axioms: [propext]
+OK Count63
+'Goldbach18.Graph63.length' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Graph63.contains' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Graph63.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK ExactGraph63
+'Goldbach18.Graph63.mem_picks' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Graph63.distinct' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Graph63.exactCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Join63
+'Goldbach18.Join63.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Join63.slice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Join63.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK JoinExact63
+'Goldbach18.Join63.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Join63.image_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Join63.exactSlice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Join63.exactCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Join63.exactMachines' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Gate63
+'Goldbach18.Graph63.appendOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Choice63
+'Goldbach18.Graph63.belongs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.subset' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK OneGK63
+'Goldbach18.Graph63.oneGKChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.oneGKMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FastGK63
+'Goldbach18.Graph63.fastGKChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.fastGKMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK MidGK63
+'Goldbach18.Graph63.midGKChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.midGKMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK OneLM63
+'Goldbach18.Graph63.oneLMChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.oneLMMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FastLM63
+'Goldbach18.Graph63.fastLMChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.fastLMMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK MidLM63
+'Goldbach18.Graph63.midLMChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.midLMMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK OneGL63
+'Goldbach18.Graph63.oneGLChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.oneGLMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FastGL63
+'Goldbach18.Graph63.fastGLChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.fastGLMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK MidGL63
+'Goldbach18.Graph63.midGLChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.midGLMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK OneKM63
+'Goldbach18.Graph63.oneKMChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.oneKMMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FastKM63
+'Goldbach18.Graph63.fastKMChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.fastKMMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK MidKM63
+'Goldbach18.Graph63.midKMChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.midKMMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK OneGM63
+'Goldbach18.Graph63.oneGMChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.oneGMMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FastGM63
+'Goldbach18.Graph63.fastGMChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.fastGMMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK MidGM63
+'Goldbach18.Graph63.midGMChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.midGMMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK OneKL63
+'Goldbach18.Graph63.oneKLChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.oneKLMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FastKL63
+'Goldbach18.Graph63.fastKLChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.fastKLMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK MidKL63
+'Goldbach18.Graph63.midKLChecked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.midKLMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK OneNet63
+'Goldbach18.Graph63.oneGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.oneSize' depends on axioms: [propext]
+OK FastNet63
+'Goldbach18.Graph63.fastGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.fastSize' depends on axioms: [propext]
+OK MidNet63
+'Goldbach18.Graph63.midGood' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.midSize' depends on axioms: [propext]
+OK Combined63
+'Goldbach18.Graph63.collect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.mainResult' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Three63
+'Goldbach18.Graph63.bothSides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.smallerSize' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK Narrow63
+'Goldbach18.Graph63.splits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.localCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Graph63.narrowResult' depends on axioms: [propext, Classical.choice, Quot.sound]

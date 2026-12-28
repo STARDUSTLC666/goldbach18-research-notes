@@ -1,0 +1,9 @@
+One edges {'GK': 606, 'GL': 1185, 'GM': 780, 'KL': 761, 'KM': 434, 'LM': 942}
+quadruples 156078 G unchanged 3318 K unchanged 1044 tables 156078
+Fast edges {'GK': 730, 'GL': 1354, 'GM': 888, 'KL': 924, 'KM': 534, 'LM': 1072}
+quadruples 282604 G unchanged 4259 K unchanged 2272 tables 20630092
+Mid edges {'GK': 779, 'GL': 1437, 'GM': 950, 'KL': 912, 'KM': 534, 'LM': 1072}
+quadruples 297095 G unchanged 4648 K unchanged 2102 tables 21687935
+traces Counter({'meet': 4523, 'stop': 1185}) total 5708
+filter 42474105 excluded at least 4132067322
+three changed 973875 four changed 41500230
