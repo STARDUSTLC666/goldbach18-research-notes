@@ -1,0 +1,7 @@
+through 24 at cap 800, wrong merge at 174, code (2, 71, 44, 14)
+through 24 at cap 800, wrong merge at 174, code (2, 71, 48, 14)
+through 24 at cap 800, wrong merge at 174, code (2, 71, 52, 14)
+collision 20
+halt 58
+panel 3
+repeat 8

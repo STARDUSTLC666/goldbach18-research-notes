@@ -1,0 +1,1 @@
+17 states, 17 blank examples, 357 singletons, both seeds, 23 unit and 529 pair checks passed

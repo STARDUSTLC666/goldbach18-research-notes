@@ -1,0 +1,253 @@
+OK FlowPath60
+'New18.Room.Flow60.Local.next_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowPin60
+'New18.Room.Flow60.source' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowTable60
+'New18.Room.Flow60.four_table' does not depend on any axioms
+'New18.Room.Flow60.trace_four' depends on axioms: [propext, Quot.sound]
+OK FlowPulse60
+'New18.Room.Flow60.pinpoint' depends on axioms: [propext, Quot.sound]
+'New18.Room.Flow60.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowGap60
+'New18.Room.Flow60.least_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow60.earliest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow60.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowWord60
+'New18.Room.Flow60.hold_four' depends on axioms: [propext, Quot.sound]
+'New18.Room.Flow60.silence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow60.word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow60.identifies' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowProof60
+'New18.Room.Flow60.forces' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow60.yields_trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow60.exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow60.at_most_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow60.forbidden' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow60.four_samples' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowWatch60
+'New18.Room.Flow60.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow60.recognizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow60.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'New18.Room.Flow60.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK FlowAudit60
+New18.Room.Flow60.Local.join   declarations=1576   monitored=[]   tick=0
+New18.Room.Flow60.Local.second_away   declarations=2632   monitored=[]   tick=0
+New18.Room.Flow60.Local.into   declarations=1475   monitored=[]   tick=0
+New18.Room.Flow60.Local.back   declarations=1475   monitored=[]   tick=0
+New18.Room.Flow60.Local.west   declarations=1618   monitored=[]   tick=0
+New18.Room.Flow60.Local.east   declarations=1619   monitored=[]   tick=0
+New18.Room.Flow60.Local.rewind   declarations=1629   monitored=[]   tick=0
+New18.Room.Flow60.Local.second   declarations=1493   monitored=[]   tick=0
+New18.Room.Flow60.Local.rewind_right   declarations=1633   monitored=[]   tick=0
+New18.Room.Flow60.Local.closePair   declarations=1624   monitored=[]   tick=0
+New18.Room.Flow60.Local.descend   declarations=1655   monitored=[]   tick=0
+New18.Room.Flow60.Local.merge   declarations=1642   monitored=[]   tick=0
+New18.Room.Flow60.Local.down   declarations=1658   monitored=[]   tick=0
+New18.Room.Flow60.Local.up   declarations=1644   monitored=[]   tick=0
+New18.Room.Flow60.Local.scanned   declarations=2353   monitored=[]   tick=0
+New18.Room.Flow60.Local.open_scan   declarations=2355   monitored=[]   tick=0
+New18.Room.Flow60.Local.shut_scan   declarations=2356   monitored=[]   tick=0
+New18.Room.Flow60.Local.next_pair   declarations=3069   monitored=[]   tick=0
+New18.Room.Flow60.lift_next   declarations=3465   monitored=[]   tick=0
+New18.Room.Flow60.track   declarations=3855   monitored=[]   tick=0
+New18.Room.Flow60.source   declarations=3941   monitored=[]   tick=0
+New18.Room.Flow60.four_table   declarations=363   monitored=[]   tick=0
+New18.Room.Flow60.rises   declarations=2002   monitored=[]   tick=0
+New18.Room.Flow60.moves   declarations=158   monitored=[]   tick=0
+New18.Room.Flow60.trace_four   declarations=2182   monitored=[]   tick=0
+New18.Room.Flow60.readout_at   declarations=1938   monitored=[]   tick=0
+New18.Room.Flow60.pinpoint   declarations=2199   monitored=[]   tick=0
+New18.Room.Flow60.locate   declarations=4135   monitored=[]   tick=0
+New18.Room.Flow60.slow   declarations=1514   monitored=[]   tick=0
+New18.Room.Flow60.wait_four   declarations=132   monitored=[]   tick=0
+New18.Room.Flow60.least_time   declarations=1779   monitored=[]   tick=0
+New18.Room.Flow60.earliest   declarations=2931   monitored=[]   tick=0
+New18.Room.Flow60.gap   declarations=3025   monitored=[]   tick=0
+New18.Room.Flow60.two_table   declarations=211   monitored=[]   tick=0
+New18.Room.Flow60.turn   declarations=1421   monitored=[]   tick=0
+New18.Room.Flow60.hold_four   declarations=2068   monitored=[]   tick=0
+New18.Room.Flow60.burst_iff   declarations=2075   monitored=[]   tick=0
+New18.Room.Flow60.silence   declarations=4430   monitored=[]   tick=0
+New18.Room.Flow60.word   declarations=4484   monitored=[]   tick=0
+New18.Room.Flow60.identifies   declarations=4484   monitored=[]   tick=0
+New18.Room.Flow60.forces   declarations=6667   monitored=[]   tick=0
+New18.Room.Flow60.yields_trigger   declarations=4673   monitored=[]   tick=0
+New18.Room.Flow60.exact   declarations=6677   monitored=[]   tick=0
+New18.Room.Flow60.at_most_one   declarations=6669   monitored=[]   tick=0
+New18.Room.Flow60.forbidden   declarations=6676   monitored=[]   tick=0
+New18.Room.Flow60.four_samples   declarations=6677   monitored=[]   tick=0
+New18.Room.Flow60.bounded   declarations=1472   monitored=[]   tick=0
+New18.Room.Flow60.idle   declarations=1952   monitored=[]   tick=0
+New18.Room.Flow60.onset   declarations=2031   monitored=[]   tick=0
+New18.Room.Flow60.growth   declarations=1655   monitored=[]   tick=0
+New18.Room.Flow60.recognizes   declarations=2081   monitored=[]   tick=0
+New18.Room.Flow60.correct   declarations=4570   monitored=[]   tick=0
+New18.Room.Flow60.uniform   declarations=6761   monitored=[]   tick=0
+New18.Room.Flow39.hit   declarations=6183   monitored=[New18.GB,
+ New18.Represents,
+ New18.FirstBad,
+ New18.Tick.schedule,
+ New18.Tick.at_bad,
+ New18.Ordinary,
+ New18.ordinary_checked,
+ Nat.Prime,
+ New18.Orbit.Winning,
+ New18.Head.block,
+ New18.Tick.layer,
+ New18.Tick.scan,
+ New18.Tick.Prior,
+ New18.Tick.turn,
+ New18.Tick.layer_exact]   tick=131
+New18.full_equivalence   declarations=2399   monitored=[New18.GB,
+ New18.Represents,
+ New18.FirstBad,
+ New18.full_equivalence,
+ New18.actual_equivalence,
+ New18.Ordinary,
+ New18.ordinary_checked,
+ Nat.Prime]   tick=0
+OK SeedLimit60
+'Goldbach18.Seed60.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed60.shadow' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedCarry60
+'Goldbach18.Seed60.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed60.tariff' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedAlign60
+'Goldbach18.Seed60.through' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed60.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed60.same_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed60.rewind' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedJunction60
+'Goldbach18.Seed60.Gapped.previous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed60.unique_fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedEscape60
+'Goldbach18.Seed60.must_visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed60.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedBarrier60
+'Goldbach18.Seed60.Under.strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed60.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedRank60
+'Goldbach18.Seed60.blank_return' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed60.pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed60.no_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedLeft60
+'Goldbach18.Seed60.entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed60.chain_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Seed60.table' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK SeedThirteen60
+'Goldbach18.Seed60.thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootCore60
+'Goldbach18.Compact60.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Compact60.Test.updates' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootWheel60
+'Goldbach18.Compact60.works' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Compact60.allPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Compact60.through24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Compact60.shortSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Compact60.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootSeed60
+'Goldbach18.Compact60.twoSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Compact60.noBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Compact60.noSingle' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootExact60
+'Goldbach18.Compact60.firstMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Compact60.maxWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK BootMinimum60
+'Goldbach18.Compact60.minMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK IgniteCore60
+'Goldbach18.Ignite60.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Ignite60.Test.updates' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK IgniteWheel60
+'Goldbach18.Ignite60.works' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Ignite60.allPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Ignite60.through24' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Ignite60.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Ignite60.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Ignite60.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Ignite60.free' depends on axioms: [propext]
+OK IgniteExact60
+'Goldbach18.Ignite60.firstMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Ignite60.maxWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK IgniteFixed60
+'Goldbach18.Ignite60.appendFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK IgniteOne60
+'Goldbach18.OneRepair60.firstMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.OneRepair60.maxWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.OneRepair60.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.OneRepair60.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.OneRepair60.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.OneRepair60.allPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.OneRepair60.through24' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK IgniteDelta60
+'Goldbach18.OneRepair60.onlyB0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.OneRepair60.zeroFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DropWindow60
+'Goldbach18.Drop60.families' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DropUnit60
+'Goldbach18.Drop60.atBack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.need' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DropCount60
+'Goldbach18.Drop60.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.Forced.writes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.firstFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DropPanel60
+'Goldbach18.Drop60.characterized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.finds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.min37' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DropTriple60
+'Goldbach18.Drop60.triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DropFactors60
+'Goldbach18.Drop60.factorCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.excused' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.spend' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DropBudget60
+'Goldbach18.Drop60.eraser' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.resource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.conflict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.any18' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DropMenu60
+'Goldbach18.Drop60.options' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.select' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.guard18' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.guardPort' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK DropPowers60
+'Goldbach18.Drop60.Guard.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.tenBases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.fourBases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.budgetOnly' depends on axioms: [propext, Quot.sound]
+OK DropRotation60
+'Goldbach18.Drop60.rotated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.largePack' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Drop60.portPack' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PatchLogic60
+'Goldbach18.Patch60.collide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Patch60.wrongStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Patch60.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PatchCheck60
+'Goldbach18.Patch60.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Patch60.failed' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PatchList60
+'Goldbach18.Patch60.distinct' does not depend on any axioms
+'Goldbach18.Patch60.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Patch60.noValid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Patch60.noSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PatchLift60
+'Goldbach18.Patch60.Extends.run' depends on axioms: [propext, Quot.sound]
+'Goldbach18.Patch60.Extends.excluded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Patch60.anyR1' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PatchCore60
+'Goldbach18.Patch60.count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Patch60.witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Patch60.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+OK PatchOnes60
+'Goldbach18.Patch60.room' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Patch60.fee' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Patch60.sixSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Patch60.required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Goldbach18.Patch60.threeErasures' depends on axioms: [propext, Classical.choice, Quot.sound]

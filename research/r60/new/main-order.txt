@@ -1,0 +1,16 @@
+DropWindow60
+DropUnit60
+DropCount60
+DropPanel60
+DropTriple60
+DropFactors60
+DropBudget60
+DropMenu60
+DropPowers60
+DropRotation60
+PatchLogic60
+PatchCheck60
+PatchList60
+PatchLift60
+PatchCore60
+PatchOnes60
