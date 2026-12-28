@@ -1,0 +1,226 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+checking Defs
+checking Upstream
+checking Sound
+checking Row17
+checking SplitBase
+checking SmallPrimes
+checking Driver17
+checking SplitView
+checking Bound17
+checking SplitTrial
+checking Target17
+checking SplitJoin
+checking Start17
+checking RecoverCore
+checking Fold17
+checking RecoverMove
+checking FoldData
+checking FoldRows
+checking RecoverExit
+checking FoldCells
+checking RecoverFront
+checking FoldCycle
+checking Recording
+checking RecoverRange
+checking FoldResult
+checking LearnRules
+checking RecoverStop
+checking FoldClock
+checking LearnProof
+checking WheelBase
+checking WheelEnd
+checking WheelEven
+checking WheelGroup
+checking WheelThree
+checking WheelL
+checking Rigid17
+checking FoldInterval
+checking Stride17
+checking FourStarts
+checking Ray75
+checking Thirty
+checking WheelGrow
+checking WheelStarts
+checking WheelCount
+checking WheelResult
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+'TM17.Rows.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.beginThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Row17
+'TM17.Rows.arrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.haltOfFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Driver17
+'TM17.Rows.timedWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.badIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.timedCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Bound17
+'TM17.Rows.matchesGoal' depends on axioms: [propext]
+'TM17.Rows.submissionCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Target17
+'TM17.Label.trace' depends on axioms: [propext]
+'TM17.Label.halted' depends on axioms: [propext, Quot.sound]
+'TM17.Label.numbered' depends on axioms: [propext, Quot.sound]
+'TM17.Label.liveIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Start17
+replaying Upstream
+'TM17.Fold.projectRun' depends on axioms: [propext, Quot.sound]
+'TM17.Fold.lift' depends on axioms: [propext, Quot.sound]
+'TM17.Fold.boot' depends on axioms: [propext, Quot.sound]
+'TM17.Fold.neverHalt' depends on axioms: [propext, Quot.sound]
+replaying Fold17
+'TM17.Fold.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.enters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.exhaust' depends on axioms: [propext, Quot.sound]
+'TM17.Fold.report' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FoldRows
+'TM17.radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.earlier' depends on axioms: [propext, Quot.sound]
+'TM17.Fold.repeatForcesFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FoldCells
+'TM17.Fold.timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.readsLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FoldCycle
+'TM17.Fold.repeatIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.nonrepeatIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.eventIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.correctCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.exactScope' depends on axioms: [propext, Quot.sound]
+'TM17.Fold.replacement' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FoldResult
+'TM17.Fold.Data.verified' depends on axioms: [propext]
+replaying FoldData
+'TM17.Fold.Data.exampleTrace' depends on axioms: [propext, Quot.sound]
+'TM17.Fold.Data.recover' depends on axioms: [propext, Quot.sound]
+replaying Recording
+'TM17.Fold.Data.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.Data.independent' depends on axioms: [propext, Quot.sound]
+replaying LearnRules
+'TM17.Fold.Data.determine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LearnProof
+'TM17.Fold.Data.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.Data.noHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.Data.cannotCompile' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Rigid17
+replaying Defs
+replaying Sound
+'TM17.Bits.mini_covers' depends on axioms: [propext, Quot.sound]
+'TM17.Bits.mid_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bits.tiny_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SmallPrimes
+'TM17.Fold.shortRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.recordedHorizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.noEarlyHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FoldInterval
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+'TM17.Recover.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.primeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RecoverCore
+'TM17.Recover.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RecoverMove
+'TM17.Recover.win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.thin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.rightAndLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.thinAndLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RecoverExit
+'TM17.Recover.clearTo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RecoverFront
+'TM17.Recover.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.twoClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RecoverRange
+'TM17.Recover.failRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RecoverStop
+'TM17.Fold.Clock.byLeast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.Clock.twoClasses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.Clock.viaMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.Clock.signalCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.Clock.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.Clock.exactBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fold.Clock.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FoldClock
+'TM17.Recover.Stride.enoughTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.Stride.atBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.Stride.reach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.Stride.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.Stride.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Stride17
+'TM17.Recover.Stride.fourOrDrift' depends on axioms: [propext]
+'TM17.Recover.Stride.reduced' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Stride.screen' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FourStarts
+'TM17.Recover.Stride.infinite' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Stride.premature' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Ray75
+'TM17.Recover.Stride.tally' depends on axioms: [propext]
+'TM17.Recover.Stride.size' depends on axioms: [propext]
+'TM17.Recover.Stride.certificates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.Stride.thirty' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Thirty
+replaying WheelBase
+'TM17.Recover.Wheel.finish' depends on axioms: [propext, Quot.sound]
+replaying WheelEnd
+'TM17.Recover.Wheel.growLB' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Wheel.growRF' depends on axioms: [propext, Quot.sound]
+replaying WheelEven
+'TM17.Recover.Wheel.group0RE' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Wheel.group0RM' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Wheel.group0RN' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Wheel.group1LG' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Wheel.group1LJ' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Wheel.group1LK' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Wheel.group1RP' depends on axioms: [propext, Quot.sound]
+replaying WheelGroup
+'TM17.Recover.Wheel.finishThree' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Wheel.three0LG' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Wheel.three0LK' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Wheel.three0RB' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Wheel.three1LM' depends on axioms: [propext, Quot.sound]
+replaying WheelThree
+'TM17.Recover.Wheel.zeroLLTime' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Wheel.oneLLTime' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Wheel.zeroLL' depends on axioms: [propext, Quot.sound]
+'TM17.Recover.Wheel.oneLL' depends on axioms: [propext, Quot.sound]
+replaying WheelL
+'TM17.Recover.Wheel.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.Wheel.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WheelGrow
+'TM17.Recover.Wheel.allGrow' depends on axioms: [propext, Quot.sound]
+replaying WheelStarts
+'TM17.Recover.Stride.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WheelCount
+'TM17.Recover.Stride.wholeResult' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Recover.Stride.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WheelResult
+kernel replay complete

@@ -1,0 +1,21 @@
+TM17 Clock and Stride
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+Apache License, Version 2.0. See LICENSE.
+
+This addendum supplies a runtime equivalence for the public proposition,
+an application to residue classes, a directional tape-extension argument
+and proof-producing enumeration for the Recover17 family. The research
+and verification were assisted by OpenAI Codex.
+
+The new sources import local modules from tm17-fold, tm17-recover and
+tm17-dual. All three dependency packages and their own NOTICE and LICENSE
+files are siblings of this directory. No dependency source is modified.
+The public statement is quoted for comparison in Target17.lean.
+https://www.goldbach.tech/api/task?lemma=L-goldbach-tm-goldbach17-blank-search
+
+The 17-state row and cycle programs are adaptations of work by
+skayla2007 with OpenAI Codex. See the accepted Apache-2.0 source at
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/lean/Conjectures/Goldbach/TmGoldbach18BlankHalt.lean
+For the earlier Google DeepMind Cryptids work and other acknowledgements
+see the NOTICE files of the imported packages. Lean and Mathlib are
+separate dependencies under their respective licenses.

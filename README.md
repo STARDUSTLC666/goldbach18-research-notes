@@ -7,6 +7,14 @@
 
 ---
 
+## [17 态 Recover17 的 1,173 种空带组合全部判定](research/tm17-clock/README.md)
+
+* [Lean 总定理](research/tm17-clock/src/WheelResult.lean)固定其余 33 格，穷尽 Q0 和初态。53 种组合停机，1,120 种永不停机。最晚停机为 1,509 步，只有原始 K 起态与 Q0 = 0RG 达到。所有停机都早于官网条件允许的时间。
+* [有限带段重放](research/tm17-clock/src/Ray75.lean)允许纸带在读头身后增长。对最后 30 种，[逐轮增长证明](research/tm17-clock/src/WheelStarts.lean)给出一列 Q0 返回点，其中一段连续的 1 增长 2 至 5 格，完整配置从不重复。
+* [最小反例的分情况判据](research/tm17-clock/src/FoldClock.lean)允许不同余数使用不同机器。[每次加 6 的方案](research/tm17-clock/src/Stride17.lean)仍需要合规的启动与换行，以及余 4 的处理。上述分类只涉及特定家族，尚未解决官网 17 态停机题。
+
+---
+
 ## [17 态空带机 Fold17 的二步循环和动作记录](research/tm17-fold/README.md)
 
 * [全时刻定理](research/tm17-fold/src/FoldResult.lean)证明，从初态 0 的空带出发，完整配置出现重复当且仅当强哥德巴赫反例存在。[重复分类](research/tm17-fold/src/FoldCycle.lean)证明唯一可能的循环在 B 和 M 之间往返，周期恰好为 2，纸带给出最小反例。构造改编自 skayla2007 与 OpenAI Codex 的已验收程序。
