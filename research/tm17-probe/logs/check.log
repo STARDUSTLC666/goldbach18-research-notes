@@ -1,0 +1,64 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking BoundedProbe
+replaying BoundedProbe
+checking ProbeSound
+'TM17.Probe.disprove' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ProbeSound
+checking ProbeTape
+'TM17.Probe.reports_ok' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ProbeTape
+checking ProbeUpper
+'TM17.Probe.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Probe.ten_works' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ProbeUpper
+checking ProbeJoin
+'TM17.Probe.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ProbeJoin
+checking ProbePart2
+replaying ProbePart2
+checking ProbePart3
+replaying ProbePart3
+checking ProbePart34
+replaying ProbePart34
+checking ProbePart35
+replaying ProbePart35
+checking ProbeMin
+'TM17.Probe.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Probe.noThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Probe.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ProbeMin
+kernel replay complete

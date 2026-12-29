@@ -1,0 +1,100 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking LatchCore
+'TM17.Latch.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.doublePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.single' depends on axioms: [propext]
+replaying LatchCore
+checking LatchReturn
+'TM17.Latch.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.rightStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.stop' depends on axioms: [propext]
+replaying LatchReturn
+checking LatchMerge
+'TM17.Latch.reload' depends on axioms: [propext, Quot.sound]
+'TM17.Latch.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LatchMerge
+checking LatchSeed
+'TM17.Latch.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LatchSeed
+checking LatchLine
+'TM17.Latch.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.reachLane' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LatchLine
+checking LatchGap
+'TM17.Latch.blocker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.firstExists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LatchGap
+checking LatchSpec
+'TM17.Latch.common' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.eventual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.firstSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.falseStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LatchSpec
+checking LatchSlot
+'TM17.Latch.inheritGo' depends on axioms: [propext]
+'TM17.Latch.rightRepair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.noTerminal' depends on axioms: [propext]
+'TM17.Latch.total' depends on axioms: [propext]
+replaying LatchSlot
+checking LatchFixed
+'TM17.Latch.Fixed.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.Fixed.sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.Fixed.tailLoop' depends on axioms: [propext]
+replaying LatchFixed
+checking LatchClass
+'TM17.Latch.checked' depends on axioms: [propext]
+'TM17.Latch.localIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.fromSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LatchClass
+checking LatchOffset
+'TM17.Latch.commonPeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.boundedTrigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LatchOffset
+checking LatchSix
+'TM17.Latch.primeAfterGapMod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.representedPeak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.representedStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Latch.stillAvailable' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LatchSix
+kernel replay complete

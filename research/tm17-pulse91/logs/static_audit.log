@@ -1,0 +1,21 @@
+A0 0LP step 1 P0 ones ()
+A0 0RP step 1 P0 ones ()
+A0 1LC step 3 P0 ones (1,)
+A0 1LJ step 7 P0 ones (1,)
+A0 1LP step 1 P0 ones (1,)
+A0 1RC step 5 P0 ones (1,)
+A0 1RD step 5 P0 ones (2, 3)
+A0 1RE step 3 P0 ones (1,)
+A0 1RJ step 7 P0 ones (2, 3, 4)
+A0 1RO step 3 P0 ones (2,)
+A0 1RP step 1 P0 ones (-1,)
+A0 1RQ step 3 P0 ones (2,)
+A0 replacements checked (including the original and no action): 69. P visits through step 100: 12
+Two edits: step 37 pair 2 2 ones (-2, -1, 0, 2, 3, 4)
+Two edits: step 53 pair 1 4 ones (-1, 0, 2, 3, 4, 5, 6)
+Two edits: step 78 solid block length 9
+Two edits: step 103 solid block length 10
+Two edits: step 130 solid block length 11
+Two edits: step 159 solid block length 12
+Two edits: step 190 solid block length 13
+Solid blocks checked through step 1000: 21

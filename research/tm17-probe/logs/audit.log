@@ -1,0 +1,13 @@
+First failure  n=3  cycle       4122811
+First failure  n=3  outside     101631187
+First failure  n=3  undefined   3159065
+First failure  n=3  wrong       895084
+First failure  n=9  cycle       192
+First failure  n=9  outside     1172
+First failure  n=9  undefined   48
+First failure  n=9  wrong       6046510
+First failure  n=5  outside     8
+First failure  n=5  wrong       124
+Classified 115856201 tables. No survivor.
+Largest observed move counts {3: 91, 9: 532, 5: 37}
+Positive control passed for 2 through 41. See ProbeUpper.upper for all n ≥ 2.

@@ -31,6 +31,30 @@
 以上三包共 57 条 Lean 4.36.0 模块重放记录，去重后 45 个模块。附独立复算、日志、来源及校验清单。
 ---
 
+## R91 · Relay17 的空带启动边界与试除状态数
+
+**固定表从空带自主启动并在反例处真停机，仍是[官网 17 态题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach17-blank-search)的缺口。** 本轮把 R90 的两个预写标记换成了一次定时外部操作，同时证明了永久修改一个表项的局限。
+
+### 第 11 步只改一次跳转
+
+从全零带、A 态启动，在第 11 步把 A0 的下一状态从 A 改为 D，写入和方向保持原样。此后恢复原表。第 11 步结束时的完整配置与 R90 双标记轨迹在同一时刻的配置相同。第 399 步到达 (7,3)。[Pulse.oneRedirect](research/tm17-pulse91/src/SparkSignal.lean) 证明，包含这次外部干预的整条轨迹永不重复，当且仅当强哥德巴赫猜想成立。若时刻 t 发生重复，则有 4≤n<t 的偶数反例。轨迹始终有下一步动作。
+
+若要求固定转移表，[SparkStatic](research/tm17-pulse91/src/SparkStatic.lean) 证明从 A 空带起步，永久修改 Relay17 至多一个表项，任意时刻都到不了标准 P 入口。改两个表项可在第 37 步到达 (2,2)，但接着在第 53 步到达 (1,4)，最终仅增长单块。**两处修改足够到达入口，尚未保留搜索。** [完整说明及复核](research/tm17-pulse91/README.md)
+
+**任意固定 17 态表逐步复现这条轨迹的上限恰为 43 步。** [PulseTrace.exactPrefix](research/tm17-pulse91/src/PulseTrace.lean) 给出 43 步的具体表，并证明第 44 步会要求至少 18 个状态。这里只要求逐步写入和移动方向相同，无需指定状态对应。方法受 [cyanseek 的讨论](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20860282) 启发。改变早期动作后再会合仍有可能。
+
+### 三项可独立复用的结果
+
+| 研究对象 | Lean 所证结论 |
+|---|---|
+| [判素器的工作状态下界](research/tm17-probe/README.md) | 固定 Relay 的 13 条内部转移、输入编码、工作段和首次出口读位后，恰需 10 个工作状态，另计出口。9 个工作状态甚至无法同时答对 3、9、5。允许任意时长及折返。[主定理](research/tm17-probe/src/ProbeMin.lean)与[独立核算](research/tm17-probe/logs/audit.log)覆盖了 5 个自由位置的 115,856,201 种填法。 |
+| [全零带数对枚举](research/tm17-counters/README.md) | 三张 3 态表分别枚举正整数对、非负整数对和正奇数对。采用 Relay 段长的 [CounterWide](research/tm17-counters/src/CounterWide.lean) 在 13 步进入 (1,1)，行内移动只需 4 步，换行需 q+15 步。另有 17 态版本。这些表自身不判素。 |
+| [Latch17 的误停与回退](research/tm17-latch/README.md) | 将 Pivot17 的 O0 留空，从第 6 行起首次于 98=89+9 误停，漏掉 79+19。对任意 B≥6，[存在任意大的有解行](research/tm17-latch/src/LatchSix.lean)，让所有 6≤s≤B 的入口 (m−s,s) 都在可用分解之前误停。首次 O0 后 224 步内能精确回到 (88,10) 的填法只有两种，二者都能一般回退。 |
+
+四个目录共 72 条 Lean 4.36.0 内核重放记录，去重后 59 个模块。附严格编译日志、独立模拟及来源。
+
+---
+
 > **范围声明 / Scope Disclaimer**
 > 本仓库为 [CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) 研究题 `L-goldbach-tm-goldbach18-behavior-challenge`（[Discussion #9250](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/9250)）的**阶段性公开研究笔记、Lean 4.36.0 形式化组件与精确障碍图谱**。
 > - **研究进度**　尚未找到同时满足 `pairRules + boundary + halt + boot` 全部条件的 18 态图灵机；本仓库**不申请**平台验收或积分。

@@ -1,0 +1,45 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking OddClock
+'TM17.OddClock.visit' depends on axioms: [propext, Quot.sound]
+replaying OddClock
+checking Counter3
+'TM17.Counter3.shift' depends on axioms: [propext]
+'TM17.Counter3.next' depends on axioms: [propext, Quot.sound]
+'TM17.Counter3.visit' depends on axioms: [propext, Quot.sound]
+'TM17.Counter3.oddVisit' depends on axioms: [propext, Quot.sound]
+replaying Counter3
+checking Counter17
+'TM17.Counter17.shift' depends on axioms: [propext, Quot.sound]
+'TM17.Counter17.restart' depends on axioms: [propext, Quot.sound]
+'TM17.Counter17.visit' depends on axioms: [propext, Quot.sound]
+replaying Counter17
+checking CounterTrace
+'TM17.Counter17.noPrimeSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Counter3.noPrimeSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Counter17.rowEnd' depends on axioms: [propext, Quot.sound]
+'TM17.Counter3.rowEnd' depends on axioms: [propext, Quot.sound]
+replaying CounterTrace
+checking CounterSpare
+'TM17.CounterSpare.visit' depends on axioms: [propext, Quot.sound]
+'TM17.CounterSpare.forever' depends on axioms: [propext, Quot.sound]
+'TM17.CounterSpare.same' depends on axioms: [propext, Quot.sound]
+replaying CounterSpare
+checking CounterWide
+'TM17.CounterWide.visit' depends on axioms: [propext, Quot.sound]
+'TM17.CounterWide.rowEnd' depends on axioms: [propext, Quot.sound]
+'TM17.CounterWide.noPrimeSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CounterWide
+checking CounterWiring
+'TM17.CounterWiring.transfer' depends on axioms: [propext]
+'TM17.CounterWiring.launch' depends on axioms: [propext]
+'TM17.CounterWiring.inspect' depends on axioms: [propext]
+'TM17.CounterWiring.stop' depends on axioms: [propext, Quot.sound]
+replaying CounterWiring
+kernel replay complete

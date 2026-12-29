@@ -1,0 +1,40 @@
+Spark to Relay: 15 slots
+A0 1RK 1RA
+A1 1RA 1RK
+F0 1LM 0RF
+F1 0RF 1LM
+G0 1LG 0LG
+G1 0LH 1LH
+H0 1LH 0LH
+H1 1LI 0LI
+K0 1RD 1RN
+K1 1RN 1RD
+L0 1RF 0RL
+L1 0RL 1RF
+M0 0LG 1LG
+N0 0RB 0RN
+N1 0RN 0RB
+Single exceptional move at t=10: 1RA 1RD
+First 11 moves from D: 1RD then 0RQ
+Pulse 10 A [-10, -9, -8, -7, -6, -5, -4, -3, -2, -1]
+Pulse 11 D [-11, -10, -9, -8, -7, -6, -5, -4, -3, -2, -1]
+Pulse 15 P [-9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 2, 3]
+Pulse 399 P [-7, -6, -5, -4, -3, -2, -1, 0, 2, 3, 4, 5]
+Both post-change tails match Relay twin-mark trajectory from 11 to 20000.
+Spark 7 seed 0 1
+Spark 91 seed 5 1
+Spark 383 seed 8 1
+Spark 699 seed 13 1
+Spark 1535 seed 16 1
+Spark 2211 seed 21 1
+Spark 3847 seed 24 1
+Spark 5011 seed 29 1
+Spark 7703 seed 32 1
+Spark 9483 seed 37 1
+Spark 13487 seed 40 1
+Spark 16011 seed 45 1
+Spark 21583 seed 48 1
+Spark 24979 seed 53 1
+Spark 32375 seed 56 1
+Spark 36771 seed 61 1
+External switch at 2211. Relay moves: 3304 total: 5515 pair 19 3
