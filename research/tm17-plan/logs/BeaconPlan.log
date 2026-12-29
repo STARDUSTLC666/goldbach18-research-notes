@@ -1,0 +1,4 @@
+'TM17.Beacon.Plan.oneRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.searchIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.timed' depends on axioms: [propext, Classical.choice, Quot.sound]

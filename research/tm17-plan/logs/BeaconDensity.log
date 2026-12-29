@@ -1,0 +1,4 @@
+'TM17.Beacon.Plan.zeroMissDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.evenMissDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.missLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.greedyOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]

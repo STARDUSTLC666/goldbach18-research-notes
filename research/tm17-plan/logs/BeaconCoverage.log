@@ -1,0 +1,6 @@
+'TM17.Beacon.Plan.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.pureIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.lookaheadIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.markedExample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.singleSpec' depends on axioms: [propext, Classical.choice, Quot.sound]

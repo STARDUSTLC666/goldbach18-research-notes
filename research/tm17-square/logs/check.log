@@ -1,0 +1,115 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+checking SplitTape
+'TM17.Split.rightTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightFail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.restore' depends on axioms: [propext, Quot.sound]
+'TM17.Split.doublePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.openExit' depends on axioms: [propext, Quot.sound]
+checking SplitFirst
+'TM17.Split.independence' depends on axioms: [propext, Quot.sound]
+'TM17.Split.firstSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.noSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking SplitLine
+'TM17.Split.lineTime_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.atBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.lineAlternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.visitIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.firstOIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.exhaustedIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking DenseCore
+'TM17.Dense.cells' depends on axioms: [propext, Quot.sound]
+'TM17.Dense.path' depends on axioms: [propext, Quot.sound]
+'TM17.Dense.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.stop' depends on axioms: [propext, Quot.sound]
+checking DenseRow
+'TM17.Dense.start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.endsIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.haltsIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.repeatsIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking DenseTight
+'TM17.Dense.Queue.doubleZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.Queue.leftZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.Queue.rightZ' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking DenseBlock
+'TM17.Dense.Queue.blockSize' depends on axioms: [propext, Quot.sound]
+'TM17.Dense.Queue.load' depends on axioms: [propext, Quot.sound]
+'TM17.Dense.Queue.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.Queue.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.Queue.rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking DensePrefix
+'TM17.Dense.Queue.boot' depends on axioms: [propext]
+'TM17.Dense.Queue.before' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.Queue.prefixEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.Queue.prefixSafe' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking DenseStream
+'TM17.Dense.Queue.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.Queue.exactTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.Queue.haltIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.Queue.timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking DenseSquare
+'TM17.Dense.Queue.conjugate' depends on axioms: [propext, Quot.sound]
+'TM17.Dense.Queue.marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.Queue.accurate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.Queue.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking DenseTarget
+'TM17.Dense.Queue.supplied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.Queue.publicShape' depends on axioms: [propext]
+'TM17.Dense.Queue.genuineBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking DenseWindow
+'TM17.Dense.Queue.localRead' depends on axioms: [propext, Quot.sound]
+'TM17.Dense.Queue.wide' depends on axioms: [propext, Classical.choice, Quot.sound]
+checking DenseOrbit
+'TM17.Dense.Queue.total' depends on axioms: [propext]
+'TM17.Dense.Queue.projectRun' depends on axioms: [propext, Quot.sound]
+'TM17.Dense.Queue.loopAt' depends on axioms: [propext, Quot.sound]
+'TM17.Dense.Queue.noRepeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Dense.Queue.cycleIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+replaying SplitBase
+replaying SplitView
+replaying SplitTrial
+replaying SplitJoin
+replaying SplitTape
+replaying SplitFirst
+replaying SplitLine
+replaying DenseCore
+replaying DenseRow
+replaying DenseTight
+replaying DenseBlock
+replaying DensePrefix
+replaying DenseStream
+replaying DenseSquare
+replaying DenseTarget
+replaying DenseWindow
+replaying DenseOrbit
+kernel replay complete

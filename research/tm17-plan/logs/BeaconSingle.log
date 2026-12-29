@@ -1,0 +1,4 @@
+'TM17.Beacon.Plan.blankShape' depends on axioms: [propext]
+'TM17.Beacon.Plan.suppliedOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.nonblank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.headerBits' depends on axioms: [propext, Classical.choice, Quot.sound]

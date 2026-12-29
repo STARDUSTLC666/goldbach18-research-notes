@@ -1,0 +1,104 @@
+Cascade17 two-mark start and finite-state invariant
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+SparseCert, SparseBound, SparseBoot and screen.py are new. The finite
+audit.py adapts the earlier Cascade17 absolute-coordinate checker for
+the two-mark start. Twelve unchanged dependencies, Tape68 through
+CascadeExample in order.txt, are drawn from Cascade17, revision
+e8e2369b22583f19d4e82506049cabea3d0dc0b1. Research, implementation and
+verification assisted by OpenAI Codex. The prior notices follow for
+provenance. CascadeBlank, CascadeCoverage and CascadeSieve are not bundled.
+
+Cascade17
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+CascadeCore and CascadeUp adapt BridgeCore and BridgeStep from
+Bridge17 by STARDUSTLC666 to a single completed instruction table.
+CascadeDown uses the return sweep from RelayGuard (Relay17) and adds
+the exact left-composite transition and the combined row transition.
+CascadeDrift, CascadeRows, CascadeBarrier, CascadeExample, CascadeBlank,
+CascadeCoverage, CascadeSieve and audit.py are new. Research, implementation and verification assisted
+by OpenAI Codex. Tape68, SplitBase, SplitView, SplitTrial and SplitJoin
+are unchanged dependencies. Earlier notices follow for provenance.
+BridgeBoot, BridgeOdd, the Relay application modules and their separate
+tables are not bundled in this project.
+
+Bridge17
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+BridgeCore.lean adapts RelayCore.lean by STARDUSTLC666, using two new
+controller families, routing both successful arguments through Q and
+adding a bounded-divisor theorem. BridgeStep, BridgeBoot and BridgeOdd
+are new work. The finite audit uses independent absolute coordinates.
+Research, implementation and verification assisted by OpenAI Codex.
+
+Unchanged dependencies in this package are Tape68, SplitBase, SplitView,
+SplitTrial and SplitJoin. The earlier Relay17 notice follows for the
+provenance of the adapted trial core. The Relay17 application modules
+and its separate supplied-tape reduction are not included here.
+
+Relay, a 17-state machine for supplied finite and infinite schedules
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+Split*.lean and Relay*.lean are modified and new work based on the
+18-state table and descending trial-division construction submitted by
+skayla2007 with OpenAI Codex, TmGoldbach18BlankHalt.lean. The upstream
+source used for this adaptation is the accepted Apache-2.0 submission
+in CGandGameEngineLearner/goldbach-proofs, commit
+72da4dbca55f66fa6244700cfb5bf848726a9e13.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/lean/Conjectures/Goldbach/TmGoldbach18BlankHalt.lean
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/LICENSE
+
+Changes in this adaptation
+* SplitBase, SplitView, SplitTrial and SplitJoin are unchanged from our
+  earlier Split17 package. They remove the old Q, rename R to Q, change
+  K0, D0, D1 and R0, and leave O0 free. Here those modules supply only
+  common definitions and arithmetic about descending trial division.
+* RelayCore, RelayGuard and RelayRow adapt the R77 Shuttle and earlier
+  Sparse/Long17 construction. Sparse appears in this repository at
+  revision a28afb61bb0fdf23d818cda5a0ce1b83d33f757a. The new core counts
+  with strings of ones between zeros, changes the right and left tests
+  to enter I and Q respectively, and redirects E through O at the
+  double marker. The table has a genuine missing Q1 instruction.
+* RelayReset proves a reset using a supplied next block. RelayBatch
+  handles both polarities and arbitrary finite sequences of consecutive
+  same-parity rows. RelayInfinite proves the search equivalence on
+  a computable infinite tape. RelaySquares describes its quadratic
+  supports. The independent finite checker uses absolute coordinates.
+* No generation of these tapes from the blank tape is asserted. The
+  original blank-tape boot and Goldbach reduction are not included.
+* RelayBudget, RelayZero and RelayTarget add a time bound and state
+  renumbering. The target comparison uses the public statement saved
+  on 2026-12-28 from goldbach.tech for the lemma
+  L-goldbach-tm-goldbach17-blank-search. The only changed clause of
+  the proved variant is the initial tape. See TARGET.md.
+* Research, implementation and verification assisted by OpenAI Codex.
+
+Earlier work cited by the accepted submission:
+skayla2007/goldbach-18-blank-halt, revision
+c5627fe6946be89b01ee2d66e1cf713eb698d798. Its acknowledgements trace
+common arithmetic, tape conventions and descending division to the
+author's earlier GoldbachBounce work, and also cite a one-mark variant.
+No standalone source file from these separate projects is bundled or
+relicensed here.
+https://github.com/skayla2007/goldbach-18-blank-halt/blob/c5627fe6946be89b01ee2d66e1cf713eb698d798/THIRD_PARTY_NOTICES.md
+https://github.com/skayla2007/goldbach-18-blank-cycle/tree/3ac5f34cd59f1481446a34513178e3f90f324b50
+https://github.com/skayla2007/goldbach-18-one-mark/tree/d213786442300445db2086620d0ac983001b5814
+
+Tape68.lean is unchanged from the R68 source package of
+STARDUSTLC666/goldbach18-research-notes (Apache-2.0). It adapts the
+finite tape interface of FastCoreSkeleton in that repository, using
+the TM17 namespace and reduced imports. The earlier Google DeepMind
+Cryptids Goldbach19.lean credits Teruhashisama with Gemini-neon
+assistance, following the 25-state baseline of Andrew Yao and Yijun
+Leng and the 21-state machine of Maxence Faldor and Moritz Firsching.
+Copyright (c) 2026 Google LLC. All rights reserved.
+Apache License, Version 2.0.
+https://github.com/google-deepmind/cryptids/blob/e525a72eafd243c034206e4a1ac2220f63661518/Cryptids/Goldbach19.lean
+
+Lean and Mathlib are separate dependencies under their respective licenses.
+

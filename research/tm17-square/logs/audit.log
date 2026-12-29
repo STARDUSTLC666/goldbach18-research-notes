@@ -1,0 +1,13 @@
+Dense16 3 2 None None
+Dense16 4 22 2 2
+Dense16 11 1908 None None
+Dense16 27 59664 None None
+Dense16 38 73048 31 7
+Dense16 count 38 halt 30 repeat 8
+Square17 4 30 12 2 2
+Square17 6 149 23 3 3
+Square17 8 414 36 5 3
+Square17 20 15840 156 17 3
+Square17 40 307914 516 37 3
+Square17 altered rows 4,27 59722 14 E0
+Square16 altered rows 4,27 59722 59724 14 M0

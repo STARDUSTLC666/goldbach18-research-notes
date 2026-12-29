@@ -1,0 +1,5 @@
+'TM17.Beacon.Plan.pairCells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.unboundedGaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.fullIntervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.aperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.missBound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,92 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking CascadeCore
+'TM17.Cascade.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CascadeCore
+checking CascadeUp
+'TM17.Cascade.ten' depends on axioms: [propext, Quot.sound]
+'TM17.Cascade.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.nextComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.plusTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CascadeUp
+checking CascadeDown
+'TM17.Cascade.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CascadeDown
+checking CascadeDrift
+'TM17.Cascade.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.rightEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.escapeDrift' depends on axioms: [propext, Quot.sound]
+replaying CascadeDrift
+checking CascadeRows
+'TM17.Cascade.leastRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.stepRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.driftIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CascadeRows
+checking CascadeBarrier
+'TM17.Cascade.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.manyFailures' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.alwaysDrifts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.longFailures' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CascadeBarrier
+checking CascadeExample
+'TM17.Cascade.firstRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.failed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.row98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.exit98' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CascadeExample
+checking SparseCert
+'TM17.Cascade.Sparse.table' depends on axioms: [propext]
+'TM17.Cascade.Sparse.editQ' depends on axioms: [propext]
+'TM17.Cascade.Sparse.forever' depends on axioms: [propext, Quot.sound]
+replaying SparseCert
+checking SparseBound
+'TM17.Cascade.Sparse.oneRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.Sparse.noPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.Sparse.noPatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SparseBound
+checking SparseBoot
+'TM17.Cascade.Sparse.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.Sparse.earlyExit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.Sparse.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.Sparse.seededRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cascade.Sparse.firstExit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SparseBoot
+kernel replay complete

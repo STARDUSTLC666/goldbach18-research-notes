@@ -1,0 +1,68 @@
+n= 6 B drift
+n= 8 B drift
+n=10 row reached at step 892
+n=12 B drift
+n=14 B drift
+n=16 row reached at step 3096
+n=18 B drift
+n=20 B drift
+n=22 row reached at step 7514
+n=24 B drift
+n=26 row reached at step 14066
+n=28 row reached at step 14926
+n=30 B drift
+n=32 B drift
+n=34 row reached at step 26112
+n=36 row reached at step 35914
+n=38 B drift
+n=40 row reached at step 41852
+row 10 start       892 attempt       892 at (7,3)
+row 12 start      1404 attempt      1960 at (7,5)
+row 14 start      2584 attempt      2584 at (11,3)
+row 16 start      3948 attempt      3948 at (13,3)
+row 18 start      5988 attempt      8044 at (13,5)
+row 20 start     10578 attempt     10578 at (17,3)
+row 22 start     14590 attempt     14590 at (19,3)
+row 24 start     19952 attempt     25074 at (19,5)
+row 26 start     30566 attempt     30566 at (23,3)
+row 28 start     39492 attempt     49798 at (23,5)
+row 30 start     58860 attempt     79484 at (23,7)
+row 32 start     88778 attempt     88778 at (29,3)
+row 34 start    105598 attempt    105598 at (31,3)
+row 36 start    125838 attempt    144046 at (31,5)
+row 38 start    164434 attempt    209276 at (31,7)
+row 40 start    236088 attempt    236088 at (37,3)
+row 42 start    269306 attempt    298662 at (37,5)
+row 44 start    333938 attempt    333938 at (41,3)
+row 46 start    378324 attempt    378324 at (43,3)
+row 48 start    429146 attempt    473472 at (43,5)
+row 50 start    524460 attempt    524460 at (47,3)
+row 52 start    589942 attempt    666352 at (47,5)
+row 54 start    732006 attempt    872098 at (47,7)
+row 56 start    938028 attempt    938028 at (53,3)
+row 58 start   1030430 attempt   1128300 at (53,5)
+row 60 start   1228084 attempt   1413942 at (53,7)
+row 62 start   1506812 attempt   1506812 at (59,3)
+row 64 start   1632654 attempt   1632654 at (61,3)
+row 66 start   1771220 attempt   1889028 at (61,5)
+row 68 start   2032368 attempt   2309366 at (61,7)
+row 70 start   2457894 attempt   2457894 at (67,3)
+row 72 start   2639732 attempt   2793438 at (67,5)
+row 74 start   2975478 attempt   2975478 at (71,3)
+row 76 start   3190616 attempt   3190616 at (73,3)
+row 78 start   3423888 attempt   3620134 at (73,5)
+row 80 start   3859970 attempt   4341188 at (73,7)
+row 82 start   4581482 attempt   4581482 at (79,3)
+row 84 start   4875074 attempt   5121066 at (79,5)
+row 86 start   5414878 attempt   5414878 at (83,3)
+row 88 start   5754012 attempt   6103282 at (83,5)
+row 90 start   6442642 attempt   7095420 at (83,7)
+row 92 start   7435122 attempt   7435122 at (89,3)
+row 94 start   7850976 attempt   8316346 at (89,5)
+row 96 start   8750892 attempt   9585620 at (89,7)
+row 98 start  10002062 attempt  11321232 at (89,9)
+Last right-composite gate reached at 11728305
+Final E0 ray reached at 11728830
+Left-composite decrements before the 98 exit 68
+Number of executed instructions 34
+First use of each instruction Q1=0 O0=1 P0=2 O1=3 E1=4 C0=5 J0=6 J1=17 I0=18 L0=19 F0=20 M1=21 B0=22 B1=31 M0=32 G0=33 G1=41 H0=42 I1=43 A1=44 A0=45 K1=46 N1=47 N0=54 L1=67 F1=69 H1=85 K0=306 D0=307 E0=308 D1=1198 Q0=1199 C1=1241 P1=1244
