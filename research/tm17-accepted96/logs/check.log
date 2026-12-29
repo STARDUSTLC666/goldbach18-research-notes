@@ -1,0 +1,22 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking OfficialGoal
+'Conjectures.Goldbach.TmGoldbach17BlankSearch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Acceptance.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Acceptance.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Acceptance.haltSlot' depends on axioms: [propext]
+replaying OfficialGoal
+checking RowClock
+'TM17.RowClock.charge' depends on axioms: [propext, Quot.sound]
+replaying RowClock
+checking LeastOutput
+'TM17.RowClock.firstBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.RowClock.leastHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LeastOutput
+checking Decode17
+'TM17.RowClock.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.RowClock.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.RowClock.exactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Decode17
+kernel replay complete

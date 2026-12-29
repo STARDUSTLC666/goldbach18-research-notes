@@ -1,0 +1,12 @@
+Arithmetic replay of the large input
+Sum at exhaustion 53254 counts for left failures, right failures and rises [45963, 4216, 1024]
+Successful row 1 sum, left, right, next entry tick (51206, 51203, 3, 95990083275760)
+Successful row 2 sum, left, right, next entry tick (51208, 51197, 11, 346335308163790)
+Successful row 3 sum, left, right, next entry tick (51210, 51193, 17, 500669920073946)
+Successful row 256 sum, left, right, next entry tick (51716, 39439, 12277, 321204168169922382)
+Successful row 512 sum, left, right, next entry tick (52228, 25541, 26687, 469395145787223902)
+Successful row 768 sum, left, right, next entry tick (52740, 11779, 40961, 521589902718377772)
+Successful row 1022 sum, left, right, next entry tick (53248, 59, 53189, 584653941483973688)
+Successful row 1023 sum, left, right, next entry tick (53250, 53, 53197, 584736495989826322)
+Successful row 1024 sum, left, right, next entry tick (53252, 19, 53233, 585170662673920756)
+Predicted J0 tick 585594921438019516

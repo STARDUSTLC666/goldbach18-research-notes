@@ -1,0 +1,9 @@
+Verified source blob and original target. b7a5fad5d074f55ffd3ce660bde947035b75b5b6
+17 states, 33 moves, missing instruction O0.
+t 177 p 6 q 2 head 3
+t 13278632 p 89 q 9 head 86
+t 13686082 p 87 q 11 head 84
+t 14339044 p 83 q 15 head 80
+t 14917898 p 79 q 19 head 76
+t 15219061 p 98 q 2 head 95
+Checked 169 successive candidates through the entry for 100.

@@ -1,0 +1,116 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking RepeatSpan
+'TM17.Repeat.earlier' depends on axioms: [propext, Quot.sound]
+'TM17.Repeat.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Repeat.cycleFrom.repeat' depends on axioms: [propext, Quot.sound]
+replaying RepeatSpan
+checking SoloCore
+'TM17.Solo.rules' depends on axioms: [propext]
+'TM17.Solo.launch' depends on axioms: [propext, Quot.sound]
+'TM17.Solo.rightLaunch' depends on axioms: [propext, Quot.sound]
+'TM17.Solo.rewind' depends on axioms: [propext, Quot.sound]
+'TM17.Solo.cross' depends on axioms: [propext, Quot.sound]
+'TM17.Solo.loopOne' depends on axioms: [propext]
+'TM17.Solo.total' depends on axioms: [propext]
+replaying SoloCore
+checking SoloPair
+'TM17.Solo.failLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.failRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.riseAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SoloPair
+checking SoloRow
+'TM17.Solo.dropOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.failed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SoloRow
+checking SoloSeed
+'TM17.Solo.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.unseeded' depends on axioms: [propext, Quot.sound]
+'TM17.Solo.span' depends on axioms: [propext, Quot.sound]
+replaying SoloSeed
+checking SoloSpec
+'TM17.Solo.arrive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.repeating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SoloSpec
+checking SoloPort
+'TM17.Solo.Port.headStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.Port.oddStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.Port.evenStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SoloPort
+checking SoloParity
+'TM17.Solo.Port.launchAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.Port.growAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.Port.oddInjective' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SoloParity
+checking SoloInterval
+'TM17.Solo.Port.distinct' depends on axioms: [propext, Quot.sound]
+'TM17.Solo.Port.repeatBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.Port.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.Port.interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.Port.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SoloInterval
+checking SoloEdit
+replaying SoloEdit
+checking SoloDrift
+'TM17.Solo.Edit.thirtyTwo' depends on axioms: [propext, Quot.sound]
+'TM17.Solo.Edit.atBlock' depends on axioms: [propext, Quot.sound]
+'TM17.Solo.Edit.neverWide' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.Edit.nonrepeating' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SoloDrift
+checking SoloBound
+replaying SoloBound
+checking SoloSecond
+'TM17.Solo.Edit.skip' depends on axioms: [propext, Quot.sound]
+'TM17.Solo.Edit.falseSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.Edit.precise' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SoloSecond
+checking SoloCertA
+replaying SoloCertA
+checking SoloCertB
+replaying SoloCertB
+checking SoloOptimal
+'TM17.Solo.Edit.atMostOne' depends on axioms: [propext, Quot.sound]
+'TM17.Solo.Edit.allHits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.Edit.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.Edit.twoRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.Edit.costOfContinuing' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SoloOptimal
+kernel replay complete

@@ -1,0 +1,17 @@
+S, p, q, steps before obstruction, obstruction
+A, 3, 3, 5, halt at A0
+B, 3, 3, 9, halt at B0
+C, 3, 3, 33, halt at C0
+D, 3, 3, 29, halt at D0
+E, 3, 3, 34, halt at E0
+F, 3, 3, 79, halt at F0
+G, 3, 3, 4, repeat of time 0
+H, 3, 3, 9, halt at H0
+I, 3, 3, 4, halt at I0
+J, 3, 3, 248, halt at J0
+K, 3, 3, 7, halt at K0
+L, 3, 3, 14, halt at L0
+N, 5, 3, 10, halt at N0
+O, 3, 3, 31, halt at O0
+P, 3, 3, 121, forever left on H0
+Q, 3, 3, 39, forever left on H0

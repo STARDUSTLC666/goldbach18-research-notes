@@ -1,6 +1,31 @@
 # Goldbach 18-State Turing Machine Research Notes (`L-goldbach-tm-goldbach18-behavior-challenge`)
 ---
 
+## R96 · 17 态空带真停机题已验收，最小反例的读法与二次时间界
+
+> [!IMPORTANT]
+> **[官网 17 态题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach17-blank-search) 已由 dukedomlyx 与 OpenAI Codex 解出。** [验收源码开头](https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean#L4-L22) 明确引用了本仓库 R85–R89 的 Next17、Queue16、Ribbon14 和 Cut 作为思路来源。机表和完整验收证明归原作者。**强哥德巴赫猜想本身仍未解决。**
+
+[正式提交](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/18907f35d5d7f9b31c3ae4941987166c03a012dc) · [复核与新增证明](research/tm17-accepted96/README.md) · [停机配置解码](research/tm17-accepted96/src/Decode17.lean) · [内核重放](research/tm17-accepted96/logs/check.log)
+
+**验收表**从全零带 C 态（编号 0）出发，第 177 步到达 (6,2)。两项都为素数时复用模 2 计数器，从 (p,q) 到达 (p+q,2)，因此下一行又能从头搜索。穷尽时触发唯一缺省动作 O0。官方证明得到停机当且仅当存在偶数反例，且停机时刻 t 保证存在反例 n ≤ 2t+4。
+
+**本仓库新增推论**针对这张验收表。Lean 证明若停机，状态为 O，按读头为原点，恰好第 2 到第 n−1 格有 1。连续段长度加 2 给出最小偶数反例 n。每个实际检查的偶数 m 在行首就需至少 m−1 步才能换行或到达失败配置，累加得到 **n² + 672 ≤ 4t**。反过来，任何 n ≥ 4 是最小偶数反例，当且仅当轨迹出现相应的输出配置。
+
+### 同期独立研究
+
+| 方向 | 结论 |
+|---|---|
+| [Solo17 空带启动](research/tm17-launch96/README.md) | 允许原表永久改至多一个动作，任意空带初态。到达第 6 行最快 32 步，但该改法永远进不了第 8 行。要求随后还到达更高偶数行时，最早在第 68 步到第 6 行。唯一达界表在第 188 步到第 8 行，随后误报。 |
+| [Solo17 单标记轨迹](research/tm17-launch96/src/SoloInterval.lean) | 若 d、e 为偶数且 2 ≤ d ≤ e，分别从 D 态在左距 d 和 e 处各预写一个 1，两条运行的相对配置集合相交，当且仅当区间 [d+4,e+4) 中每个偶数都能写成两素数之和。 |
+| [Fold17 六格约束](research/tm17-gate96/README.md) | 允许改写六个控制动作，即使不用保持原轨迹，保留两项指定的接缝与启动功能仍迫使六个动作全部有定义。 |
+| [Rung17 长轨迹](research/tm17-rung96/README.md) | 三标记起步，连续换行 1,024 次后在 53,254 误停。遗漏 23+53,231 表明局部换行需要同时保证下一行的完整搜索范围。 |
+| [Solo17 局部改表实验](research/tm17-localcut96/README.md) | 两格改动用程序与手工递推，三格和四格改动只作有界测试。这份实验附录未形式化。 |
+
+四个形式化包共有 51 条逐模块检查记录。下方各轮对任务状态的描述保留当时的进度。
+
+---
+
 ## R94 重点成果 · Fold17 的全零带判据与 Shift17 的直接换行
 
 > [!IMPORTANT]

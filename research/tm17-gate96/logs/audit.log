@@ -1,0 +1,9 @@
+Fold17
+  P0 J1 E0 -> P at -1, seam=1
+  Q0 -> P at -1, seam=0
+  P0 J0 J0 J1 E1 -> C at 3, unchanged
+Detour
+  P0 J1 E0 P1 P1 -> P at -1, seam=1
+  Q0 -> P at -1, seam=0
+  P0 J0 J0 J1 E1 -> C at 3, unchanged
+Finite examples agree.

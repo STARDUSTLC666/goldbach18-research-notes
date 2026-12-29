@@ -1,0 +1,90 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking TwigColor
+'TM17.TwigColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.TwigColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TwigColor
+checking RungCore
+'TM17.Rung.launch' depends on axioms: [propext, Quot.sound]
+'TM17.Rung.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rung.inside' depends on axioms: [propext, Quot.sound]
+'TM17.Rung.outside' depends on axioms: [propext, Quot.sound]
+replaying RungCore
+checking RungPair
+'TM17.Rung.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rung.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RungPair
+checking RungRow
+'TM17.Rung.search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rung.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RungRow
+checking RungDrain
+'TM17.Rung.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RungDrain
+checking RungRise
+'TM17.Rung.alternate' depends on axioms: [propext, Quot.sound]
+'TM17.Rung.force' depends on axioms: [propext, Quot.sound]
+'TM17.Rung.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RungRise
+checking RungChain
+'TM17.Rung.Route.maximal' depends on axioms: [propext, Quot.sound]
+'TM17.Rung.Route.finish' depends on axioms: [propext, Quot.sound]
+'TM17.Rung.Route.allRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RungChain
+checking RungRoute
+'TM17.Rung.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rung.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rung.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RungRoute
+checking RungSeed
+'TM17.Rung.launchThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rung.seedLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RungSeed
+checking RungData
+replaying RungData
+checking RungProof
+'TM17.Rung.primeSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rung.validSound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rung.rowBest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rung.maximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RungProof
+checking RungTime
+'TM17.Rung.longRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RungTime
+checking RungExample
+'TM17.Rung.visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rung.fromSecond' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rung.alarm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rung.represented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rung.noBlank' depends on axioms: [propext, Quot.sound]
+replaying RungExample
+kernel replay complete

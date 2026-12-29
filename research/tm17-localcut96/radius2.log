@@ -1,0 +1,13 @@
+Unchanged two-cycle at p=1: 66496
+Direct finite witnesses: {'halt': 5932, 'drift': 2548, 'cycle': 222}
+Symbolic cases in RADIUS2.md: 10
+M0 F1 1LG
+M0 F1 1RB
+M0 F1 1RQ
+M0 G0 0LN
+M0 G0 1RN
+M0 I1 0LI
+M0 I1 1RH
+M0 L0 0LH
+M0 L1 0RN
+M0 L1 1LH

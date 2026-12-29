@@ -1,0 +1,20 @@
+R96. Verification, least counterexample decoding and a running time bound
+for the official 17-state search. Apache License 2.0. See LICENSE.
+
+src/TmGoldbach17BlankSearch.lean is an unmodified copy of the accepted file.
+Construction and proof for dukedomlyx with OpenAI Codex.
+Original repository and file
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+Git blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/LICENSE
+The upstream source credits Teruhashisama and google-deepmind/cryptids,
+skayla2007, and the Next17, Queue16, Ribbon14 and Cut work of
+STARDUSTLC666/goldbach18-research-notes, rounds 85 to 89.
+These credits are retained verbatim in the source.
+
+The other Lean files are supplementary work for
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+OfficialGoal.lean uses the task proposition from the project's Target17.lean.
+RowClock.lean, LeastOutput.lean, Decode17.lean and audit.py are additions.
+The check script follows the Solo17 package.
+Lean, Mathlib and Python are separate dependencies under their own licenses.

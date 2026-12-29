@@ -1,0 +1,28 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking GateRay
+replaying GateRay
+checking GateCut
+'TM17.Gate.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gate.required' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GateCut
+checking GateFinite
+'TM17.Gate.finiteCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GateFinite
+checking GateFold
+'TM17.Gate.locked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gate.lockedFinite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gate.original' depends on axioms: [propext]
+replaying GateFold
+checking GateRoute
+'TM17.Gate.threeRight' depends on axioms: [propext]
+'TM17.Gate.exchange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gate.detours' depends on axioms: [propext]
+replaying GateRoute
+kernel replay complete
