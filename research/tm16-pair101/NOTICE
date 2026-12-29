@@ -1,0 +1,17 @@
+R101. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The 17-state transition table and proof are due to dukedomlyx with
+OpenAI Codex. src/TmGoldbach17BlankSearch.lean is the original source
+from the Goldbach project, commit 18907f35d5d7f9b31c3ae4941987166c03a012dc,
+blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+The source credits Teruhashisama, Google DeepMind Cryptids, skayla2007,
+and the Next17, Queue16, Ribbon14 and Cut studies by STARDUSTLC666.
+The original credits are retained. The new table removes C, redirects
+B0 through M, and sends D0 to N. Pair16 and PairDescent modify
+the original divider and row proof. PairWeb adapts the tape encoding
+from the original proof and our R100 code. The D0=0RN variant was
+previously tested for its two local interfaces in our R97 Merge16.
+Here it is used to check a supplied row, not the blank search.
+Lean and Mathlib are separate dependencies.

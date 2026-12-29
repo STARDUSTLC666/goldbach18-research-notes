@@ -1,0 +1,8 @@
+0 [117,384) length 267 first visits 12 action SHA256 e6e08691782c7b85191e5129661844f61e9d0c00053d683a8094f8c536aa7bff
+1 [392,563) length 171 first visits 13 action SHA256 1317509c6884d077844b2ffde729a37f6b7782ae9a1b9e9675c2564cb32fe872
+2 [907,1065) length 158 first visits 13 action SHA256 6634d7a653f30edcc0046d8423bdaf036916146788c47b6019159ea6fb80eea6
+3 [1983,2227) length 244 first visits 15 action SHA256 312333ffe9db5544ed33ffdd20fff9462bd2d2fa80aa980b862fc71a46e6c08b
+4 [4115,4485) length 370 first visits 17 action SHA256 aeff729db6528f011d5bcb66a902eab30d76cb58c8f6f28d015cb3e88593bbb7
+5 [7737,8285) length 548 first visits 19 action SHA256 a74b1e0e4c2a4953f90daaf857f9590a8392a0e18b9de93b661fd3eeb3ef3468
+6 [903,1065) length 162 first visits 13 action SHA256 8c93e8bc9eb6a11a1261ab257d6a7440e1c1458b3bf19da4790b992fe718afc7
+Finite cross-check passed. The lower bounds use Lean proof terms.

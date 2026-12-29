@@ -1,0 +1,97 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking Polarity
+replaying Polarity
+checking Wheel
+'TM100.Flip.fullTrial' depends on axioms: [propext, Quot.sound]
+replaying Wheel
+checking Scan
+'TM100.Flip.leftTrial' depends on axioms: [propext, Quot.sound]
+'TM100.Flip.rightBack' depends on axioms: [propext, Quot.sound]
+replaying Scan
+checking ScanSearch
+'TM100.Flip.sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ScanSearch
+checking Advance
+'TM100.Flip.auxiliary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM100.Flip.gather' depends on axioms: [propext, Quot.sound]
+'TM100.Flip.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Advance
+checking BootH
+'TM100.Flip.boot' does not depend on any axioms
+replaying BootH
+checking TrueRows
+'TM100.Flip.finalStep' depends on axioms: [propext, Quot.sound]
+'TM100.Flip.openRow' depends on axioms: [propext, Quot.sound]
+'TM100.Flip.visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TrueRows
+checking Truth
+'TM100.Flip.blankGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Truth
+checking FinGate
+'TM100.Flip.numberedGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FinGate
+checking Observed
+replaying Observed
+checking Emit
+'FlipBound.actual174' does not depend on any axioms
+'FlipBound.achieved' depends on axioms: [propext]
+replaying Emit
+checking WindowRules
+replaying WindowRules
+checking Samples
+replaying Samples
+checking WindowReader
+replaying WindowReader
+checking WindowExclude
+replaying WindowExclude
+checking Window0
+'Windows.forbidden0' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Window0
+checking Window1
+'Windows.forbidden1' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Window1
+checking Window2
+'Windows.forbidden2' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Window2
+checking Window3
+'Windows.forbidden3' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Window3
+checking Window4
+'Windows.forbidden4' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Window4
+checking Window5
+'Windows.forbidden5' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Window5
+checking FreeTape
+replaying FreeTape
+checking MinStates
+replaying MinStates
+checking ReplayTape
+replaying ReplayTape
+checking SixWindows
+'Windows.sharp0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Windows.sharp1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Windows.sharp2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Windows.sharp3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Windows.sharp4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Windows.sharp5' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SixWindows
+checking BlockRules
+replaying BlockRules
+checking BlockReader
+replaying BlockReader
+checking BlockProof
+'Block17.noExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BlockProof
+checking BlockExclude
+'Block17.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BlockExclude
+checking ExactBlock
+'Windows.exact162' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Windows.sharp6' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ExactBlock
+checking Differences
+'Windows.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Differences

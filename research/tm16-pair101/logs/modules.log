@@ -1,0 +1,48 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking Pair16
+'TM101.Row.leftBack' depends on axioms: [propext, Quot.sound]
+'TM101.Row.rightBack' depends on axioms: [propext, Quot.sound]
+'TM101.Row.positive' depends on axioms: [propext]
+replaying Pair16
+checking PairDescent
+'TM101.Row.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PairDescent
+checking PairInput
+'TM101.Row.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM101.Row.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PairInput
+checking PairWeb
+'TM101.Row.classify' depends on axioms: [propext, Quot.sound]
+replaying PairWeb
+checking PairMarks
+'TM101.Row.doubleIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM101.Row.singleIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM101.Row.doubleBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM101.Row.singleBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM101.Row.blankNever' depends on axioms: [propext, Quot.sound]
+replaying PairMarks
+checking PairSummary
+'TM101.Row.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM101.Row.modSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM101.Row.oddRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM101.Row.allEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PairSummary
+checking PairGuard
+'TM101.Row.falseHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PairGuard
+checking PairCollision
+'TM101.Row.collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PairCollision
+checking PairSerial
+'TM101.Row.stopEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PairSerial
+checking PairPadding
+'TM101.Row.noBoundedPadding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM101.Row.adaptiveFails' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PairPadding
+checking PairConsecutive
+'TM101.Row.consecutive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM101.Row.twoRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PairConsecutive

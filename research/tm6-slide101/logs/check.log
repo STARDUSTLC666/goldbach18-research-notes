@@ -1,0 +1,28 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape6
+replaying Tape6
+checking Slide6
+'Slide6.advance' depends on axioms: [propext, Quot.sound]
+'Slide6.wrap' depends on axioms: [propext, Quot.sound]
+replaying Slide6
+checking Divide6
+'Slide6.divide' depends on axioms: [propext, Quot.sound]
+'Slide6.halt' depends on axioms: [propext, Quot.sound]
+replaying Divide6
+checking Sense8
+'Slide6.Sense.ready' depends on axioms: [propext, Quot.sound]
+'Slide6.Sense.result' depends on axioms: [propext, Quot.sound]
+replaying Sense8
+checking Decision8
+'Slide6.Sense.exactDecision' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Decision8
+checking Raw6
+'Slide6.Raw.quotientRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slide6.Raw.exactTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Raw6
+checking Rank6
+'Slide6.Rank.near' depends on axioms: [propext]
+'Slide6.Rank.full' depends on axioms: [propext]
+'Slide6.Rank.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Rank6
+kernel replay complete

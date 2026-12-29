@@ -1,0 +1,18 @@
+R101. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The starting point is dukedomlyx and OpenAI Codex's 17-state proof,
+TmGoldbach17BlankSearch.lean from the Goldbach project,
+commit 18907f35d5d7f9b31c3ae4941987166c03a012dc,
+blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+The source credits Teruhashisama, Google DeepMind Cryptids, skayla2007,
+and the Next17, Queue16, Ribbon14 and Cut studies by STARDUSTLC666.
+
+Tape6.lean excerpts its iteration and tape primitives with a new namespace
+and reduced dependencies. Raw6.lean adapts the integer-tape semantics.
+Slide6.lean adapts the arithmetic sweep, reusing L on rollover.
+The drifting quotient register, clock, two divisibility tests, prefix
+bound, proofs and simulation are part of the R101 study.
+This component requires prepared input. It does not solve the blank
+16-state Goldbach search task or prove Goldbach's conjecture.

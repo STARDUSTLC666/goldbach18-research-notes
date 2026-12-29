@@ -1,0 +1,5 @@
+Six distinct two-move signatures on 11: [('0L', '1L'), ('0L', '1R'), ('0R', '1R'), ('1L', '1L'), ('1R', '0R'), ('1R', '1R')]
+Five-state witness matches exactly 11 initial moves.
+960 pairs checked, d=1..24 and t=0..39.
+Both senses checked, 27 further steps sampled on each rejecting branch.
+Example d=4, t=11: six-state time 245 decision time 260

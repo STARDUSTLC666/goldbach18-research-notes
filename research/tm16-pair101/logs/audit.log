@@ -1,0 +1,7 @@
+One and two markers, n=5..42. Checked maximal first prime on success.
+Two frames for 6, no gap, halt after 183 steps.
+Checked the two-frame criterion in 1008 cases.
+Consecutive counterexample with p=11 for gaps 0..2
+gap 0 first trial 14 halt 4005
+gap 1 first trial 15 halt 4661
+gap 2 first trial 16 halt 4297
