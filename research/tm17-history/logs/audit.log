@@ -1,0 +1,3 @@
+Observed 59 pairs by step 11715475
+Alternatives before row consistency {'D1': ['D', 'P'], 'M0': ['B', 'N'], 'Q0': ['D', 'P']}
+Consistent changes [('Q0>D',), (), ('M0>N', 'Q0>D'), ('M0>N',)]

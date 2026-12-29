@@ -1,0 +1,22 @@
+98 (96,2) relative=98
+98 (95,3) relative=157003
+98 (94,4) relative=493826
+98 (93,5) relative=641321
+98 (92,6) relative=872064
+98 (91,7) relative=1010533
+98 (90,8) relative=1345976
+98 (89,9) relative=1475795
+98 (88,10) relative=1883064
+98 (87,11) relative=2004601
+98 (86,12) relative=2194358
+98 (85,13) relative=2307973
+98 (84,14) relative=2551088
+98 (83,15) relative=2657133
+98 (82,16) relative=2989752
+98 (81,17) relative=3088571
+98 (80,18) relative=3242508
+98 (79,19) relative=3334437
+98 accepted relative=3625407
+accepted rows=48 t=15247468 width=2688 pairs=173 left composite=123 right composite=2
+stopped target=11 t=2072 head=22 state=E1
+distinct state-symbol pairs in both runs=32/32

@@ -1,0 +1,24 @@
+checking CrossSignal
+'TM17.Next.Cross.legal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CrossSignal
+checking CrossDouble
+'TM17.Next.Cross.rightTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Cross.grows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Cross.oddEnd' depends on axioms: [propext, Quot.sound]
+replaying CrossDouble
+checking CrossSingle
+'TM17.Next.Cross.largeIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CrossSingle
+checking CrossOD
+'TM17.Next.Cross.entersO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Cross.entersD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Cross.tightO' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Cross.tightD' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Cross.bootD' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CrossOD
+checking CrossFinite
+'TM17.Next.Cross.done' depends on axioms: [propext]
+replaying CrossFinite
+checking CrossMin
+'TM17.Next.Cross.globalSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CrossMin

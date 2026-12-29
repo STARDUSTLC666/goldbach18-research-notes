@@ -1,0 +1,54 @@
+Queue16 R86, checking successive framed inputs with true halting
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+Split*.lean and the application modules are modified and new work based on the
+18-state table and descending trial-division construction submitted by
+skayla2007 with OpenAI Codex, TmGoldbach18BlankHalt.lean. The upstream
+source used for this adaptation is the accepted Apache-2.0 submission
+in CGandGameEngineLearner/goldbach-proofs, commit
+72da4dbca55f66fa6244700cfb5bf848726a9e13.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/lean/Conjectures/Goldbach/TmGoldbach18BlankHalt.lean
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/LICENSE
+
+Changes in this adaptation
+* SplitBase, SplitView, SplitTrial and SplitJoin are unchanged from our
+  earlier Split17 package. They remove the old Q, rename R to Q, change
+  K0, D0, D1 and R0, and leave O0 free. Here those modules supply only
+  common definitions and arithmetic about descending trial division.
+* QueueColor generalizes R82 ColorCore by separating the E and M
+  transitions. E1 is reserved for genuine halting.
+* QueueBase and QueueRow are new controllers and proofs using the
+  earlier R84 Trio17 trial representation with different cell colors.
+  QueueList, QueueFrames, QueueLimit and QueueSparse prove the behavior
+  on finite and infinite framed inputs. QueueSpec adapts the state
+  relabeling argument of R85 NextSpec. QueueExample and audit.cpp
+  exercise an intentional negative input and the stream decoder.
+* QueueBarrier and QueuePrefix bound deterministic one-way writers
+  for this specific sequence of inputs.
+* Research, implementation and verification assisted by OpenAI Codex.
+
+Earlier work cited by the accepted submission:
+skayla2007/goldbach-18-blank-halt, revision
+c5627fe6946be89b01ee2d66e1cf713eb698d798. Its acknowledgements trace
+common arithmetic, tape conventions and descending division to the
+author's earlier GoldbachBounce work, and also cite a one-mark variant.
+No standalone source file from these separate projects is bundled or
+relicensed here.
+https://github.com/skayla2007/goldbach-18-blank-halt/blob/c5627fe6946be89b01ee2d66e1cf713eb698d798/THIRD_PARTY_NOTICES.md
+https://github.com/skayla2007/goldbach-18-blank-cycle/tree/3ac5f34cd59f1481446a34513178e3f90f324b50
+https://github.com/skayla2007/goldbach-18-one-mark/tree/d213786442300445db2086620d0ac983001b5814
+
+Tape68.lean is unchanged from the R68 source package of
+STARDUSTLC666/goldbach18-research-notes (Apache-2.0). It adapts the
+finite tape interface of FastCoreSkeleton in that repository, using
+the TM17 namespace and reduced imports. The earlier Google DeepMind
+Cryptids Goldbach19.lean credits Teruhashisama with Gemini-neon
+assistance, following the 25-state baseline of Andrew Yao and Yijun
+Leng and the 21-state machine of Maxence Faldor and Moritz Firsching.
+Copyright (c) 2026 Google LLC. All rights reserved.
+Apache License, Version 2.0.
+https://github.com/google-deepmind/cryptids/blob/e525a72eafd243c034206e4a1ac2220f63661518/Cryptids/Goldbach19.lean
+
+Lean and Mathlib are separate dependencies under their respective licenses.
+

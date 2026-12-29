@@ -1,0 +1,8 @@
+No valid point seen in 867 finite runs at distances 0..25
+start=O marker=-27 steps=20622 pair=(23, 3)
+start=D marker=-26 steps=20623 pair=(23, 3)
+start=O marker=-35 steps=44832 pair=(31, 3)
+start=D marker=-34 steps=44833 pair=(31, 3)
+start=O marker=-57 steps=185824 pair=(53, 3)
+start=D marker=-56 steps=185825 pair=(53, 3)
+Total steps 1584259

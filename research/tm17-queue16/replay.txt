@@ -1,0 +1,88 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking QueueBase
+'TM17.Queue.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueBase
+checking QueueRow
+'TM17.Queue.load' depends on axioms: [propext, Quot.sound]
+'TM17.Queue.rowYes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.rowNo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.undefined' depends on axioms: [propext]
+replaying QueueRow
+checking QueueList
+'TM17.Queue.precise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.halted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.finiteQueue' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueList
+checking QueueFrames
+'TM17.Queue.marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.agree' depends on axioms: [propext, Quot.sound]
+replaying QueueFrames
+checking QueueLimit
+'TM17.Queue.forward' depends on axioms: [propext, Quot.sound]
+'TM17.Queue.transfer' depends on axioms: [propext, Quot.sound]
+'TM17.Queue.batchCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueLimit
+checking QueueSparse
+'TM17.Queue.outputAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.fullStream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueSparse
+checking QueueSpec
+'TM17.Queue.sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.firstMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.sparseIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.sparseBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.encodedSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.blankDrift' depends on axioms: [propext, Quot.sound]
+'TM17.Queue.notBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueSpec
+checking QueueExample
+'TM17.Queue.exampleHalt' depends on axioms: [propext, Quot.sound]
+'TM17.Queue.exampleTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueExample
+checking QueueBarrier
+'TM17.Queue.noFiniteSource' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.totalCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueBarrier
+checking QueuePrefix
+'TM17.Queue.Writer.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.Writer.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.Writer.exactStates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Queue.Writer.exact17' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueuePrefix
+kernel replay complete

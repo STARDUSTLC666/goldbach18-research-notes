@@ -1,0 +1,17 @@
+n= 2  gate     8 ->     8  joined     8 ->     8
+n= 3  gate    30 ->    20  joined    30 ->    20
+n= 4  gate    31 ->    19  joined    36 ->    24
+n= 5  gate   124 ->    86  joined   124 ->    86
+n= 8  gate   157 ->    87  joined   164 ->    96
+n= 9  gate   350 ->    90  joined   359 ->    99
+n=10  gate   276 ->   251  joined   284 ->   262
+n=12  gate   443 ->   164  joined   452 ->   176
+n=25  gate  7282 ->   622  joined  7305 ->   645
+n=31  gate 18810 ->  5316  joined 18810 ->  5316
+n=46  gate 18378 -> 11055  joined 18404 -> 11102
+n=49  gate 55400 ->  2314  joined 55445 ->  2359
+n=50  gate 23376 ->  7444  joined 23404 ->  7492
+340 finite trials, 352 finite pair continuations
+entry at second zero n=1..20, 201 samples each, B0/M0 cycle
+entry at first zero, uncapped left drift n=1..20, 201 samples each
+entry at first zero, uncapped right (p,q,k)=(5,3,3) tests 9 at divisor 3, D1 at t=90
