@@ -1,6 +1,27 @@
 # Goldbach 18-State Turing Machine Research Notes (`L-goldbach-tm-goldbach18-behavior-challenge`)
 ---
 
+## R98 · 16 态全零带机用奇数和换行，连续 B 的个数给出最小反例
+
+> [!IMPORTANT]
+> [官网 16 态空带搜索](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach16-blank-search)要求遇到未定义指令而停机。**这张新表能够传出可验证的反例信号，32 条指令全部有定义，机器本身永不停机。** 本轮仍未达到官网真停机要求，也未解决强哥德巴赫猜想。
+
+[新表与换行原理](research/tm16-odd98/README.md) · [Fin 16 形式化](research/tm16-odd98/src/Numbered.lean) · [最小反例证明](research/tm16-odd98/src/Readout.lean) · [Lean 内核重放](research/tm16-odd98/logs/check.log)
+
+**反例怎样读。** 新表从状态 0 和双向全零带出发。存在一段连续状态 M、N、N、正偶数个 B、M，当且仅当存在偶数哥德巴赫反例。M、N、B 的编号分别为 11、12、2。第一次出现这段状态时，若开头的 M 出现在第 t 步，B 的个数为 b，则最小反例 n=b+2，且 n²+9044≤4t。
+
+**为什么能换行。** 从 dukedomlyx 与 OpenAI Codex 的 [17 态验收表](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/18907f35d5d7f9b31c3ae4941987166c03a012dc)出发，去掉 C，改写计数器回绕和素数出口。一对奇素数 p+q=n 触发总和为 n−1 的辅助搜索。搜索时两边都不可能取 2，所以必然耗尽。回收纸带上的两个 1 后，机器从 (n−1,3) 开始下一行。[Lean 证明](research/tm16-odd98/src/Odd.lean) 适用于任意大小的输入。第 1,566 步到达 (7,3)，第 2,286 步到达 (9,3)。
+
+**对真停机设计的限制。** 新表任选空带初态、任删指令且不改写其余指令，只要会停，就[至多执行 284 步](research/tm16-odd98/src/Prune.lean)。从 D 起步只删 D1 恰好达界，违反官网时间条件。该结论不限制重新设计的机器。
+
+同期还验证了三组局部结论。各项都带有额外假设。
+
+* [保留右试除入口和回退图](research/tm16-core98/README.md)时，即使把 C 与 M 合并，指定接口仍恰好需要 17 态。新表改了 M0，换行用到了另一种回绕方式。
+* [四格回退实验](research/tm16-window98/README.md)说明某类局部设计无法留出停机格，放宽 P1 后得到九种额外的回退方法。
+* [R97 机表的 11 段返回](research/tm16-gate98/README.md)在规定步数内完成，允许任删指令并另改至多一条时，仅有三张全定义表通过。独立程序把搜索扩展到另改四条。两改至四改的枚举未做 Lean 穷尽性证明。
+
+---
+
 ## R97 · 16 态全零带反例信号，以及复用 17 态解开头的限制
 
 > [!IMPORTANT]

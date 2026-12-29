@@ -1,0 +1,21 @@
+R98. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The 17-state transition table and proof are due to dukedomlyx with
+OpenAI Codex. src/TmGoldbach17BlankSearch.lean is the original source
+from the Goldbach project, commit 18907f35d5d7f9b31c3ae4941987166c03a012dc,
+blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+The source credits Teruhashisama, Google DeepMind Cryptids, skayla2007,
+and the Next17, Queue16, Ribbon14 and Cut studies by STARDUSTLC666.
+The original credits are retained. The new table removes C, redirects
+the wrap and the two prime exits, and uses an odd sum to rebuild a row.
+Rotor, Bridge and Search adapt parts of the 17-state proof, with a
+different two-step wrap interface, an external observer and a search
+over arbitrary intervals. Clock and Readout adapt our R96 clock and
+least-output induction. The small finite certificate in Prune is
+reused from our R97 Prefix203Bounds. All Lean files include full source.
+
+This table uses an external readout. It does not establish the public
+16-state blank-search theorem and does not resolve Goldbach's conjecture.
+Lean, Mathlib and Python remain separate dependencies.

@@ -1,0 +1,5 @@
+edits 0 partial_calls 1 partial_leaves 1 total_variants_passing 1 variants_with_one_hole_passing 0 out_of 32
+edits 1 partial_calls 2016 partial_leaves 2 total_variants_passing 2 variants_with_one_hole_passing 0 out_of 62496
+edits 2 partial_calls 195426 partial_leaves 1 total_variants_passing 1 variants_with_one_hole_passing 0 out_of 59058720
+edits 3 partial_calls 17502471 partial_leaves 1 total_variants_passing 1 variants_with_one_hole_passing 0 out_of 35966760480
+edits 4 partial_calls 1300333356 partial_leaves 15 total_variants_passing 15 variants_with_one_hole_passing 0 out_of 15861341371680

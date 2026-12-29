@@ -1,0 +1,56 @@
+Editable entries E0 J0 J1 Q1
+v = 0  r = 0  partitions = 1 {'rejected': 17850560, 'accepted': 65, 'onlyQ1missing': 1, 'allDefined': 64}
+  0LJ 0RJ 0RP ??? 5 3
+v = 0  r = 1  partitions = 1 {'rejected': 17850560, 'accepted': 65, 'onlyQ1missing': 1, 'allDefined': 64}
+  0LJ 0RJ 0RP ??? 5 3
+v = 1  r = 0  partitions = 1 {'rejected': 17850560, 'accepted': 65, 'onlyQ1missing': 1, 'allDefined': 64}
+  0LJ 0RJ 0RP ??? 5 3
+v = 1  r = 1  partitions = 1 {'rejected': 17850560, 'accepted': 65, 'onlyQ1missing': 1, 'allDefined': 64}
+  0LJ 0RJ 0RP ??? 5 3
+Total choices = 71402500 {'rejected': 71402240, 'accepted': 260, 'onlyQ1missing': 4, 'allDefined': 256}
+Editable entries E0 J0 J1 Q1 P1
+v = 0  r = 0  partitions = 10 {'rejected': 1160286391, 'accepted': 4234, 'onlyQ1missing': 1, 'allDefined': 4105}
+  0LJ 0RJ 0RP ??? ??? 5 3
+  0LJ 1RP 0RP 0RP 0RE 11 3
+  0LJ 1RP 1RQ 0RP 0RE 11 5
+  1LJ 0RJ 1RP 0RE 0LE 13 5
+  1LJ 0RP 0RQ 0LJ 0RE 7 5
+  1LJ 0RP 0RQ 1LQ 0RE 7 3
+  1LJ 0RP 1RQ 0LE 0RE 7 5
+  1LJ 0RP 1RQ 0LJ 0RE 7 7
+  1LJ 0RQ 0RP 0RE 1LQ 7 3
+  1LJ 0RQ 1RP 0RE 0LE 7 5
+v = 0  r = 1  partitions = 10 {'rejected': 1160286391, 'accepted': 4234, 'onlyQ1missing': 1, 'allDefined': 4105}
+  0LJ 0RJ 0RP ??? ??? 5 3
+  0LJ 1RP 0RP 0RP 0RE 11 3
+  0LJ 1RP 1RQ 0RP 0RE 11 5
+  1LJ 0RJ 1RP 0RE 0LE 13 5
+  1LJ 0RP 0RQ 0LJ 0RE 7 5
+  1LJ 0RP 0RQ 1LQ 0RE 7 3
+  1LJ 0RP 1RQ 0LE 0RE 7 5
+  1LJ 0RP 1RQ 0LJ 0RE 7 7
+  1LJ 0RQ 0RP 0RE 1LQ 7 3
+  1LJ 0RQ 1RP 0RE 0LE 7 5
+v = 1  r = 0  partitions = 10 {'rejected': 1160286391, 'accepted': 4234, 'onlyQ1missing': 1, 'allDefined': 4105}
+  0LJ 0RJ 0RP ??? ??? 5 3
+  0LJ 1RP 0RP 0RP 0RE 11 3
+  0LJ 1RP 1RQ 0RP 0RE 11 5
+  1LJ 0RJ 1RP 0RE 0LE 13 5
+  1LJ 0RP 0RQ 0LJ 0RE 7 5
+  1LJ 0RP 0RQ 1LQ 0RE 7 3
+  1LJ 0RP 1RQ 0LE 0RE 7 5
+  1LJ 0RP 1RQ 0LJ 0RE 7 7
+  1LJ 0RQ 0RP 0RE 1LQ 7 3
+  1LJ 0RQ 1RP 0RE 0LE 7 5
+v = 1  r = 1  partitions = 10 {'rejected': 1160286391, 'accepted': 4234, 'onlyQ1missing': 1, 'allDefined': 4105}
+  0LJ 0RJ 0RP ??? ??? 5 3
+  0LJ 1RP 0RP 0RP 0RE 11 3
+  0LJ 1RP 1RQ 0RP 0RE 11 5
+  1LJ 0RJ 1RP 0RE 0LE 13 5
+  1LJ 0RP 0RQ 0LJ 0RE 7 5
+  1LJ 0RP 0RQ 1LQ 0RE 7 3
+  1LJ 0RP 1RQ 0LE 0RE 7 5
+  1LJ 0RP 1RQ 0LJ 0RE 7 7
+  1LJ 0RQ 0RP 0RE 1LQ 7 3
+  1LJ 0RQ 1RP 0RE 0LE 7 5
+Total choices = 4641162500 {'rejected': 4641145564, 'accepted': 16936, 'onlyQ1missing': 4, 'allDefined': 16420}

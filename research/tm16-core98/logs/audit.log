@@ -1,0 +1,10 @@
+left 4 2 49 steps head -1
+left 6 2 101 steps head -1
+left 25 3 7375 steps head -1
+left 49 9 55583 steps head -1
+both 3 3 64 steps head 4
+both 5 7 438 steps head 8
+both 13 11 2682 steps head 12
+right 3 9 609 steps head 7
+right 5 15 2213 steps head 13
+right 89 9 407289 steps head 7

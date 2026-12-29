@@ -1,0 +1,6 @@
+D last new slot D1 at 284
+O last new slot D1 at 283
+Remaining 14 starts: no new slot from step 7 to 999.
+Entries with right operand 3 [(1566, 7, 3), (2286, 9, 3), (3816, 11, 3), (6630, 13, 3), (11560, 15, 3), (19244, 17, 3), (31206, 19, 3), (49072, 21, 3), (73634, 23, 3), (108142, 25, 3), (155430, 27, 3), (216098, 29, 3)]
+MNN followed by B run and M (time, length) [(12, 1), (64, 3), (308, 5), (986, 7), (2276, 7), (3804, 9), (6616, 11), (11544, 13), (19226, 15), (31186, 17), (49050, 19), (73610, 21), (108116, 23), (155402, 25), (216068, 27)]
+Synthetic exits verified at each even size from 6 to 200.

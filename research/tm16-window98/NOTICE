@@ -1,0 +1,9 @@
+Local search and proof by STARDUSTLC666 with OpenAI Codex.
+Distributed under the Apache License 2.0. See LICENSE.
+The sixteen-state family is adapted from the construction of dukedomlyx
+with OpenAI Codex at
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+The upstream source credits Teruhashisama, google-deepmind/cryptids,
+skayla2007, and Next17, Queue16, Ribbon14, Cut by STARDUSTLC666.
+The four-cell criteria, symbolic decision tree and independent audit
+are additions here.

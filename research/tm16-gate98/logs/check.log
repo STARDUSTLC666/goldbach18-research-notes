@@ -1,0 +1,56 @@
+proof 59993 Counter({'T': 26057, 'X': 9524, 'N': 8505, 'F': 8314, 'S': 3539, 'U': 1544, 'H': 1291, 'B': 1067, 'L': 138, 'A': 14}) Counter({'calls': 1323, 'full': 138})
+proof 6969a15379304b9097ef2a386f20ce71a3a99821e4991667e2acc9c98c307848
+family 60768 Counter({'T': 24902, 'X': 10309, 'F': 8281, 'N': 8203, 'S': 4150, 'U': 1652, 'B': 1613, 'H': 1234, 'L': 362, 'P': 48, 'A': 14}) Counter({'calls': 2223, 'full': 370, 'partial': 48})
+family 533129658732ada362971fa16d5149d915a2a81c1a791186fbca35f0ea644278
+family.cert: OK
+proof.cert: OK
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking Observations
+replaying Observations
+checking Rules
+replaying Rules
+checking Replay
+replaying Replay
+checking NoExtension
+'TM17.Bound16.noExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NoExtension
+checking Bound
+'TM17.Bound16.endSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Bound
+checking Run16
+'TM17.Bound16.stop204' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Run16
+checking Maximum
+'TM17.Bound16.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bound16.forcedTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Maximum
+checking Task16
+'TM17.Bound16.sameGoal' depends on axioms: [propext]
+'TM17.Bound16.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bound16.restrictedIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Task16
+checking Gate98
+'TM17.Gate98.noHole' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Gate98
+checking Sound98
+replaying Sound98
+checking Real98
+'TM17.Gate98.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Real98
+checking Scans98
+replaying Scans98
+checking All98
+'TM17.Gate98.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying All98
+checking Rigidity98
+'TM17.Gate98.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gate98.nonhalting' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Rigidity98
+kernel replay complete

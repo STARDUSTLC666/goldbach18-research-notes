@@ -1,0 +1,43 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking CoreSize16
+'TM16.CoreSize.classify' depends on axioms: [propext]
+'TM16.CoreSize.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.CoreSize.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.CoreSize.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.CoreSize.sharpK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.CoreSize.sharp11' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoreSize16
+checking CoreTrap16
+'TM16.CoreSize.noStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.CoreSize.stopAny' depends on axioms: [propext, Quot.sound]
+'TM16.CoreSize.tenStops' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoreTrap16
+checking Pivot16
+'TM16.Pivot.unary' depends on axioms: [propext, Quot.sound]
+'TM16.Pivot.different' depends on axioms: [propext, Quot.sound]
+'TM16.Pivot.xOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Pivot.dOut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pivot16
+checking ReturnGraph16
+'TM16.Pivot.thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Pivot.seventeen' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ReturnGraph16
+checking PivotPath16
+'TM16.Pivot.double' depends on axioms: [propext, Quot.sound]
+'TM16.Pivot.Short.restart' depends on axioms: [propext]
+'TM16.Pivot.Short.both' depends on axioms: [propext, Quot.sound]
+'TM16.Pivot.Short.leftComposite' depends on axioms: [propext, Quot.sound]
+'TM16.Pivot.Short.wrongRow' depends on axioms: [propext, Quot.sound]
+'TM16.Pivot.Short.example98' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PivotPath16
+checking SharpGraph16
+'TM16.Pivot.Sharp.witness' depends on axioms: [propext]
+'TM16.Pivot.Sharp.collapsed' depends on axioms: [propext]
+replaying SharpGraph16
+checking Drift16
+'TM16.Pivot.Short.blank' depends on axioms: [propext, Quot.sound]
+'TM16.Pivot.Short.afterBoth' depends on axioms: [propext, Quot.sound]
+replaying Drift16
+kernel replay complete

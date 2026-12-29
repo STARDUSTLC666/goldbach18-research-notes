@@ -1,0 +1,23 @@
+TM16. Structural bounds on the direct right trial after merging C and M.
+Apache License 2.0. See LICENSE.
+
+src/TmGoldbach17BlankSearch.lean is a verbatim copy of the official solution.
+Construction and proof for dukedomlyx with OpenAI Codex.
+Original repository and file
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+Git blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/LICENSE
+The upstream source credits Teruhashisama and google-deepmind/cryptids,
+skayla2007, and the Next17, Queue16, Ribbon14 and Cut work of
+STARDUSTLC666/goldbach18-research-notes, rounds 85 to 89.
+These credits are retained verbatim in the source.
+
+CoreSize16.lean and CoreTrap16.lean come from R97 of
+STARDUSTLC666/goldbach18-research-notes.
+Pivot16.lean, ReturnGraph16.lean, PivotPath16.lean, SharpGraph16.lean,
+Drift16.lean, and audit.py are supplementary work by STARDUSTLC666
+with OpenAI Codex. The slide, negative, load, next, and leftBack proofs
+in PivotPath16.lean adapt the upstream Glory proofs by dukedomlyx with
+OpenAI Codex, using the changed 16-state table and the single merged
+E=J row. All upstream source attribution remains in the included file.
+Lean, Mathlib and Python are separate dependencies under their own licenses.
