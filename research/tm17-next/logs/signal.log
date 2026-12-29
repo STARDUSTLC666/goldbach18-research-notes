@@ -1,0 +1,12 @@
+544 five-cell windows checked, 8 E1 to M0 windows
+local (2,4): E1 at 66, M0 at 67, 8 complete returns
+local (2,6): E1 at 116, M0 at 117, 8 complete returns
+local (2,8): E1 at 198, M0 at 199, 8 complete returns
+local (2,10): E1 at 320, M0 at 321, 8 complete returns
+local (2,12): E1 at 490, M0 at 491, 8 complete returns
+local (2,14): E1 at 716, M0 at 717, 8 complete returns
+local (2,16): E1 at 1006, M0 at 1007, 8 complete returns
+local (2,18): E1 at 1368, M0 at 1369, 8 complete returns
+local (2,20): E1 at 1810, M0 at 1811, 8 complete returns
+local (2,22): E1 at 2340, M0 at 2341, 8 complete returns
+State signatures after one and two transition lookups: 13, 17

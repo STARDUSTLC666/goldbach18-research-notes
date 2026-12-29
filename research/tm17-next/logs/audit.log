@@ -1,0 +1,47 @@
+Local exhaustion checks from (2,q) with composite q: 67
+Blank O wrote 200 consecutive marks moving left
+Single mark at -27
+Entry 26 at 20622, head -4
+Entry 98 at 9989596, head 68
+Check 95+3 at 9989596
+Check 94+4 at 10326419
+Check 93+5 at 10473914
+Check 92+6 at 10704657
+Check 91+7 at 10843126
+Check 90+8 at 11178569
+Check 89+9 at 11308388
+Check 88+10 at 11715659
+Check 87+11 at 11837196
+Check 86+12 at 12026953
+Check 85+13 at 12140568
+Check 84+14 at 12383683
+Check 83+15 at 12489728
+Check 82+16 at 12822349
+Check 81+17 at 12921168
+Check 80+18 at 13075105
+Check 79+19 at 13167034
+Entry 100 at 13501088
+Start from row 26, reached 154 at 88846822, rows 64, left rejects 153, right rejects 5, actions used 34
+Two marks at -8 and -5
+Entry 8 at 211, head -3
+Entry 26 at 30071, head 15
+Entry 98 at 9999045, head 87
+Check 95+3 at 9999045
+Check 94+4 at 10335868
+Check 93+5 at 10483363
+Check 92+6 at 10714106
+Check 91+7 at 10852575
+Check 90+8 at 11188018
+Check 89+9 at 11317837
+Check 88+10 at 11725108
+Check 87+11 at 11846645
+Check 86+12 at 12036402
+Check 85+13 at 12150017
+Check 84+14 at 12393132
+Check 83+15 at 12499177
+Check 82+16 at 12831798
+Check 81+17 at 12930617
+Check 80+18 at 13084554
+Check 79+19 at 13176483
+Entry 100 at 13510537
+Start from row 8, reached 154 at 88856271, rows 73, left rejects 159, right rejects 5, actions used 34
