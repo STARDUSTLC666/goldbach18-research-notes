@@ -1,0 +1,27 @@
+Rows tested 23 range 4 48
+row 4 first 2 2 Q0 at 36
+row 6 first 3 3 Q0 at 134
+row 10 first 7 3 Q0 at 554
+row 12 first 7 5 Q0 at 1342
+row 24 first 19 5 Q0 at 12346
+row 32 first 29 3 Q0 at 21152
+row 48 first 43 5 Q0 at 111418
+blank 960 pair 6 4
+blank 1063 pair 5 5
+blank 1337 D0 at 15
+blank 3012 pair 8 7
+blank 3199 pair 7 8
+blank 3712 pair 6 9
+blank 3815 pair 5 10
+blank 4266 pair 4 11
+blank 4317 pair 3 12
+blank 4842 pair 2 13
+blank 6514 D0 at 20
+first use of all 34 slots by 179
+all Q0 reads 3 26 449 1340 6517
+F0 continues on fresh blanks from step 10351
+switch after 960 moves reaches a missing Q0 at 1340
+one or two missing actions 137 tables 2329 starts [('cycle', 8), ('stopped', 304), ('sweep', 2017)] latest undefined result 4
+Bounded search over all 4761 wirings, D blank through step 1200
+standard P entries with even sum and both fields at least 2 1
+1RJ 1RP 960 6 4

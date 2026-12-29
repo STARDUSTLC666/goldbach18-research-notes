@@ -1,0 +1,8 @@
+left cycle 5019
+left halt 5063
+left one-sided recurrence 6029
+left short at first B0 312156
+right short at first B0 242
+total 328509 hints 385
+{'max steps': 573, 'branches': 31, 'steps': 59645, 'leaves': 2078}
+hints match

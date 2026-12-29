@@ -1,0 +1,61 @@
+Orbit17 R92, a fixed blank start and 46 completed row transitions
+https://github.com/STARDUSTLC666/goldbach18-research-notes
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+Split*.lean and the application modules are modified and new work based on the
+18-state table and descending trial-division construction submitted by
+skayla2007 with OpenAI Codex, TmGoldbach18BlankHalt.lean. The upstream
+source used for this adaptation is the accepted Apache-2.0 submission
+in CGandGameEngineLearner/goldbach-proofs, commit
+72da4dbca55f66fa6244700cfb5bf848726a9e13.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/lean/Conjectures/Goldbach/TmGoldbach18BlankHalt.lean
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/LICENSE
+
+Changes in this adaptation
+* OrbitBase, OrbitDrift, OrbitHints, OrbitCheck, OrbitCheckSound,
+  OrbitBranches, OrbitBlock, OrbitExamples, OrbitFrontier and
+  audit_repair.py implement and verify a two-input local obstruction.
+  The partial-plan checker adapts the R91 ProbeSound design.
+* Common sources Tape68, SplitBase, SplitView, SplitTrial, SplitJoin and
+  QueueColor are unchanged from the R87 Phase17 package in
+  STARDUSTLC666/goldbach18-research-notes, revision
+  12b6c2e4df7d046b7abb47c9d7992c557f961121. QueueColor generalizes R82
+  ColorCore by permitting the E and M labels to be equal or different.
+* OrbitCore adapts the trial interface of RelayCore from R90. It changes
+  C0, C1, D1, E0, E1, O0, Q0 to launch the controller from a blank tape.
+  OrbitPairs and OrbitBoot prove the new search transitions and startup.
+* OrbitLines adapts the arithmetic of the first left prime from the
+  companion LatchLine source. OrbitGap preserves LatchGap's factorial
+  argument with the new import and namespace. The physical transitions
+  and the escape or cycle dichotomy in OrbitEnd concern Orbit17 alone.
+  OrbitSpec reuses the finite check from LatchSpec and proves the timed
+  trajectory. OrbitResult adapts the renumbering of PivotSpec from R91.
+  OrbitTimes, OrbitLimit and audit.py are new. check.sh is from the R90 package.
+* This partial construction concerns the public problem
+  https://www.goldbach.tech/api/task?lemma=L-goldbach-tm-goldbach17-blank-search
+  Research, implementation and verification assisted by OpenAI Codex.
+
+Earlier work cited by the accepted submission:
+skayla2007/goldbach-18-blank-halt, revision
+c5627fe6946be89b01ee2d66e1cf713eb698d798. Its acknowledgements trace
+common arithmetic, tape conventions and descending division to the
+author's earlier GoldbachBounce work, and also cite a one-mark variant.
+No standalone source file from these separate projects is bundled or
+relicensed here.
+https://github.com/skayla2007/goldbach-18-blank-halt/blob/c5627fe6946be89b01ee2d66e1cf713eb698d798/THIRD_PARTY_NOTICES.md
+https://github.com/skayla2007/goldbach-18-blank-cycle/tree/3ac5f34cd59f1481446a34513178e3f90f324b50
+https://github.com/skayla2007/goldbach-18-one-mark/tree/d213786442300445db2086620d0ac983001b5814
+
+Tape68.lean is unchanged from the R68 source package of
+STARDUSTLC666/goldbach18-research-notes (Apache-2.0). It adapts the
+finite tape interface of FastCoreSkeleton in that repository, using
+the TM17 namespace and reduced imports. The earlier Google DeepMind
+Cryptids Goldbach19.lean credits Teruhashisama with Gemini-neon
+assistance, following the 25-state baseline of Andrew Yao and Yijun
+Leng and the 21-state machine of Maxence Faldor and Moritz Firsching.
+Copyright (c) 2026 Google LLC. All rights reserved.
+Apache License, Version 2.0.
+https://github.com/google-deepmind/cryptids/blob/e525a72eafd243c034206e4a1ac2220f63661518/Cryptids/Goldbach19.lean
+
+Lean and Mathlib are separate dependencies under their respective licenses.
+

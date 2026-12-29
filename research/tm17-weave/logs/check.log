@@ -1,0 +1,78 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking WeaveCore
+'TM17.Weave.launch' depends on axioms: [propext, Quot.sound]
+'TM17.Weave.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Weave.inside' depends on axioms: [propext, Quot.sound]
+'TM17.Weave.outside' depends on axioms: [propext, Quot.sound]
+'TM17.Weave.fuse' depends on axioms: [propext, Quot.sound]
+replaying WeaveCore
+checking WeavePair
+'TM17.Weave.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Weave.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Weave.confirmed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Weave.repeatBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WeavePair
+checking WeaveRow
+'TM17.Weave.search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Weave.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Weave.rowIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WeaveRow
+checking WeaveBlank
+'TM17.Weave.Blank.boot' depends on axioms: [propext, Quot.sound]
+'TM17.Weave.Blank.arrive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Weave.Blank.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Weave.Blank.external' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WeaveBlank
+checking WeaveDrift
+'TM17.Weave.Blank.fifteenAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Weave.Blank.secondRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Weave.Blank.signalAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Weave.Blank.escapes' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WeaveDrift
+checking WeaveHoles
+replaying WeaveHoles
+checking WeaveLimit
+'TM17.Weave.Holes.noPair' depends on axioms: [propext, Quot.sound]
+'TM17.Weave.Holes.noTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Weave.Holes.noLaunch' depends on axioms: [propext, Quot.sound]
+'TM17.Weave.Holes.deadline' depends on axioms: [propext, Quot.sound]
+replaying WeaveLimit
+checking WeaveRigid
+'TM17.Weave.Rigid.observations' depends on axioms: [propext]
+'TM17.Weave.Rigid.fromBlank' depends on axioms: [propext, Quot.sound]
+replaying WeaveRigid
+kernel replay complete

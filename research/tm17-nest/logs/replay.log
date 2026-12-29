@@ -1,0 +1,87 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking NestCore
+'TM17.Nest.single' depends on axioms: [propext]
+'TM17.Nest.start' depends on axioms: [propext, Quot.sound]
+'TM17.Nest.checkEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.short' depends on axioms: [propext, Quot.sound]
+'TM17.Nest.stopped' depends on axioms: [propext]
+replaying NestCore
+checking NestPair
+'TM17.Nest.rewind' depends on axioms: [propext, Quot.sound]
+'TM17.Nest.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.doublePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NestPair
+checking NestRise
+'TM17.Nest.reload' depends on axioms: [propext, Quot.sound]
+'TM17.Nest.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NestRise
+checking NestDescend
+'TM17.Nest.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.splitOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.alarm' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NestDescend
+checking NestDepth
+'TM17.Nest.Chain.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.Chain.sum' depends on axioms: [propext, Quot.sound]
+'TM17.Nest.space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.towers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.saved' depends on axioms: [propext, Quot.sound]
+replaying NestDepth
+checking NestSeed
+'TM17.Nest.oneMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.unseeded' depends on axioms: [propext, Quot.sound]
+'TM17.Nest.depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.deepStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NestSeed
+checking NestRows
+'TM17.Nest.enter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.accepts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.follow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.represented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.deepAlarm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NestRows
+checking NestClassify
+'TM17.Nest.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.riseAfter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Nest.oddComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NestClassify
+kernel replay complete

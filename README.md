@@ -31,6 +31,37 @@
 以上三包共 57 条 Lean 4.36.0 模块重放记录，去重后 45 个模块。附独立复算、日志、来源及校验清单。
 ---
 
+## R92 · Orbit17 空带版的精确覆盖范围和回退上界
+
+> [!IMPORTANT]
+> **[Orbit17（R92 空带版）](research/tm17-orbit92/README.md) 用固定 17 态二符号表，从状态 0 和双向全零纸带自主启动。** 对任意偶数 n≥6，机器曾进入总和为 n 的标准双素数对，当且仅当 **n<98**。这一结论覆盖整条无限轨迹。
+>
+> [状态 0 机表](research/tm17-orbit92/table0.txt) · [覆盖定理 sharp](research/tm17-orbit92/src/OrbitLimit.lean) · [轨迹 fromBlank](research/tm17-orbit92/src/OrbitResult.lean) · [回退上界](research/tm17-orbit92/src/OrbitFrontier.lean)
+
+机器第 153 步进入 (3,3)，从 6 到 96 共完成 46 次升行。第 98 行遇到 (89,9) 后，回退成 (98,0)，再到 (97,1)，第 12,209,236 步起永久右移。98 有分解 79+19。全表 34 格都有动作，**这张表仍未实现[官网目标](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach17-blank-search)中的完整搜索和反例真停机**。
+
+### 三格回退的限制
+
+R88 的 Turn17 也到过第 98 行。这次给出另一种固定启动、任意偶数行开始的[最终行为分类](research/tm17-orbit92/src/OrbitEnd.lean)，并把一种修复思路能做到的程度算到了精确值。
+
+只改 Orbit 原编号 D1、E0、E1 三格，允许每格选任一指令或停机。让同一张改表从原轨迹第 12 行左数 9 和第 98 行右数 9 的试除出口分别运行。观察首次回到 B 读 0 时，读头右边有多少个连续的 1。正常回退至少需要 5 和 11 个。
+
+| 一边的要求 | 另一边的最优值 |
+|---|---|
+| 第 12 行至少 5 个 | 第 98 行最多 6 个 |
+| 第 98 行至少 11 个 | 第 12 行最多 4 个 |
+
+[两组达界表](research/tm17-orbit92/src/OrbitExamples.lean)和[排除证明](research/tm17-orbit92/src/OrbitBlock.lean)覆盖 328,509 种取值，无时间或纸带范围上限。[单侧重复判据](research/tm17-orbit92/src/OrbitDrift.lean)可在不同位置识别可无限延续的移动。结论限于这三个表项和首次返回接口，其他控制器仍可尝试。
+
+### 两条独立路线
+
+* [Weave17](research/tm17-weave/README.md) 从空带进入 (6,4)，回退至 (5,5) 并识别双素数。之后跳到和为 15 的一行。另一张留空 Q0 的表从预写偶数行首真正停机，当且仅当该行有解。
+* [Nest17](research/tm17-nest/README.md) 由一枚预写标记启动。改变标记位置可以保存任意多段素数记录。右合数会触发递归分块，某些输入在仍有解的行误停。
+
+三个目录共 53 条 Lean 4.36.0 内核重放记录，去重后 41 个模块。附独立 Python 复算、来源及校验清单。
+
+---
+
 ## R91 · Relay17 的空带启动边界与试除状态数
 
 **固定表从空带自主启动并在反例处真停机，仍是[官网 17 态题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach17-blank-search)的缺口。** 本轮把 R90 的两个预写标记换成了一次定时外部操作，同时证明了永久修改一个表项的局限。

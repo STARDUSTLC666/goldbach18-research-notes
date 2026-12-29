@@ -1,0 +1,28 @@
+All 34 slots agree with Lean. Only E1 is undefined.
+204 one-mark launches and 200 blank drift steps checked.
+n=  1  saved []  remainder 1  stop 11  marks [-3, -1, 1]
+n=  9  saved [7]  remainder 1  stop 888  marks [-11, -2, 0, 2]
+n= 15  saved [13]  remainder 1  stop 3720  marks [-17, -2, 0, 2]
+n= 21  saved [19]  remainder 1  stop 9840  marks [-23, -2, 0, 2]
+n= 25  saved [23]  remainder 1  stop 18376  marks [-27, -2, 0, 2]
+n= 27  saved [23]  remainder 3  row 28  time 29546
+n= 33  saved [31]  remainder 1  stop 37052  marks [-35, -2, 0, 2]
+n= 35  saved [31]  remainder 3  row 36  time 65070
+n= 45  saved [43]  remainder 1  stop 92712  marks [-47, -2, 0, 2]
+n= 49  saved [47]  remainder 1  stop 139064  marks [-51, -2, 0, 2]
+n= 55  saved [53]  remainder 1  stop 186764  marks [-57, -2, 0, 2]
+n= 57  saved [53]  remainder 3  row 58  time 278224
+n= 63  saved [61]  remainder 1  stop 251838  marks [-65, -2, 0, 2]
+n= 65  saved [61]  remainder 3  row 66  time 415520
+n= 69  saved [67]  remainder 1  stop 330164  marks [-71, -2, 0, 2]
+n= 75  saved [73]  remainder 1  stop 423222  marks [-77, -2, 0, 2]
+n= 81  saved [79]  remainder 1  stop 532300  marks [-83, -2, 0, 2]
+n=123  saved [113, 7]  remainder 1  stop 5436315  marks [-125, -10, -1, 1, 3]
+row 28  pair 23+ 5  entry     39826  accepted     47991
+row 30  pair 23+ 7  entry     69442  accepted     77791
+row 32  pair 29+ 3  entry     78724  accepted     94297
+row 60  pair 53+ 7  entry   1403150  accepted   1492305
+row 94  pair 89+ 5  entry   8304152  accepted   8710995
+row 96  pair 89+ 7  entry   9573168  accepted   9980195
+row 98  rejected 89+9 at entry 11308390  greedy split 9=7+1+1  stop 11715975
+98 is represented by 79+19. Checked 98 points, 62 left rejections, 35 rises, all 34 slots.

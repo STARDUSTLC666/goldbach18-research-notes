@@ -1,0 +1,53 @@
+State 0 starts on the blank tape. A and D are exchanged in table0.txt.
+row 6 at 153 candidate 3 3 at 153 head -1 both prime
+row 8 at 258 candidate 5 3 at 258 head 0 both prime
+row 10 at 469 candidate 7 3 at 469 head 1 both prime
+row 12 at 874 candidate 7 5 at 1436 head 2 both prime
+row 14 at 1939 candidate 11 3 at 1939 head 3 both prime
+row 16 at 3096 candidate 13 3 at 3096 head 4 both prime
+row 18 at 4867 candidate 13 5 at 6929 head 5 both prime
+row 20 at 8798 candidate 17 3 at 8798 head 6 both prime
+row 22 at 12393 candidate 19 3 at 12393 head 7 both prime
+row 24 at 17252 candidate 19 5 at 22380 head 8 both prime
+row 26 at 27337 candidate 23 3 at 27337 head 9 both prime
+row 28 at 35564 candidate 23 5 at 45876 head 10 both prime
+row 30 at 54201 candidate 23 7 at 74837 head 11 both prime
+row 32 at 83348 candidate 29 3 at 83348 head 12 both prime
+row 34 at 99115 candidate 31 3 at 99115 head 13 both prime
+row 36 at 118168 candidate 31 5 at 136382 head 14 both prime
+row 38 at 155533 candidate 31 7 at 200387 head 15 both prime
+row 40 at 219724 candidate 37 3 at 219724 head 16 both prime
+row 42 at 251305 candidate 37 5 at 280667 head 17 both prime
+row 44 at 312346 candidate 41 3 at 312346 head 18 both prime
+row 46 at 354755 candidate 43 3 at 354755 head 19 both prime
+row 48 at 403418 candidate 43 5 at 447750 head 20 both prime
+row 50 at 496511 candidate 47 3 at 496511 head 21 both prime
+row 52 at 559446 candidate 47 5 at 635862 head 22 both prime
+row 54 at 698895 candidate 47 7 at 838999 head 23 both prime
+row 56 at 902218 candidate 53 3 at 902218 head 24 both prime
+row 58 at 991431 candidate 53 5 at 1089307 head 25 both prime
+row 60 at 1178618 candidate 53 7 at 1364488 head 26 both prime
+row 62 at 1453985 candidate 59 3 at 1453985 head 27 both prime
+row 64 at 1575924 candidate 61 3 at 1575924 head 28 both prime
+row 66 at 1710333 candidate 61 5 at 1828147 head 29 both prime
+row 68 at 1962654 candidate 61 7 at 2239664 head 30 both prime
+row 70 at 2374357 candidate 67 3 at 2374357 head 31 both prime
+row 72 at 2551228 candidate 67 5 at 2704940 head 32 both prime
+row 74 at 2881909 candidate 71 3 at 2881909 head 33 both prime
+row 76 at 3091500 candidate 73 3 at 3091500 head 34 both prime
+row 78 at 3318923 candidate 73 5 at 3515175 head 35 both prime
+row 80 at 3742696 candidate 73 7 at 4223926 head 36 both prime
+row 82 at 4451633 candidate 79 3 at 4451633 head 37 both prime
+row 84 at 4738422 candidate 79 5 at 4984420 head 38 both prime
+row 86 at 5271307 candidate 83 3 at 5271307 head 39 both prime
+row 88 at 5602962 candidate 83 5 at 5952238 head 40 both prime
+row 90 at 6283991 candidate 83 7 at 6936781 head 41 both prime
+row 92 at 7268720 candidate 89 3 at 7268720 head 42 both prime
+row 94 at 7676021 candidate 89 5 at 8141397 head 43 both prime
+row 96 at 8548796 candidate 89 7 at 9383536 head 44 both prime
+row 98 at 9791121 candidate 89 9 at 11110309 head 45 right composite
+Completed rows 46 candidate entries 115
+after failure 98 0 at 11517940 head 46
+after failure 97 1 at 11684744 head 46
+drift 12209236 state F head 148 last mark 147
+F0 writes zero and moves right in F forever.
