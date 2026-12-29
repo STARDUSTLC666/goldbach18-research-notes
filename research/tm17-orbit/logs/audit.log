@@ -1,0 +1,26 @@
+Exhaustion tests on last candidate (2,q) with composite q: 54
+Blank configurations at 12 and 14 coincide
+Entry 8 at 101
+Entry 12 at 657
+Track 8, reached 168 at 57412601, rows 40, left rejects 82, right rejects 2, actions used 34
+Entry 10 at 221
+Entry 98 at 4484025
+Check 95+3 at 4484025
+Check 94+4 at 4820884
+Check 93+5 at 4968471
+Check 92+6 at 5199274
+Check 91+7 at 5337833
+Check 90+8 at 5673300
+Check 89+9 at 5803207
+Check 88+10 at 6210480
+Check 87+11 at 6332103
+Check 86+12 at 6521916
+Check 85+13 at 6635615
+Check 84+14 at 6878762
+Check 83+15 at 6984889
+Check 82+16 at 7317516
+Check 81+17 at 7416415
+Check 80+18 at 7570404
+Check 79+19 at 7662411
+Entry 102 at 7962087
+Track 10, reached 166 at 56451795, rows 39, left rejects 89, right rejects 3, actions used 34

@@ -1,0 +1,74 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking ColorCore
+'TM17.ColorCore.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ColorCore.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ColorCore
+checking OnePass
+'TM17.OnePass.runToK' depends on axioms: [propext, Quot.sound]
+replaying OnePass
+checking OrbitBase
+'TM17.Orbit.dividesReturn' depends on axioms: [propext, Quot.sound]
+'TM17.Orbit.noRepeat' depends on axioms: [propext, Quot.sound]
+'TM17.Orbit.exclusive' depends on axioms: [propext, Quot.sound]
+replaying OrbitBase
+checking DivideNine
+'TM17.DivideNine.exactTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.DivideNine.opposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.DivideNine.divides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.DivideNine.notDivides' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.DivideNine.prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying DivideNine
+checking TenCore
+'TM17.TenCore.total' depends on axioms: [propext, Quot.sound]
+'TM17.TenCore.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TenCore
+checking TenPrime
+'TM17.TenCore.primePeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.TenCore.fork' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.TenCore.forkDistinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TenPrime
+checking TenComposite
+'TM17.TenCore.Composite.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.TenCore.Composite.firstReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.TenCore.Composite.periodIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.TenCore.Composite.compositeIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TenComposite
+checking FixedRows
+'TM17.FixedRows.single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.FixedRows.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FixedRows
+checking ClosedPeriod
+'TM17.TenCore.Composite.closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.TenCore.Composite.returnSpacing' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ClosedPeriod
+kernel replay complete

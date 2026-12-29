@@ -1,0 +1,54 @@
+Two marks at -2 and 0, state A, after 80 head 2
+Row   6 start        80 head   2  (3,3) at 80
+Row   8 start       238 head   4  (5,3) at 238
+Row  10 start       486 head   6  (7,3) at 486
+Row  12 start      1218 head   8  (7,5) at 1782
+Row  14 start      2368 head  10  (11,3) at 2368
+Row  16 start      4168 head  12  (13,3) at 4168
+Row  18 start      6156 head  14  (13,5) at 8220
+Row  20 start     10330 head  16  (17,3) at 10330
+Row  22 start     14280 head  18  (19,3) at 14280
+Row  24 start     20704 head  20  (19,5) at 25834
+Row  26 start     31262 head  22  (23,3) at 31262
+Row  28 start     41658 head  24  (23,5) at 51972
+Row  30 start     62592 head  26  (23,7) at 83232
+Row  32 start     94178 head  28  (29,3) at 94178
+Row  34 start    110906 head  30  (31,3) at 110906
+Row  36 start    133626 head  32  (31,5) at 151842
+Row  38 start    172140 head  34  (31,7) at 216998
+Row  40 start    246532 head  36  (37,3) at 246532
+Row  42 start    279638 head  38  (37,5) at 309002
+Row  44 start    342274 head  40  (41,3) at 342274
+Row  46 start    386538 head  42  (43,3) at 386538
+Row  48 start    441834 head  44  (43,5) at 486168
+Row  50 start    537040 head  46  (47,3) at 537040
+Row  52 start    607788 head  48  (47,5) at 684206
+Row  54 start    755300 head  50  (47,7) at 895408
+Row  56 start    966962 head  52  (53,3) at 966962
+Row  58 start   1059212 head  54  (53,5) at 1157090
+Row  60 start   1263644 head  56  (53,7) at 1449518
+Row  62 start   1549372 head  58  (59,3) at 1549372
+Row  64 start   1683242 head  60  (61,3) at 1683242
+Row  66 start   1821636 head  62  (61,5) at 1939452
+Row  68 start   2078056 head  64  (61,7) at 2355070
+Row  70 start   2512608 head  66  (67,3) at 2512608
+Row  72 start   2704636 head  68  (67,5) at 2858350
+Row  74 start   3040222 head  70  (71,3) at 3040222
+Row  76 start   3266726 head  72  (73,3) at 3266726
+Row  78 start   3499796 head  74  (73,5) at 3696050
+Row  80 start   3929352 head  76  (73,7) at 4410586
+Row  82 start   4644214 head  78  (79,3) at 4644214
+Row  84 start   4951718 head  80  (79,5) at 5197718
+Row  86 start   5491336 head  82  (83,3) at 5491336
+Row  88 start   5845750 head  84  (83,5) at 6195028
+Row  90 start   6549970 head  86  (83,7) at 7202764
+Row  92 start   7558366 head  88  (89,3) at 7558366
+Row  94 start   7973978 head  90  (89,5) at 8439356
+Row  96 start   8891676 head  92  (89,7) at 9726420
+Row  98 start  10142650 head  94  (89,9) at 11461844 -> (86,12) at 11869117  (83,15) at 12332096 -> (80,18) at 12664723  (79,19) at 12756732
+Row 100 start  13107240 head  96  (97,3) at 13107240
+Row 102 start  13642100 head  98  (97,5) at 14086214
+Row 104 start  14621350 head 100  (101,3) at 14621350
+Row 106 start  15223570 head 102
+Used instructions 34
+First visits A1=0 D0=1 Q0=2 B0=3 M1=4 G0=5 H1=6 I0=7 E0=8 E1=9 Q1=12 O0=13 O1=15 I1=16 L1=17 F1=18 M0=19 B1=20 G1=33 A0=40 N0=41 N1=42 L0=49 F0=51 H0=55 D1=62 K0=63 P1=64 J0=65 C1=66 J1=67 C0=72 K1=216 P0=11868924

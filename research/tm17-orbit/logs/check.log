@@ -1,0 +1,77 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking ColorCore
+'TM17.ColorCore.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ColorCore.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ColorCore
+checking OrbitCore
+'TM17.Orbit17.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Orbit17.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Orbit17.total' depends on axioms: [propext]
+replaying OrbitCore
+checking OrbitStep
+'TM17.Orbit17.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Orbit17.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Orbit17.edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Orbit17.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitStep
+checking OrbitLine
+'TM17.Orbit17.exhausted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Orbit17.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Orbit17.tailLoop' depends on axioms: [propext]
+'TM17.Orbit17.reachLane' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitLine
+checking OrbitSeed
+'TM17.Orbit17.input' depends on axioms: [propext, Quot.sound]
+'TM17.Orbit17.boot' depends on axioms: [propext, Quot.sound]
+'TM17.Orbit17.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Orbit17.blankRun' depends on axioms: [propext, Quot.sound]
+'TM17.Orbit17.noStop' depends on axioms: [propext]
+replaying OrbitSeed
+checking OrbitBound
+'TM17.Orbit17.noRepeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Orbit17.outputBound' depends on axioms: [propext, Quot.sound]
+replaying OrbitBound
+checking OrbitResult
+'TM17.Orbit17.reportPeriod' depends on axioms: [propext, Quot.sound]
+'TM17.Orbit17.periodTwo' depends on axioms: [propext, Quot.sound]
+'TM17.Orbit17.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Orbit17.timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Orbit17.twoSeeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Orbit17.strongGoldbach' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitResult
+checking OrbitCycle
+'TM17.Orbit17.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Orbit17.exactPeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Orbit17.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitCycle
+kernel replay complete

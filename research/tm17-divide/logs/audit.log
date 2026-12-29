@@ -1,0 +1,6 @@
+n=4 divisor=2 first return=20
+n=6 divisor=3 first return=36
+n=8 divisor=4 first return=56
+n=9 divisor=3 first return=92
+n=10 divisor=5 first return=80
+OK: n=2..35; 1190 two-mark and 102 one-mark runs; 935361 steps

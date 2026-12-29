@@ -1,0 +1,3 @@
+'TM17.FixedRows.pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.FixedRows.no17' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Mirrored

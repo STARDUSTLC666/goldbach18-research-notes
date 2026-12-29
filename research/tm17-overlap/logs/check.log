@@ -1,0 +1,74 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking OverlapCore
+'TM17.Overlap.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OverlapCore
+checking OverlapPair
+'TM17.Overlap.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OverlapPair
+checking OverlapRows
+'TM17.Overlap.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.safeSearch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.ordinary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.safeReady' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.oneRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OverlapRows
+checking OverlapRange
+'TM17.Overlap.selector' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.ordinaryIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OverlapRange
+checking OverlapRun
+'TM17.Overlap.twoMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.boot' depends on axioms: [propext]
+'TM17.Overlap.firstRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.progress' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.row98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.row106' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.zeroRay' depends on axioms: [propext, Quot.sound]
+'TM17.Overlap.total' depends on axioms: [propext]
+replaying OverlapRun
+checking Overlap98
+'TM17.Overlap.at89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.at86' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.at83' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.at80' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.at79' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Overlap.row100' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Overlap98
+kernel replay complete

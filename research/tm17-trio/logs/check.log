@@ -1,0 +1,67 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking TrioBase
+'TM17.Trio.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trio.primeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TrioBase
+checking TrioPair
+'TM17.Trio.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trio.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TrioPair
+checking TrioRise
+'TM17.Trio.grow' depends on axioms: [propext, Quot.sound]
+'TM17.Trio.survive' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TrioRise
+checking TrioRow
+'TM17.Trio.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trio.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trio.oneResult' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TrioRow
+checking TrioBoot
+'TM17.Trio.launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trio.threeIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trio.singleIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trio.adaptiveIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trio.realBlank' depends on axioms: [propext, Quot.sound]
+replaying TrioBoot
+checking TrioSpec
+'TM17.Trio.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trio.compressed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trio.singleStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trio.blank0' depends on axioms: [propext, Quot.sound]
+replaying TrioSpec
+checking TrioTail
+'TM17.Trio.exhausted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trio.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trio.toward' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TrioTail
+checking TrioSingle
+'TM17.Trio.singleWest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trio.allDefined' depends on axioms: [propext]
+'TM17.Trio.prefixFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trio.allEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TrioSingle
+kernel replay complete
