@@ -1,0 +1,207 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking ColorCore
+'TM17.ColorCore.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ColorCore.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ColorCore
+checking NextCore
+'TM17.Next.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.total' depends on axioms: [propext]
+replaying NextCore
+checking NextReturn
+'TM17.Next.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NextReturn
+checking NextMerge
+'TM17.Next.reload' depends on axioms: [propext, Quot.sound]
+'TM17.Next.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NextMerge
+checking NextLine
+'TM17.Next.exhausted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.tailLoop' depends on axioms: [propext]
+'TM17.Next.reachLane' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NextLine
+checking NextSeed
+'TM17.Next.input' depends on axioms: [propext, Quot.sound]
+'TM17.Next.duoBoot' depends on axioms: [propext, Quot.sound]
+'TM17.Next.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.blankRun' depends on axioms: [propext, Quot.sound]
+'TM17.Next.noStop' depends on axioms: [propext]
+replaying NextSeed
+checking NextOne
+'TM17.Next.singleBoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NextOne
+checking NextBound
+'TM17.Next.noRepeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.outputBound' depends on axioms: [propext, Quot.sound]
+replaying NextBound
+checking NextResult
+'TM17.Next.reportPeriod' depends on axioms: [propext, Quot.sound]
+'TM17.Next.periodTwo' depends on axioms: [propext, Quot.sound]
+'TM17.Next.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.oneSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.strongGoldbach' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NextResult
+checking NextCycle
+'TM17.Next.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.exactPeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NextCycle
+checking NextSpec
+'TM17.Next.soloEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.fixedStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.exactStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.everyDefined' depends on axioms: [propext]
+'TM17.Next.genuineBlank' depends on axioms: [propext, Quot.sound]
+replaying NextSpec
+checking NextTouch
+'TM17.Next.Touch.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Touch.allPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Touch.needNeighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NextTouch
+checking NextWatch
+'TM17.Next.Touch.exactSensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Touch.timedSensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Touch.rightIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Touch.noOneCell' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NextWatch
+checking NextTrace
+'TM17.Next.Touch.edgeAt0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Touch.uniqueMove' depends on axioms: [propext, Quot.sound]
+'TM17.Next.Touch.mustAgree' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NextTrace
+checking NextLatch
+'TM17.Next.Touch.circuit' depends on axioms: [propext, Quot.sound]
+'TM17.Next.Touch.firstSignal' depends on axioms: [propext, Quot.sound]
+'TM17.Next.Touch.uniqueSignal' depends on axioms: [propext, Quot.sound]
+'TM17.Next.Touch.signalBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Touch.signalIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NextLatch
+checking HistoryRead
+'TM17.Next.History.checked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.History.visits' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying HistoryRead
+checking HistoryMap
+'TM17.Next.History.fits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.History.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.History.noHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.History.options' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying HistoryMap
+checking HistoryFour
+'TM17.Next.History.notSelf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.History.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.History.choices' depends on axioms: [propext]
+replaying HistoryFour
+checking HistoryReal
+'TM17.Next.History.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.History.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying HistoryReal
+checking HistoryBlank
+'TM17.Next.History.quiet' depends on axioms: [propext, Quot.sound]
+'TM17.Next.History.noBoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying HistoryBlank
+checking OrbitRank
+'TM17.Next.Orbit.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Orbit.Atlas.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitRank
+checking OrbitWord
+replaying OrbitWord
+checking OrbitEdge
+'TM17.Next.Orbit.reach26' depends on axioms: [propext]
+'TM17.Next.Orbit.visible' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitEdge
+checking OrbitTrace
+'TM17.Next.Orbit.verified' depends on axioms: [propext, Quot.sound]
+'TM17.Next.Orbit.observations' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitTrace
+checking OrbitAnchor
+'TM17.Next.Orbit.deny00000006' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitAnchor
+checking OrbitFix
+'TM17.Next.Orbit.fix' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitFix
+checking OrbitLabel
+'TM17.Next.Orbit.representative' depends on axioms: [propext]
+'TM17.Next.Orbit.labels' depends on axioms: [propext, Quot.sound]
+'TM17.Next.Orbit.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitLabel
+checking OrbitUnique
+'TM17.Next.Orbit.Labels.unique' depends on axioms: [propext, Quot.sound]
+'TM17.Next.Orbit.Labels.noBlank' depends on axioms: [propext, Quot.sound]
+'TM17.Next.Orbit.attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitUnique
+checking OrbitDeny0
+'TM17.Next.Orbit.deny45043207' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitDeny0
+checking OrbitDeny1
+'TM17.Next.Orbit.deny40303048' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitDeny1
+checking OrbitDeny2
+'TM17.Next.Orbit.deny05033240' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitDeny2
+checking OrbitDeny3
+'TM17.Next.Orbit.deny55030247' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitDeny3
+checking OrbitDeny4
+'TM17.Next.Orbit.deny05343207' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitDeny4
+checking OrbitDeny5
+'TM17.Next.Orbit.deny46343257' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitDeny5
+checking OrbitDeny6
+'TM17.Next.Orbit.deny56334247' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitDeny6
+checking OrbitCensus
+'TM17.Next.Orbit.counts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Orbit.wiring' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitCensus
+checking OrbitClass
+'TM17.Next.Orbit.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Orbit.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Orbit.normal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Orbit.exactForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Orbit.noHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Orbit.noBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Orbit.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitClass
+checking OrbitBlank
+'TM17.Next.Orbit.blankRead' depends on axioms: [propext, Quot.sound]
+'TM17.Next.Orbit.rightOnOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Orbit.noSeparateStarts' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OrbitBlank
+kernel replay complete

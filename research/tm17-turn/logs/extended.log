@@ -1,0 +1,24 @@
+'TM17.Turn.Branch.twoPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.Branch.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.Branch.skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TurnBranch
+'TM17.Turn.Branch.Direct.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.Branch.Direct.safeRun' depends on axioms: [propext, Quot.sound]
+'TM17.Turn.Branch.Direct.neverE0' depends on axioms: [propext, Quot.sound]
+'TM17.Turn.Branch.Direct.boot' depends on axioms: [propext, Quot.sound]
+replaying TurnDirect
+'TM17.Turn.Branch.Sensor.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.Branch.Sensor.report' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.Branch.Sensor.rightStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.Branch.Sensor.boot' depends on axioms: [propext, Quot.sound]
+replaying TurnSensor
+'TM17.Turn.Branch.Sensor.exactLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.Branch.Sensor.reload' depends on axioms: [propext, Quot.sound]
+'TM17.Turn.Branch.Sensor.jump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.Branch.Sensor.wrongRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TurnExit
+'TM17.Turn.Branch.direct89' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.Branch.preparedStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.Branch.blankReport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.Branch.blankJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TurnRoute

@@ -1,0 +1,14 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking TurnRight
+'TM17.Turn.Keep.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TurnRight
+checking TurnKeep
+'TM17.Turn.Keep.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.Keep.rightBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.Keep.missed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TurnKeep
+checking TurnStop
+'TM17.Turn.Branch.Sensor.exactly' depends on axioms: [propext, Quot.sound]
+'TM17.Turn.Branch.Sensor.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.Branch.Sensor.allChoices' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TurnStop

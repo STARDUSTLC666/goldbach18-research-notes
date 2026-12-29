@@ -1,0 +1,51 @@
+tables match Lean and exchange of A and C, F0 first read at 175
+boot steps=54 p=3 q=3
+lift n=6 p=3 q=3 start=54 end=152
+lift n=8 p=5 q=3 start=152 end=348
+lift n=10 p=7 q=3 start=348 end=730
+lift n=12 p=7 q=5 start=1286 end=1772
+lift n=14 p=11 q=3 start=1772 end=2890
+lift n=16 p=13 q=3 start=2890 end=4614
+lift n=18 p=13 q=5 start=6670 end=8498
+lift n=20 p=17 q=3 start=8498 end=12030
+lift n=22 p=19 q=3 start=12030 end=16818
+lift n=24 p=19 q=5 start=21940 end=26832
+lift n=26 p=23 q=3 start=26832 end=34972
+lift n=28 p=23 q=5 start=45278 end=53522
+lift n=30 p=23 q=7 start=74146 end=82582
+lift n=32 p=29 q=3 start=82582 end=98238
+lift n=34 p=31 q=3 start=98238 end=117172
+lift n=36 p=31 q=5 start=135380 end=154418
+lift n=38 p=31 q=7 start=199260 end=218490
+lift n=40 p=37 q=3 start=218490 end=249928
+lift n=42 p=37 q=5 start=279284 end=310826
+lift n=44 p=41 q=3 start=310826 end=353076
+lift n=46 p=43 q=3 start=353076 end=401572
+lift n=48 p=43 q=5 start=445898 end=494498
+lift n=50 p=47 q=3 start=494498 end=557250
+lift n=52 p=47 q=5 start=633660 end=696516
+lift n=54 p=47 q=7 start=836608 end=899656
+lift n=56 p=53 q=3 start=899656 end=988662
+lift n=58 p=53 q=5 start=1086532 end=1175642
+lift n=60 p=53 q=7 start=1361500 end=1450802
+lift n=62 p=59 q=3 start=1450802 end=1572510
+lift n=64 p=61 q=3 start=1572510 end=1706680
+lift n=66 p=61 q=5 start=1824488 end=1958762
+lift n=68 p=61 q=7 start=2235760 end=2370226
+lift n=70 p=67 q=3 start=2370226 end=2546834
+lift n=72 p=67 q=5 start=2700540 end=2877252
+lift n=74 p=71 q=3 start=2877252 end=3086564
+lift n=76 p=73 q=3 start=3086564 end=3313700
+lift n=78 p=73 q=5 start=3509946 end=3737186
+lift n=80 p=73 q=7 start=4218404 end=4445836
+lift n=82 p=79 q=3 start=4445836 end=4732314
+lift n=84 p=79 q=5 start=4978306 end=5264888
+lift n=86 p=83 q=3 start=5264888 end=5596216
+lift n=88 p=83 q=5 start=5945486 end=6276918
+lift n=90 p=83 q=7 start=6929696 end=7261320
+lift n=92 p=89 q=3 start=7261320 end=7668270
+lift n=94 p=89 q=5 start=8133640 end=8540694
+lift n=96 p=89 q=7 start=9375422 end=9782668
+right failure n=98 p=89 q=9 start=11101838 gate=11508913
+F0 drift start=11509430 head=98 transitions used=34
+skips=68 lifts=46 candidates=115 elapsed=11609430

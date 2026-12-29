@@ -1,0 +1,11 @@
+Observed (26,0) at 6667 and three window origins at 28653 11715097 10284
+Window 0 start 28653 actions 115
+Window 1 start 11715097 actions 76
+Window 1 start 11715279 actions 17
+Window 1 start 11715357 actions 20
+Window 1 start 11715450 actions 27
+Window 2 start 10284 actions 67
+All 322 read/write/direction triples match OrbitWord.lean
+100 pairs of capacity bounds tested
+Only distribution 4 7 3 3 3 2 5 7
+Consistent changes [(), (('M0', '0RN'),), (('M0', '0RN'), ('Q0', '0LD')), (('Q0', '0LD'),)]

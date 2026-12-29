@@ -1,0 +1,105 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking RibbonBase
+'TM17.Ribbon.probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.no' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RibbonBase
+checking RibbonRows
+'TM17.Ribbon.visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.allPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.fullRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RibbonRows
+checking RibbonFinite
+'TM17.Ribbon.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.halted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.finiteQueue' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RibbonFinite
+checking RibbonFrames
+'TM17.Ribbon.rowLength' depends on axioms: [propext, Quot.sound]
+'TM17.Ribbon.agree' depends on axioms: [propext, Quot.sound]
+replaying RibbonFrames
+checking RibbonLimit
+'TM17.Ribbon.forward' depends on axioms: [propext, Quot.sound]
+'TM17.Ribbon.transfer' depends on axioms: [propext, Quot.sound]
+'TM17.Ribbon.batchCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RibbonLimit
+checking RibbonStream
+'TM17.Ribbon.outputAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.fullStream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RibbonStream
+checking RibbonSpec
+'TM17.Ribbon.sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.firstMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.sparseIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.sparseBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.encodedSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.blankHalt' depends on axioms: [propext]
+'TM17.Ribbon.notBlank' depends on axioms: [propext, Quot.sound]
+'TM17.Ribbon.missedClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RibbonSpec
+checking RibbonExample
+'TM17.Ribbon.exampleCheck' depends on axioms: [propext]
+'TM17.Ribbon.exampleTime' depends on axioms: [propext, Quot.sound]
+replaying RibbonExample
+checking RibbonAuto
+'TM17.Ribbon.Auto.rules' depends on axioms: [propext]
+'TM17.Ribbon.Auto.includeGo' depends on axioms: [propext, Quot.sound]
+replaying RibbonAuto
+checking RibbonFeed
+'TM17.Ribbon.Auto.sequence16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.Auto.full16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.Auto.time16' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RibbonFeed
+checking RibbonBlank
+'TM17.Ribbon.Auto.boot' depends on axioms: [propext, Quot.sound]
+'TM17.Ribbon.Auto.probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.Auto.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RibbonBlank
+checking RibbonOrbit
+'TM17.Ribbon.Auto.drive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.Auto.growth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.Auto.noHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.Auto.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.Auto.exampleTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RibbonOrbit
+checking RibbonSample
+'TM17.Ribbon.Auto.exampleHalt16' depends on axioms: [propext, Quot.sound]
+'TM17.Ribbon.Auto.exampleClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ribbon.Auto.sameMachine' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RibbonSample
+kernel replay complete
