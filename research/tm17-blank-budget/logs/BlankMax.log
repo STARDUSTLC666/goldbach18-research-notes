@@ -1,0 +1,4 @@
+'TM17.Budget.leastCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.exactGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.finiteWindow' depends on axioms: [propext, Classical.choice, Quot.sound]

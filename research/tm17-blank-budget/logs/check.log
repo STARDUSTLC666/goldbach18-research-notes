@@ -1,0 +1,53 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking Row17
+'TM17.Rows.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.beginThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Row17
+checking Driver17
+'TM17.Rows.arrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.haltOfFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Driver17
+checking Bound17
+'TM17.Rows.timedWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.badIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.timedCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Bound17
+checking Target17
+'TM17.Rows.matchesGoal' depends on axioms: [propext]
+'TM17.Rows.submissionCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Target17
+checking BlankMax
+'TM17.Budget.leastCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.exactGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.finiteWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BlankMax
+checking FirstMark
+'TM17.Budget.firstNonwhite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.bootNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.markEquivalent' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FirstMark
+checking MarkCompiler
+'TM17.Budget.compileMark' depends on axioms: [propext, Quot.sound]
+'TM17.Budget.busyIncreases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.reuseHalt' depends on axioms: [propext, Quot.sound]
+replaying MarkCompiler
+checking MarkTarget
+'TM17.Budget.notSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.delayMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.exactMarkGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.useSixteen' depends on axioms: [propext, Quot.sound]
+'TM17.Budget.useSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.markBranches' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MarkTarget
+kernel replay complete

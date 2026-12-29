@@ -1,0 +1,11 @@
+Tape68
+CapBase
+CapTrial
+CapLine
+CapTransit
+CapGap
+CapLimit
+FullCore
+FullNine
+FullBlank
+FullGap

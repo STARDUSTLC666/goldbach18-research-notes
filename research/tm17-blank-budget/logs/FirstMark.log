@@ -1,0 +1,3 @@
+'TM17.Budget.firstNonwhite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.bootNormal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.markEquivalent' depends on axioms: [propext, Classical.choice, Quot.sound]

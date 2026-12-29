@@ -1,0 +1,57 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking ColorCore
+'TM17.ColorCore.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ColorCore.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ColorCore
+checking ColorWire
+'TM17.ColorCore.wire_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ColorWire
+checking Gap11
+'TM17.Gap11.exact_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap11.single_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap11.prime_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap11.composite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Gap11
+checking GapList
+'TM17.Gap11.composite_list' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap11.offset_example' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Gap11.blank_never' depends on axioms: [propext, Quot.sound]
+replaying GapList
+checking AscentCore
+'TM17.Ascent.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AscentCore
+checking ColorAscent
+'TM17.ColorAscent.edit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.ColorAscent.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ColorAscent
+kernel replay complete

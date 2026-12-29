@@ -1,0 +1,6 @@
+'TM17.Budget.notSmall' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.delayMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.exactMarkGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.useSixteen' depends on axioms: [propext, Quot.sound]
+'TM17.Budget.useSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.markBranches' depends on axioms: [propext, Classical.choice, Quot.sound]
