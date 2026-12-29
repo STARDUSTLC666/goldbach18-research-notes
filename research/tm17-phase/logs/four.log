@@ -1,0 +1,5 @@
+swap False extra 0 rows 6/8/10/12 at [0, 150, 436, 954] runaway at 3350
+swap False extra 2 rows 6/8/10/12 at [0, 152, 440, 960] runaway at 3372
+swap True extra 0 rows 6/8/10/12 at [0, 150, 436, 954] runaway at 3350
+swap True extra 2 rows 6/8/10/12 at [0, 152, 440, 960] runaway at 3372
+marker tests 4320 transitions 438608

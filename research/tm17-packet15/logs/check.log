@@ -1,0 +1,78 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking PacketBase
+'TM17.Packet.probe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Packet.yes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Packet.no' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PacketBase
+checking PacketRows
+'TM17.Packet.visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Packet.allPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Packet.fullRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PacketRows
+checking PacketFinite
+'TM17.Packet.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Packet.halted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Packet.finiteQueue' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PacketFinite
+checking PacketFrames
+'TM17.Packet.rowLength' depends on axioms: [propext, Quot.sound]
+'TM17.Packet.agree' depends on axioms: [propext, Quot.sound]
+replaying PacketFrames
+checking PacketLimit
+'TM17.Packet.forward' depends on axioms: [propext, Quot.sound]
+'TM17.Packet.transfer' depends on axioms: [propext, Quot.sound]
+'TM17.Packet.batchCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PacketLimit
+checking PacketStream
+'TM17.Packet.outputAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Packet.fullStream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Packet.timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PacketStream
+checking PacketSpec
+'TM17.Packet.sequence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Packet.firstMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Packet.sparseIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Packet.sparseBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Packet.encodedSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Packet.blankCycle' depends on axioms: [propext, Quot.sound]
+'TM17.Packet.notBlank' depends on axioms: [propext, Quot.sound]
+replaying PacketSpec
+checking PacketExample
+'TM17.Packet.exampleCheck' depends on axioms: [propext]
+'TM17.Packet.exampleTime' depends on axioms: [propext, Quot.sound]
+replaying PacketExample
+kernel replay complete

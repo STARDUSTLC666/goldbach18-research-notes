@@ -1,0 +1,12 @@
+double-prime paths 121
+5 3 D0 to D1 101 steps, divisor 2
+13 7 D0 to D1 788 steps, divisor 5
+17 11 D0 to D1 2730 steps, divisor 7
+reload paths 624
+synthetic boundary halts 24
+q=2 stage 0 p 2 time 24
+q=2 stage 1 p 4 time 86
+q=2 stage 2 p 6 time 182
+q=2 stage 3 p 8 time 320
+q=2 stage 40 p 82 time 108064
+simulated transitions 4781831

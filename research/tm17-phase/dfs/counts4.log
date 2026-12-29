@@ -1,0 +1,6 @@
+1RA1RK_0LE0RB_??????_0RO???_1LG---_0RF1LM_0LG1LH_0LH0LI_0RA1RL_0RI0LQ_1RN1RD_0RL1RF_1LG1RB_0RN0RB_1LO1LJ_??????_1LI1LQ
+p 6 q 2 a 1 L weight 1564031349 branches 305045 steps 30025467 dead 133486509 escape 1306350435 cycle 124194385 cut 0 won 20 unique 10 max 306
+p 8 q 2 a 1 L weight 20 branches 10 steps 1202 dead 0 escape 16 cycle 0 cut 0 won 4 unique 2 max 24
+p 10 q 2 a 1 L weight 4 branches 2 steps 54 dead 0 escape 0 cycle 0 cut 0 won 4 unique 2 max 28
+p 9 q 3 a 2 L weight 4 branches 2 steps 3816 dead 0 escape 4 cycle 0 cut 0 won 0 unique 0 max 0
+DFS expanded by free count: 1 4 77 530 3874

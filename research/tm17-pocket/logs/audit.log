@@ -1,0 +1,15 @@
+radius 3, 2176 starts, 25 hits within 300 steps, maximum first hit at 116
+two marks, radius 6, 1326 starts, no hit within 300 steps
+D [-26] at 20623 -> (23, 3)
+D [-7, -4] at 212 -> (5, 3)
+D [-4, -2, 4] at 47 -> (3, 3)
+A [-3, -2, 2, 3] at 42 -> (3, 3)
+D [-5, -4, -2] at 80 -> (3, 3)
+preparation 11010 RRRRR [-5, -4, -2]
+preparation 110001110 RRRRRRLLL [-3, -2, 2, 3]
+preparation length 0 hits within 300 steps []
+preparation length 1 hits within 300 steps []
+preparation length 2 hits within 300 steps []
+preparation length 3 hits within 300 steps []
+preparation length 4 hits within 300 steps []
+preparation length 5 hits within 300 steps [('D', (-5, -4, -2), (80, 3, 3))]

@@ -1,0 +1,105 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking PhaseCore
+'TM17.Phase.leftPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.twoPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.exhausted' depends on axioms: [propext]
+replaying PhaseCore
+checking PhaseJoin
+'TM17.Phase.sync' depends on axioms: [propext, Quot.sound]
+'TM17.Phase.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseJoin
+checking PhaseRows
+'TM17.Phase.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.last' depends on axioms: [propext, Quot.sound]
+replaying PhaseRows
+checking PhaseTwo
+'TM17.Phase.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.noRepeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseTwo
+checking PhaseWalk
+'TM17.Phase.rowOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.rowBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseWalk
+checking PhaseLadder
+'TM17.Phase.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.iffBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseLadder
+checking PhaseBlank
+'TM17.Phase.Boot.need' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.Boot.needForHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseBlank
+checking PhaseGoal
+'TM17.Phase.haltIff' depends on axioms: [propext, Quot.sound]
+'TM17.Phase.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseGoal
+checking PhaseDeny
+'TM17.Phase.noPath' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseDeny
+checking PhaseUnit
+'TM17.Phase.Four.unitReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.Four.splitReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.Four.liftPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.Four.liftThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseUnit
+checking PhaseShift
+'TM17.Phase.Shift.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.Shift.escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.Shift.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseShift
+checking PhaseFour
+'TM17.Phase.Four.onset' depends on axioms: [propext, Quot.sound]
+'TM17.Phase.Four.lives' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.Four.noRepeatSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.Four.fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseFour
+checking PhaseStart
+'TM17.Phase.Four.blankAll' depends on axioms: [propext, Quot.sound]
+replaying PhaseStart
+checking PhaseGuard
+'TM17.Phase.Guard.retained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.Guard.after' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseGuard
+checking PhaseNever
+'TM17.Phase.Guard.never' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.Guard.noInfiniteReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseNever
+kernel replay complete

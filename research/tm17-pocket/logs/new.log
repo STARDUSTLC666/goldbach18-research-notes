@@ -1,0 +1,44 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking PocketTest
+replaying PocketTest
+checking PocketCheck
+'TM17.Next.Pocket.tinyDone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Pocket.twinDone' depends on axioms: [propext]
+replaying PocketCheck
+checking PocketWide
+'TM17.Next.Pocket.stalledDead' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PocketWide
+checking PocketVerify
+'TM17.Next.Pocket.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PocketVerify
+checking PocketMarks
+'TM17.Next.Pocket.pathTwo' depends on axioms: [propext, Quot.sound]
+'TM17.Next.Pocket.pathThree' depends on axioms: [propext, Quot.sound]
+'TM17.Next.Pocket.pathFour' depends on axioms: [propext, Quot.sound]
+replaying PocketMarks
+checking PocketSharp
+'TM17.Next.Pocket.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Pocket.tally' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Pocket.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Pocket.noneNear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Pocket.threeLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Pocket.twoLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Pocket.attainTwo' depends on axioms: [propext, Quot.sound]
+'TM17.Next.Pocket.attainThree' depends on axioms: [propext, Quot.sound]
+'TM17.Next.Pocket.attainFour' depends on axioms: [propext, Quot.sound]
+replaying PocketSharp
+checking PocketWing
+'TM17.Next.Pocket.wingDead' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PocketWing
+checking PocketPrefix
+'TM17.Next.Pocket.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Pocket.prefixLowerAny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Pocket.prefixLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Pocket.prefixSharp' depends on axioms: [propext, Quot.sound]
+replaying PocketPrefix
+checking PocketDistance
+'TM17.Next.Pocket.distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Pocket.shortRadiusLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Next.Pocket.shortRadiusSharp' depends on axioms: [propext, Quot.sound]
+replaying PocketDistance
+kernel replay complete
