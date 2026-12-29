@@ -1,0 +1,6 @@
+'TM17.Braid.Switch.p12267' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Braid.Switch.p357623' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BraidSwitch
+'TM17.Braid.Switch.p380089' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Braid.Switch.p471293' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BraidCross

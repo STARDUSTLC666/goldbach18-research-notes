@@ -1,0 +1,29 @@
+A reachable-halt prefix limit for 17 states
+STARDUSTLC666/goldbach18-research-notes
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+Provenance of the mathematical inputs
+
+* The 17-state alt table, trace convention and representative-time
+  argument are credited to cyanseek in discussion #15484.
+  https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20861599
+  https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20860282
+  Our 15 anchor times drop time 1024 from the 16-time list.
+* The observational source is the table of skayla2007 with OpenAI Codex,
+  based on the earlier Google DeepMind Cryptids work.
+  https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/72da4dbca55f66fa6244700cfb5bf848726a9e13/lean/Conjectures/Goldbach/TmGoldbach18BlankHalt.lean
+  The string in ref.txt transcribes the table as reported by cyanseek.
+  Goldbach19.lean credits Teruhashisama with Gemini-neon, following work
+  of Andrew Yao, Yijun Leng, Maxence Faldor, and Moritz Firsching.
+  https://github.com/google-deepmind/cryptids/blob/e525a72eafd243c034206e4a1ac2220f63661518/Cryptids/Goldbach19.lean
+  Copyright (c) 2026 Google LLC. All rights reserved. Apache-2.0.
+* Tape68 is reused from this repository and adapts FastCoreSkeleton
+  including the relative tape semantics and two-stack implementation.
+  The table stopping at 1024 uses the previously known merge with the
+  as-yet unobserved instruction removed, up to relabeling.
+* TraceGoal includes the public task type for comparison from
+  https://www.goldbach.tech/api/task?lemma=L-goldbach-tm-goldbach17-blank-search
+* The 207-step classification, proof generator, Lean proof reader,
+  reachable-halt bound and restricted equivalence are the research
+  presented here. The solver and audit are independent implementations.
+  Lean and Mathlib are separate dependencies under their own licenses.

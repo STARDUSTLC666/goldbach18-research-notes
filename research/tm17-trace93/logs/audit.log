@@ -1,0 +1,7 @@
+alt start 0 matched 1025 slots at 207 33 halt in 1026 checks None
+silent start 4 matched 1025 slots at 207 33 halt in 1026 checks None
+silent0 start 0 matched 1025 slots at 207 33 halt in 1026 checks None
+stop start 4 matched 1024 slots at 207 33 halt in 1026 checks (1024, 16, 1, 8)
+stop0 start 0 matched 1024 slots at 207 33 halt in 1026 checks (1024, 16, 1, 8)
+verified 15 distinct representatives and the three alternatives
+verified prime pairs for every even integer from 4 to 2052

@@ -1,0 +1,28 @@
+       206    96 + 2    left
+    157111    95 + 3    left
+    493934    94 + 4    left
+    641429    93 + 5    left
+    872172    92 + 6    left
+   1010641    91 + 7    left
+   1346084    90 + 8    left
+   1475903    89 + 9    right
+   1883168    88 + 10   left
+   2004705    87 + 11   left
+   2194462    86 + 12   left
+   2308077    85 + 13   left
+   2551192    84 + 14   left
+   2657237    83 + 15   right
+   2989852    82 + 16   left
+   3088671    81 + 17   left
+   3242608    80 + 18   left
+   3334537    79 + 19   rise
+   3625504    79 + 19   confirmed
+   3634163    99 + 1    left
+   3911406    98 + 2    left
+   4078113    97 + 3    rise
+   4602534    97 + 3    confirmed
+   4624137   101 + 1    loop
+   5215052   reached B0/M1 loop at +6
+Arithmetic cross-check of the long block (no tape simulation)
+rows 110 first pair (47326651, 43) last pair (47326679, 233)
+Right composites before successful pairs 174

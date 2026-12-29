@@ -1,0 +1,114 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking TwigColor
+'TM17.TwigColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.TwigColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TwigColor
+checking TwigCore
+'TM17.Twig.single' depends on axioms: [propext]
+'TM17.Twig.start' depends on axioms: [propext, Quot.sound]
+'TM17.Twig.checkEntry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.turn' depends on axioms: [propext]
+'TM17.Twig.short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.stopped' depends on axioms: [propext]
+replaying TwigCore
+checking TwigPair
+'TM17.Twig.rewind' depends on axioms: [propext, Quot.sound]
+'TM17.Twig.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.doublePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TwigPair
+checking TwigRise
+'TM17.Twig.reload' depends on axioms: [propext, Quot.sound]
+'TM17.Twig.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TwigRise
+checking TwigDescend
+'TM17.Twig.push' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.splitOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.alarm' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TwigDescend
+checking TwigDepth
+'TM17.Twig.Chain.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.Chain.sum' depends on axioms: [propext, Quot.sound]
+'TM17.Twig.space' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.towers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.saved' depends on axioms: [propext, Quot.sound]
+replaying TwigDepth
+checking TwigSeed
+'TM17.Twig.oneMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.unseeded' depends on axioms: [propext, Quot.sound]
+'TM17.Twig.depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.deepStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TwigSeed
+checking TwigRows
+'TM17.Twig.enter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.accepts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.follow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.represented' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.deepAlarm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TwigRows
+checking TwigClassify
+'TM17.Twig.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.riseAfter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Twig.oddComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TwigClassify
+checking WakeCore
+'TM17.Wake.single' depends on axioms: [propext]
+'TM17.Wake.sim' depends on axioms: [propext, Quot.sound]
+replaying WakeCore
+checking WakeBoot
+'TM17.Wake.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wake.blankRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wake.blankNever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wake.trial3' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WakeBoot
+checking WakeTrigger
+'TM17.Wake.trigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wake.halt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wake.start8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wake.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WakeTrigger
+checking WakeTail
+'TM17.Wake.resumed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wake.searchNever' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WakeTail
+checking WakeFence
+'TM17.Wake.follow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wake.locations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wake.approach' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wake.twinStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WakeFence
+kernel replay complete

@@ -31,6 +31,36 @@
 以上三包共 57 条 Lean 4.36.0 模块重放记录，去重后 45 个模块。附独立复算、日志、来源及校验清单。
 ---
 
+## R93 · 真正会停的 17 态机最多保留 1,024 步
+
+> [!IMPORTANT]
+> **给定讨论区的参考轨迹，只比较写入位和移动方向。任何最终会从全零带停机的 17 态二符号表，最多连续匹配开头的 1,024 步。** [达界表](research/tm17-trace93/stop0.txt) 在执行 1,024 步后读到停机格。
+>
+> 更早的限制已经足够。只要前 **207 步**一致，若机器会停，停机时刻就只能是 1,024。此时[官网时间条件](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach17-blank-search)要求存在不超过 2,052 的偶数反例。[有限素数对证书](research/tm17-trace93/src/TraceBound.lean)排除了这个可能。
+>
+> [主定理与官网约束](research/tm17-trace93/src/TraceReference.lean) · [证明导读](research/tm17-trace93/README.md) · [内核重放](research/tm17-trace93/logs/check.log)
+
+### 停机格能不能到达
+
+[cyanseek 在 #15484 的回复](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20861599)给出保留空格并匹配 1,025 步的 `alt` 表。[不变量证明](research/tm17-trace93/src/Shortcut.lean)说明它从空带永远读不到那个格子。即使任意预写纸带，从 A 态出发也不会停机。
+
+沿用该回复的代表时刻思路，[207 步分类](research/tm17-trace93/src/TraceRun.lean)证明，保留至少一个停机格时，按状态重命名只剩两种表。一个恰在 1,024 步后停机，另一个就是 `alt`。这里的 207 是充分长度，尚未证明最短。
+
+**若在官网目标上附加“保持前 207 步”的限制，得到的命题与强哥德巴赫猜想等价。** 官网允许改变轨迹，无此附加限制的原题仍未解决。
+
+### 改变轨迹后的构造
+
+| 机表与输入 | 已经证明 | 还缺什么 |
+|---|---|---|
+| [Braid16 与 Braid17](research/tm17-braid93/README.md) | 六态控制器。17 态版从空带进入第 22、36、50 行并找到分解 | 缺少连续偶数的覆盖与正确停机 |
+| [Braid17 的 Q0 改为 1RD](research/tm17-cross93/README.md) | 从空带运行到 (30,14)，依次检查 18 对，四次从右合数回退，最后找到 13+31 | 跳过 41+3 等候选，全表没有停机格 |
+| [Duo17](research/tm17-duo93/README.md) | 两个相邻标记启动，第 98 行两次右合数回退后找到 79+19，再完成第 100 行。另有 110 行连续成功的证明 | 两标记输入最终都会进入两步环 |
+| [Twig16 与 Wake17](research/tm17-wake93/README.md) | 16 态可保留任意深度的分块。17 态空带每 45 步试除一次 3，预写单个标记可触发换行或真停机 | 空带不会自行触发，分块可能漏解 |
+
+五个目录共 73 条 Lean 4.36.0 内核重放记录，去重后 53 个模块。独立模拟只核对有限样例。
+
+---
+
 ## R92 · Orbit17 空带版的精确覆盖范围和回退上界
 
 > [!IMPORTANT]

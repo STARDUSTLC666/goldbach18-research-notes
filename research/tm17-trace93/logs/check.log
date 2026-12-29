@@ -1,0 +1,58 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking Shortcut
+'TM17.Shortcut.anyTape' depends on axioms: [propext]
+'TM17.Shortcut.blankSafe' depends on axioms: [propext]
+replaying Shortcut
+checking TraceData
+replaying TraceData
+checking TraceRules
+replaying TraceRules
+checking TraceReplay
+replaying TraceReplay
+checking Trace16
+'TM17.Trace93.proof16' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Trace16
+checking Trace52
+'TM17.Trace93.proof52' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Trace52
+checking Trace56
+'TM17.Trace93.proof56' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Trace56
+checking TraceAnchor
+'TM17.Trace93.classifyWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TraceAnchor
+checking TraceRun
+'TM17.Trace93.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TraceRun
+checking TraceTime
+'TM17.Trace93.exactTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TraceTime
+checking TraceBound
+'TM17.Trace93.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trace93.noTimedHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trace93.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TraceBound
+checking TraceWitness
+'TM17.Trace93.silentWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trace93.genuineMaximum' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TraceWitness
+checking TraceGoal
+'TM17.Trace93.matchesGoal' depends on axioms: [propext]
+'TM17.Trace93.exactBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trace93.mustChange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trace93.conditionalEquivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TraceGoal
+checking TraceReference
+'TM17.Trace93.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trace93.allHaltTimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trace93.timedBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Trace93.restrictedIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TraceReference
+kernel replay complete

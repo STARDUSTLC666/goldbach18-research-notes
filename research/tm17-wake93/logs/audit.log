@@ -1,0 +1,47 @@
+66 slots agree with Lean. Wake17 preserves all 31 defined actions of Twig16.
+204 one-mark launches and 200 blank drift steps checked.
+n=  1  saved []  remainder 1  stop 43  marks [-3, 2]
+n=  9  saved [7]  remainder 1  stop 916  marks [-11, -2, 3]
+n= 15  saved [13]  remainder 1  stop 3748  marks [-17, -2, 3]
+n= 21  saved [19]  remainder 1  stop 9868  marks [-23, -2, 3]
+n= 25  saved [23]  remainder 1  stop 18404  marks [-27, -2, 3]
+n= 27  saved [23]  remainder 3  row 28  time 29534
+n= 33  saved [31]  remainder 1  stop 37080  marks [-35, -2, 3]
+n= 35  saved [31]  remainder 3  row 36  time 65058
+n= 45  saved [43]  remainder 1  stop 92740  marks [-47, -2, 3]
+n= 49  saved [47]  remainder 1  stop 139092  marks [-51, -2, 3]
+n= 55  saved [53]  remainder 1  stop 186792  marks [-57, -2, 3]
+n= 57  saved [53]  remainder 3  row 58  time 278212
+n= 63  saved [61]  remainder 1  stop 251866  marks [-65, -2, 3]
+n= 65  saved [61]  remainder 3  row 66  time 415508
+n= 69  saved [67]  remainder 1  stop 330192  marks [-71, -2, 3]
+n= 75  saved [73]  remainder 1  stop 423250  marks [-77, -2, 3]
+n= 81  saved [79]  remainder 1  stop 532328  marks [-83, -2, 3]
+n=123  saved [113, 7]  remainder 1  stop 5436323  marks [-125, -10, -1, 4]
+Twig16 from -29
+row 28  pair 23+ 5  entry     39810  accepted     47975
+row 30  pair 23+ 7  entry     69416  accepted     77765
+row 32  pair 29+ 3  entry     78696  accepted     94269
+row 60  pair 53+ 7  entry   1403050  accepted   1492205
+row 94  pair 89+ 5  entry   8303970  accepted   8710813
+row 96  pair 89+ 7  entry   9572976  accepted   9980003
+row 98  rejected 89+9 at entry 11308184  greedy split 9=7+1+1  C0 at 11715799
+98 is represented by 79+19. Checked 98 points, 62 left rejections, 35 rises.
+Wake17 from blank
+200 complete trials of 3, head at 1000 after 9000 steps.
+80 exact Q1 stops and 80 independent launches of row 8 checked.
+Wake17 from +11
+row  8  pair  5+ 3  entry       161  accepted       322
+row 10  pair  7+ 3  entry       435  accepted       778
+row 12  pair  7+ 5  entry      1487  accepted      1926
+row 28  pair 23+ 5  entry     49187  accepted     57352
+row 30  pair 23+ 7  entry     78793  accepted     87142
+row 32  pair 29+ 3  entry     88073  accepted    103646
+row 60  pair 53+ 7  entry   1412427  accepted   1501582
+row 94  pair 89+ 5  entry   8313347  accepted   8720190
+row 96  pair 89+ 7  entry   9582353  accepted   9989380
+row 98  rejected 89+9 at entry 11317561  greedy split 9=7+1+1  C0 at 11725176
+98 is represented by 79+19. Checked 114 points, 68 left rejections, 45 rises.
+Resumed the 45-step process at 11725220, 100 checkpoints verified. Both tables fully covered.
+Wake17 from +11 and +107
+The two-mark input stopped at 11725177.
