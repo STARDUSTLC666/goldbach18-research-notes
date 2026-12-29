@@ -1,0 +1,21 @@
+tables checked against common source and six replaced rows, literal Jump16 checked
+j= 0 width=1 n=98 answer=79+19 left_fail=14 right_fail=2 steps=3469629 period(n=30)=6604
+j= 1 width=1 n=98 answer=79+19 left_fail=14 right_fail=2 steps=3469633 period(n=30)=6604
+j= 2 width=1 n=98 answer=79+19 left_fail=14 right_fail=2 steps=3469633 period(n=30)=6604
+j= 3 width=1 n=98 answer=79+19 left_fail=14 right_fail=2 steps=3469633 period(n=30)=6604
+j= 4 width=1 n=98 answer=79+19 left_fail=14 right_fail=2 steps=3469595 period(n=30)=6602
+j= 5 width=1 n=98 answer=79+19 left_fail=14 right_fail=2 steps=3469599 period(n=30)=6602
+j= 6 width=1 n=98 answer=79+19 left_fail=14 right_fail=2 steps=3469599 period(n=30)=6602
+j= 7 width=1 n=98 answer=79+19 left_fail=14 right_fail=2 steps=3469599 period(n=30)=6602
+j= 8 width=1 n=98 answer=79+19 left_fail=14 right_fail=2 steps=3469667 period(n=30)=6606
+j= 9 width=1 n=98 answer=79+19 left_fail=14 right_fail=2 steps=3469977 period(n=30)=6604
+j=10 width=2 n=98 answer=79+19 left_fail=12 right_fail=2 steps=3249093 period(n=30)=6604
+j=11 width=2 n=98 answer=79+19 left_fail=12 right_fail=2 steps=3249063 period(n=30)=6602
+j=12 width=2 n=98 answer=79+19 left_fail=12 right_fail=2 steps=3249097 period(n=30)=6604
+j=13 width=2 n=98 answer=79+19 left_fail=12 right_fail=2 steps=3249067 period(n=30)=6602
+j=14 width=1 n=98 answer=79+19 left_fail=14 right_fail=2 steps=3469595 period(n=30)=6602
+blank halt cases=35 maximum=6
+blank drift cases=220 maximum=13
+j=12 passes n=8 at 236 and n=10 at 568, drift at 2309
+j=13 passes n=8 at 230 and n=10 at 556, drift at 2285
+all direct checks passed

@@ -1,0 +1,84 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking TurnCore
+'TM17.Turn.turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.skip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.join' depends on axioms: [propext, Quot.sound]
+'TM17.Turn.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Turn.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TurnCore
+checking JumpCore
+'TM17.Jump.launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Jump.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Jump.twoPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying JumpCore
+checking JumpPath
+'TM17.Jump.leftReturn' depends on axioms: [propext, Quot.sound]
+'TM17.Jump.rightReturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Jump.compositeRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Jump.nextRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Jump.done' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Jump.stop' depends on axioms: [propext]
+replaying JumpPath
+checking JumpCycle
+'TM17.Jump.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Jump.loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Jump.loops' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying JumpCycle
+checking JumpRow
+'TM17.Jump.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Jump.search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Jump.contrast' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying JumpRow
+checking JumpCompact
+'TM17.Jump.Compact.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Jump.Compact.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Jump.Compact.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Jump.Compact.total' depends on axioms: [propext]
+replaying JumpCompact
+checking JumpTwice
+'TM17.Jump.Twice.first' depends on axioms: [propext]
+'TM17.Jump.Twice.second' depends on axioms: [propext]
+'TM17.Jump.Twice.tail' depends on axioms: [propext]
+'TM17.Jump.Twice.distinct' depends on axioms: [propext, Quot.sound]
+replaying JumpTwice
+checking JumpBlank
+'TM17.Jump.Blank.all' depends on axioms: [propext, Quot.sound]
+'TM17.Jump.Blank.miss' depends on axioms: [propext, Quot.sound]
+'TM17.Jump.Blank.noInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Jump.Blank.noCombined' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying JumpBlank
+kernel replay complete

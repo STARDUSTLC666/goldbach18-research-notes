@@ -1,0 +1,132 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking PhaseCore
+'TM17.Phase.leftPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.twoPrimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.exhausted' depends on axioms: [propext]
+replaying PhaseCore
+checking PhaseJoin
+'TM17.Phase.sync' depends on axioms: [propext, Quot.sound]
+'TM17.Phase.restart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseJoin
+checking PhaseRows
+'TM17.Phase.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.last' depends on axioms: [propext, Quot.sound]
+replaying PhaseRows
+checking PhaseTwo
+'TM17.Phase.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.live' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.noRepeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseTwo
+checking PhaseWalk
+'TM17.Phase.rowOK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.rowBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseWalk
+checking PhaseLadder
+'TM17.Phase.limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.iffBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseLadder
+checking PhaseBlank
+'TM17.Phase.Boot.need' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Phase.Boot.needForHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseBlank
+checking PhaseGoal
+'TM17.Phase.haltIff' depends on axioms: [propext, Quot.sound]
+'TM17.Phase.conditional' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PhaseGoal
+checking CutPair
+'TM17.Cut.coversFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.keeps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.uniqueCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CutPair
+checking CutRow
+'TM17.Cut.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CutRow
+checking CutTime
+'TM17.Cut.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.iffBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CutTime
+checking CutGoal
+'TM17.Cut.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.fromSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CutGoal
+checking CutJump
+'TM17.Cut.Jump.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.forcedJump' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CutJump
+checking CutCheck
+'TM17.Cut.Jump.prime_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CutCheck
+checking CutGreedy
+'TM17.Cut.Jump.dominates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.realizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.feasible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CutGreedy
+checking CutBlocks
+'TM17.Cut.Jump.block0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.block1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.block2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.block3' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.block4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.block5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.block6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.block7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.block8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.block9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.block10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.block11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.block12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.block13' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CutBlocks
+checking CutReset
+'TM17.Cut.Jump.sorted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.locate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.witnessed' depends on axioms: [propext, Quot.sound]
+'TM17.Cut.Jump.required' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CutReset
+checking CutLimits
+'TM17.Cut.Jump.limits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.Jump.goalAndLimits' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CutLimits
+kernel replay complete

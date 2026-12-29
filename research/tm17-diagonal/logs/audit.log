@@ -1,0 +1,13 @@
+16 blank drift for all starts at step 16
+16 one-step input pairs checked 249
+16 start at 3+3 [((3, 3), 0), ((4, 4), 127), ((5, 3), 176), ((6, 4), 401), ((7, 3), 502), ((8, 4), 913), ((9, 3), 1098), ((10, 2), 1477), ((11, 1), 1786)]
+16 two-step cycle
+16 fresh 12 via 5+7 801 reaches 6+8 1386
+17 blank drift for all starts at step 16
+17 one-step input pairs checked 249
+17 start at 3+3 [((3, 3), 0), ((4, 4), 127), ((5, 3), 176), ((6, 4), 401), ((7, 3), 502), ((8, 4), 913), ((9, 3), 1098), ((10, 2), 1477), ((11, 1), 1786)]
+17 halt after 2824 transitions
+17 fresh 12 via 5+7 801 reaches 6+8 1386
+factorial witnesses checked for lengths 0 through 11
+16 classified 61 seeds, prime endpoints 44 solo growth counts [0, 1, 2]
+17 classified 61 seeds, prime endpoints 44 solo growth counts [0, 1, 2]

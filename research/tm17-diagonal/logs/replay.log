@@ -1,0 +1,102 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking ForkCore
+'TM17.Fork.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkCore
+checking ForkReject
+'TM17.Fork.leftBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.rightBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkReject
+checking ForkSuccess
+'TM17.Fork.shortTest' depends on axioms: [propext, Quot.sound]
+'TM17.Fork.promote' depends on axioms: [propext, Quot.sound]
+'TM17.Fork.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkSuccess
+checking ForkRow
+'TM17.Fork.rowYes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.rowNo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.longRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkRow
+checking ForkTables
+'TM17.Fork.rules16' depends on axioms: [propext]
+'TM17.Fork.rules17' depends on axioms: [propext]
+'TM17.Fork.end17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.noAnswerEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.loop16' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkTables
+checking ForkTrace
+'TM17.Fork.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.twelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.over' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.missed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.live16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.freshTwelve' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkTrace
+checking ForkBlank
+'TM17.Fork.blank16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.blank17' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkBlank
+checking CutPair
+'TM17.Cut.coversFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.keeps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.uniqueCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CutPair
+checking ForkBound
+'TM17.Fork.Budget.existsWalk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.Budget.Walk.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.Budget.Walk.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.Budget.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkBound
+checking ForkEnd
+'TM17.Fork.Budget.Walk.execute' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.Budget.finite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.Budget.stops17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.Budget.repeats16' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkEnd
+checking ForkSolo
+'TM17.Fork.Budget.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.Budget.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.Budget.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkSolo
+checking ForkClassify
+'TM17.Fork.Budget.Periodic.safe' depends on axioms: [propext, Quot.sound]
+'TM17.Fork.Budget.settle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.Budget.badEnd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Fork.Budget.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ForkClassify
+kernel replay complete

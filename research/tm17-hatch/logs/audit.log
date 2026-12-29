@@ -1,0 +1,12 @@
+D blank binary masks 0..4096 checked
+single trigger delays k=0..12 checked
+n, first pair, ordered pairs, t4, t6, t6-t4, v-u
+4, (2, 2), 1, 93, 143, 50, 20
+10, (7, 3), 3, 1715, 1865, 150, 32
+11, None, 0, 1957, 1957, 0, 116
+18, (13, 5), 4, 13543, 13743, 200, 56
+24, (19, 5), 6, 42145, 42445, 300, 56
+28, (23, 5), 4, 75879, 76079, 200, 56
+all n=4..28 checked for three and five marks and k=0,1,3
+queue checked [(0, 4), (3, 18), (1, 9), (0, 10)] time 6185 counter
+queue checked [(1, 12), (0, 11), (3, 18)] time 3348 halt

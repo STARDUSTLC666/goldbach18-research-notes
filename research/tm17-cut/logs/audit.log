@@ -1,0 +1,15 @@
+cap  0   blocked   12   previous max   3   witness 5+7
+cap  1   blocked   12   previous max   3   witness 5+7
+cap  2   blocked   98   previous max   7   witness 19+79
+cap  3   blocked   98   previous max   7   witness 19+79
+cap  4   blocked  308   previous max  23   witness 31+277
+cap  5   blocked  308   previous max  23   witness 31+277
+cap  6   blocked  556   previous max   7   witness 47+509
+cap  7   blocked  556   previous max   7   witness 47+509
+cap  8   blocked  556   previous max  13   witness 47+509
+cap  9   blocked  556   previous max  13   witness 47+509
+cap 10   blocked  962   previous max  31   witness 43+919
+cap 11   blocked  962   previous max  31   witness 43+919
+cap 12   blocked 1832   previous max   7   witness 31+1801
+cap 13   blocked 1832   previous max   7   witness 31+1801
+Checked sufficient cutoff for every even n from 6 through 1832.
