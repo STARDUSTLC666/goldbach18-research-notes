@@ -1,6 +1,16 @@
 # Goldbach 18-State Turing Machine Research Notes (`L-goldbach-tm-goldbach18-behavior-challenge`)
 ---
 
+## R99 补充 · 两格信号的第四次匹配直接给出最小反例
+
+**无需改动 R99 的 16 态表。** 从全零带起，在状态 15 只看当前格为 1、右侧第 2 格为 0。前三次匹配恰好在第 11、24、83 步。Lean 证明第四次匹配出现当且仅当存在偶数哥德巴赫反例。届时纸带上连续 1 的个数就是最小反例。
+
+也可以从第 84 步开始观察，第一次匹配就报告。在两格偏移均不小于 −866、启用后无记忆、要求识别所有 n ≥ 868 标准输出且不提前报告的条件下，84 是最早安全启用时刻。**计数或延迟均由外部观察者承担，机器本身仍永不停机，未完成官网真停机题。**
+
+[完整说明](research/tm16-delay99/README.md) · [第四次匹配与最早启用时间](research/tm16-delay99/src/Exact84.lean) · [首个输出](research/tm16-delay99/src/Delay84.lean) · [内核重放](research/tm16-delay99/logs/check.log)
+
+---
+
 ## R99 · 16 态空带机在一个时刻读三格，第一次信号直接写出最小反例
 
 > [!IMPORTANT]

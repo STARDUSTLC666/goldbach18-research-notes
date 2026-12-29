@@ -1,0 +1,21 @@
+Both generated sources match.
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Path84
+'TM16.Bridge.delay_visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Path84
+checking Delay84
+'TM16.Bridge.delayedGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.sameFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.twoOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Delay84
+checking Lower84
+'TM16.Bridge.lower_localTwoFail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.lower_premature' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Lower84
+checking Exact84
+'TM16.Bridge.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.firstThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.fourthGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.fourthFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Exact84
+kernel replay complete

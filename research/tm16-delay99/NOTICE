@@ -1,0 +1,14 @@
+R99 supplement. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+This folder reuses the R99 machine and proofs from ../tm16-local99.
+That folder preserves the original 17-state solution by dukedomlyx
+with OpenAI Codex and its full attribution, see ../tm16-local99/NOTICE.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+
+Path84.lean and Lower84.lean are regenerated from parts of the R99
+proofs using generate.py. Path84 changes the observable test.
+Lower84 tracks when the negative examples occur. Delay84 and Exact84
+establish the activation bound and fourth-occurrence theorem.
+No changes are made to the 16-state transitions or the blank run.
+Lean, Mathlib and Python remain separate dependencies.
