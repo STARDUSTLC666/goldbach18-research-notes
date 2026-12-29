@@ -1,0 +1,64 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking Row17
+'TM17.Rows.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.beginThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Row17
+checking Driver17
+'TM17.Rows.arrival' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.haltOfFailure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Driver17
+checking Bound17
+'TM17.Rows.timedWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.badIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Rows.timedCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Bound17
+checking Target17
+'TM17.Rows.matchesGoal' depends on axioms: [propext]
+'TM17.Rows.submissionCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Target17
+checking BlankMax
+'TM17.Budget.leastCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.branches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.exactGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Budget.finiteWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BlankMax
+checking TowerBoot
+'TM17.Tower.batch0' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.batch1' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.batch2' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.boot' depends on axioms: [propext, Quot.sound]
+replaying TowerBoot
+checking TowerDouble
+'TM17.Tower.doubled' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.power' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.powerBound' depends on axioms: [propext, Quot.sound]
+replaying TowerDouble
+checking TowerStack
+'TM17.Tower.enter' depends on axioms: [propext]
+'TM17.Tower.exponent' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.restart' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.heightSucc' depends on axioms: [propext]
+'TM17.Tower.stack' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.stackBound' depends on axioms: [propext, Quot.sound]
+replaying TowerStack
+checking TowerResult
+'TM17.Tower.missing' depends on axioms: [propext]
+'TM17.Tower.halts' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.exactOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Tower.longHalt' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.busyWitness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Tower.finiteThreshold' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.fixedSpec' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.remaining' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Tower.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TowerResult
+kernel replay complete

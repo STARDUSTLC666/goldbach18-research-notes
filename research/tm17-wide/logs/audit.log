@@ -1,0 +1,14 @@
+Four-mark seed reached 9+6 at 96
+Seed reached 11+6 at 790
+Seed reached 11+8 at 2643
+Seed reached 11+10 at 4580
+Seed reached 11+12 at 6641
+Seed reached 11+14 at 8874
+Seed reached 11+16 at 11335
+Seed reached 11+18 at 14088
+Seed reached 11+20 at 17205
+Verified capped divisor tests: 990
+Verified full-cap right returns: 5355
+89+9 -> 87+11 at 407269 -> 88+11 at 597087 -> 89+11 at 718715
+19+15 -> 17+17 at 6083 -> right divisor 1 of 17 at 12973
+31+25 -> 29+27 at 26219 -> right divisor 9 of 27 at 48337

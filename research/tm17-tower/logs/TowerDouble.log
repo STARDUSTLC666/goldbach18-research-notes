@@ -1,0 +1,3 @@
+'TM17.Tower.doubled' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.power' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.powerBound' depends on axioms: [propext, Quot.sound]

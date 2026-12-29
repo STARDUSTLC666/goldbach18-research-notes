@@ -1,0 +1,82 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking LadderCore
+'TM17.Ladder.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LadderCore
+checking LadderPair
+'TM17.Ladder.boot' depends on axioms: [propext]
+'TM17.Ladder.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.shortTurn' depends on axioms: [propext]
+'TM17.Ladder.skipOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LadderPair
+checking LadderJoin
+'TM17.Ladder.reset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LadderJoin
+checking LadderRows
+'TM17.Ladder.maximal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.win' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.lose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.blankRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LadderRows
+checking LadderGrowth
+'TM17.Ladder.rowDistinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.rowAlive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.blankDistinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.blankAlive' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LadderGrowth
+checking LadderRun
+'TM17.Ladder.firstRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.firstMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.through98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.row6' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.row8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.row98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.attempt98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.lost98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.short98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.restart8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.roundTrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.schedule' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LadderRun
+checking LadderLock
+'TM17.Ladder.onlyHalt' depends on axioms: [propext]
+'TM17.Ladder.recovers' depends on axioms: [propext, Quot.sound]
+'TM17.Ladder.Extends.continues' depends on axioms: [propext]
+'TM17.Ladder.completeTrace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Ladder.exactThreshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LadderLock
+kernel replay complete

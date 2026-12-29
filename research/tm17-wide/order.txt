@@ -1,0 +1,11 @@
+Tape68
+CapBase
+CapTrial
+CapLine
+WideCore
+WidePair
+WideRun
+WideOrbit
+WideBlank
+WideSeed
+WideAll

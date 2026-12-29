@@ -1,0 +1,151 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking BeaconCore
+'TM17.Beacon.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BeaconCore
+checking BeaconStep
+'TM17.Beacon.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.failureHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BeaconStep
+checking BeaconLine
+'TM17.Beacon.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.rows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.unsafeRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BeaconLine
+checking BeaconFinite
+'TM17.Beacon.clearTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.finiteIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BeaconFinite
+checking BeaconBudget
+'TM17.Beacon.entryDelay' depends on axioms: [propext, Quot.sound]
+'TM17.Beacon.entrySurvives' depends on axioms: [propext, Quot.sound]
+replaying BeaconBudget
+checking BeaconInfinite
+'TM17.Beacon.cells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.safeWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.timedFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.streamIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.twoStreams' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BeaconInfinite
+checking BeaconZero
+'TM17.Beacon.actions0' depends on axioms: [propext]
+'TM17.Beacon.run0' depends on axioms: [propext]
+'TM17.Beacon.haltAt0Iff' depends on axioms: [propext]
+'TM17.Beacon.budget0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.machine0Spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.blank0' depends on axioms: [propext, Quot.sound]
+replaying BeaconZero
+checking BeaconTarget
+'TM17.Beacon.suppliedTarget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.publicShape' depends on axioms: [propext, Quot.sound]
+'TM17.Beacon.sameTableBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BeaconTarget
+checking BeaconTwo
+'TM17.Beacon.transferOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.transferTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.completeTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.rowTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.rowsTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.batchTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.longTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.sixteenTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.finiteTwoIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.longTwoIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BeaconTwo
+checking BeaconPlan
+'TM17.Beacon.Plan.oneRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.path' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.searchIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BeaconPlan
+checking BeaconCoverage
+'TM17.Beacon.Plan.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.pureIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.lookaheadIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.markedExample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.singleSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BeaconCoverage
+checking BeaconSingle
+'TM17.Beacon.Plan.blankShape' depends on axioms: [propext]
+'TM17.Beacon.Plan.suppliedOne' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.nonblank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.headerBits' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BeaconSingle
+checking BeaconPositions
+'TM17.Beacon.Plan.pairCells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.unboundedGaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.fullIntervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.aperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.missBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BeaconPositions
+checking BeaconDensity
+'TM17.Beacon.Plan.zeroMissDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.evenMissDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.missLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Plan.greedyOptimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying BeaconDensity
+checking BeaconPulse
+'TM17.Beacon.Pulse.carry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Pulse.completePulse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Pulse.four' depends on axioms: [propext, Quot.sound]
+replaying BeaconPulse
+checking FixedFrame
+'TM17.Window.transport' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FixedFrame
+checking PulsePlan
+'TM17.Beacon.Pulse.oneRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Pulse.sameSearch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Pulse.exactSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PulsePlan
+checking PulseTape
+'TM17.Beacon.Pulse.oneTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Pulse.header' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Pulse.blankNever' depends on axioms: [propext, Quot.sound]
+replaying PulseTape
+checking PulseBits
+'TM17.Beacon.Pulse.pairCells' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Pulse.exactSets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Pulse.saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Pulse.singles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Pulse.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Pulse.aperiodic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Beacon.Pulse.zeroDensity' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PulseBits
+kernel replay complete

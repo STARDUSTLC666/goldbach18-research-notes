@@ -1,0 +1,6 @@
+'TM17.Tower.enter' depends on axioms: [propext]
+'TM17.Tower.exponent' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.restart' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.heightSucc' depends on axioms: [propext]
+'TM17.Tower.stack' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.stackBound' depends on axioms: [propext, Quot.sound]

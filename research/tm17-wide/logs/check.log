@@ -1,0 +1,70 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking CapBase
+'TM17.Cap.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Cap.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Cap.wrap' depends on axioms: [propext, Quot.sound]
+replaying CapBase
+checking CapTrial
+'TM17.Cap.count' depends on axioms: [propext, Quot.sound]
+'TM17.Cap.found' depends on axioms: [propext, Quot.sound]
+'TM17.Cap.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Cap.Marker.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cap.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CapTrial
+checking CapLine
+'TM17.Cap.startRight' depends on axioms: [propext, Quot.sound]
+'TM17.Cap.doublePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cap.nextEven' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CapLine
+checking WideCore
+'TM17.Wide.startRight' depends on axioms: [propext, Quot.sound]
+'TM17.Wide.fuse' depends on axioms: [propext, Quot.sound]
+'TM17.Wide.refill' depends on axioms: [propext, Quot.sound]
+'TM17.Wide.restore' depends on axioms: [propext, Quot.sound]
+'TM17.Wide.grow' depends on axioms: [propext, Quot.sound]
+replaying WideCore
+checking WidePair
+'TM17.Wide.retract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wide.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wide.fullRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wide.padded' depends on axioms: [propext, Quot.sound]
+'TM17.Wide.back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wide.rise' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WidePair
+checking WideRun
+'TM17.Wide.cascade' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wide.many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wide.leave' depends on axioms: [propext]
+'TM17.Wide.oddRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wide.evenRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wide.finiteRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WideRun
+checking WideOrbit
+'TM17.Wide.far' depends on axioms: [propext, Quot.sound]
+'TM17.Wide.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wide.earlier' depends on axioms: [propext]
+replaying WideOrbit
+checking WideBlank
+'TM17.Wide.blankLive' depends on axioms: [propext, Quot.sound]
+'TM17.Wide.allBlank' depends on axioms: [propext, Quot.sound]
+replaying WideBlank
+checking WideSeed
+'TM17.Wide.bits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wide.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wide.unbounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wide.noRepeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wide.realBlank' depends on axioms: [propext, Quot.sound]
+replaying WideSeed
+checking WideAll
+'TM17.Wide.allPairs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wide.allLive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Wide.at98' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying WideAll
+kernel replay complete

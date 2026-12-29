@@ -1,0 +1,4 @@
+'TM17.Tower.batch0' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.batch1' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.batch2' depends on axioms: [propext, Quot.sound]
+'TM17.Tower.boot' depends on axioms: [propext, Quot.sound]
