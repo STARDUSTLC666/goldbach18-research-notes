@@ -1,0 +1,8 @@
+Local analysis by STARDUSTLC666 with OpenAI Codex. Apache License 2.0.
+The sixteen-state family modifies the seventeen-state construction of
+dukedomlyx with OpenAI Codex in
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+The upstream credits include Teruhashisama and google-deepmind/cryptids,
+skayla2007, and Next17, Queue16, Ribbon14, Cut by STARDUSTLC666.
+The transition table and interpretation of the two colours build on that
+source. The local stopping criteria, certificates and audit are new here.

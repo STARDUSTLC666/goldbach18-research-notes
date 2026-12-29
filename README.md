@@ -1,6 +1,23 @@
 # Goldbach 18-State Turing Machine Research Notes (`L-goldbach-tm-goldbach18-behavior-challenge`)
 ---
 
+## R97 · 16 态全零带反例信号，以及复用 17 态解开头的限制
+
+> [!IMPORTANT]
+> **[官网 16 态空带搜索题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach16-blank-search)要求机器遇到未定义指令而停机。** R97 证明了反例信号的等价性。这张表的 32 项转移都有定义，机器永不停机。要用它证明官网目标，还得独立证明强哥德巴赫猜想。这里没有解决这两个问题。
+
+[16 态表与复核说明](research/tm16-signal97/README.md) · [官网目标](research/tm16-signal97/src/Task16.lean) · [信号定理](research/tm16-signal97/src/StateSignal.lean) · [193 步限制](research/tm16-signal97/src/Barrier.lean) · [Lean 内核重放记录](research/tm16-signal97/logs/check.log)
+
+**只看两次状态。** 在 dukedomlyx 与 OpenAI Codex 的 [17 态验收表](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/18907f35d5d7f9b31c3ae4941987166c03a012dc)上，把 O 合并进 B。从状态 0 和双向全零带出发，存在时刻 t 使状态为 15、两步后为 0，当且仅当存在偶数哥德巴赫反例。若首次出现这个信号，t+1 时带上的 1 连成一段，段长加 2 就是最小反例 n，且 n² + 668 ≤ 4t。外部观察者只看这两次状态便可识别信号。
+
+**直接删指令为什么不行。** 这张表的 32 项转移在前 190 步全部执行过。[删去任意非空的一组指令](research/tm16-signal97/src/Pruning.lean)并保持其余指令不动，机器都会过早停机，违反官网对反例大小的要求。
+
+**换一张表能保留多少步。** 若要求有未定义指令，且前 193 步的写入位和移动方向与验收表相同，忽略状态改名后恰有 [24 张表](research/tm16-signal97/tables203.txt)。其中 16 张在 203 至 444 步之间过早停机，另 8 张向右漂移，永不停机。在会停机的机表中，[最长可匹配 204 步](research/tm16-signal97/src/Maximum.lean)。若坚持前 193 步一致，满足官网目标的机器存在性就等价于强哥德巴赫猜想。官网允许改变这些步骤，结论只限制这一类设计。
+
+**两条独立的压缩研究。** 保留原试除核心的 20 项方程，最少需要 [10 态](research/tm16-core97/README.md)。再要求 C 读 w 时左移或停机，最少需要 11 态。另一条路线合并 C 和 M，允许改变 D0 和两个编码位，[260 张表](research/tm16-merge97/README.md)中没有一张能同时保留原来的右试除入口和换行条件。
+
+---
+
 ## R96 · 17 态空带真停机题已验收，最小反例的读法与二次时间界
 
 > [!IMPORTANT]

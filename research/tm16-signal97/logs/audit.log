@@ -1,0 +1,20 @@
+The 16-state table agrees with the listed source on 205 writes and moves.
+state 0 first reads 0 and 1 at 0 27
+state 1 first reads 0 and 1 at 8 7
+state 2 first reads 0 and 1 at 26 25
+state 3 first reads 0 and 1 at 34 10
+state 4 first reads 0 and 1 at 16 13
+state 5 first reads 0 and 1 at 1 2
+state 6 first reads 0 and 1 at 4 63
+state 7 first reads 0 and 1 at 5 51
+state 8 first reads 0 and 1 at 6 53
+state 9 first reads 0 and 1 at 17 20
+state 10 first reads 0 and 1 at 73 9
+state 11 first reads 0 and 1 at 56 54
+state 12 first reads 0 and 1 at 58 3
+state 13 first reads 0 and 1 at 189 74
+state 14 first reads 0 and 1 at 11 21
+state 15 first reads 0 and 1 at 12 24
+Both forms of the external signal agree in all four local cases.
+Stops before step 580. None denotes no stop observed within this finite window.
+Counter({None: 8, 208: 4, 203: 4, 204: 4, 237: 2, 444: 2})

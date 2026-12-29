@@ -1,0 +1,115 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking Observations
+replaying Observations
+checking Rules
+replaying Rules
+checking Replay
+replaying Replay
+checking NoExtension
+'TM17.Bound16.noExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NoExtension
+checking Bound
+'TM17.Bound16.endSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Bound
+checking Run16
+'TM17.Bound16.stop204' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Run16
+checking Maximum
+'TM17.Bound16.cap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bound16.forcedTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Maximum
+checking Task16
+'TM17.Bound16.sameGoal' depends on axioms: [propext]
+'TM17.Bound16.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Bound16.restrictedIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Task16
+checking Prefix203
+'TM17.Prefix203.exactStop' depends on axioms: [propext, Quot.sound]
+'TM17.Prefix203.drift' depends on axioms: [propext, Quot.sound]
+replaying Prefix203
+checking Prefix203Bounds
+'TM17.Prefix203.sound_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Prefix203.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Prefix203Bounds
+checking Prefix203Orbit
+'TM17.Prefix203.neverRepeats' depends on axioms: [propext, Quot.sound]
+replaying Prefix203Orbit
+checking Prefix203Compare
+'TM17.Prefix203.first203' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Prefix203.first204' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Prefix203.correctExactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Prefix203.nonrepeating' depends on axioms: [propext, Quot.sound]
+replaying Prefix203Compare
+checking Prefix203Distinct
+'TM17.Prefix203.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Prefix203Distinct
+checking AtlasData
+replaying AtlasData
+checking AtlasRules
+replaying AtlasRules
+checking AtlasReplay
+replaying AtlasReplay
+checking AtlasProof
+'TM17.Atlas.exhausted' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AtlasProof
+checking AtlasBound
+'TM17.Atlas.classifyWord' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AtlasBound
+checking AtlasRun
+replaying AtlasRun
+checking AllTables
+'TM17.Atlas.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying AllTables
+checking Barrier
+'TM17.Atlas.times' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Atlas.certifiedBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Atlas.mustDiffer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Atlas.prefixIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Barrier
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking RowClock
+'TM17.RowClock.charge' depends on axioms: [propext, Quot.sound]
+replaying RowClock
+checking LeastOutput
+'TM17.RowClock.firstBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.RowClock.leastHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LeastOutput
+checking Decode17
+'TM17.RowClock.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.RowClock.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.RowClock.exactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Decode17
+checking Monitor
+replaying Monitor
+checking Signal16
+'TM17.Local16.original' depends on axioms: [propext, Quot.sound]
+'TM17.Local16.localGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local16.noSignalIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local16.exactShift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local16.readOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Signal16
+checking Slots
+'TM17.Local16.visited' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Slots
+checking Pruning
+'TM17.Local16.deleted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local16.cannotPrune' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Pruning
+checking StateSignal
+'TM17.Local16.tapeFree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local16.stateGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local16.firstMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StateSignal
+checking Adjacent
+'TM17.Local16.earlyPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Local16.shortIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Adjacent
+kernel replay complete

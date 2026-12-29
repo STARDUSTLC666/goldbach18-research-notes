@@ -1,0 +1,5 @@
+v = 0  r = 0  D0 and first visit times = {'0RB': 3, '0RF': 5, '0RN': 3, '0RO': 3}
+v = 0  r = 1  D0 and first visit times = {'0LA': 5, '0RB': 3, '0RF': 5, '0RN': 3, '0RO': 3}
+v = 1  r = 0  D0 and first visit times = {'0RB': 3, '0RO': 3}
+v = 1  r = 1  D0 and first visit times = {'0RB': 3, '0RO': 3}
+Checked 260 tables, 13 first entries. No ordinary B0 on the second input through step 60.

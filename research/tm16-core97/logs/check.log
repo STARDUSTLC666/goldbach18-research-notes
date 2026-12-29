@@ -1,0 +1,28 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking TwoProbe16
+'TM16.TwoProbe.hasCore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.TwoProbe.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.TwoProbe.noSixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.TwoProbe.official' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.TwoProbe.oneTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.TwoProbe.twoSteps' depends on axioms: [propext]
+'TM16.TwoProbe.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.TwoProbe.blankMarked' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.TwoProbe.oneStep' does not depend on any axioms
+replaying TwoProbe16
+checking CoreSize16
+'TM16.CoreSize.classify' depends on axioms: [propext]
+'TM16.CoreSize.ten' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.CoreSize.eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.CoreSize.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.CoreSize.sharpK' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.CoreSize.sharp11' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoreSize16
+checking CoreTrap16
+'TM16.CoreSize.noStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.CoreSize.stopAny' depends on axioms: [propext, Quot.sound]
+'TM16.CoreSize.tenStops' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CoreTrap16
+kernel replay complete

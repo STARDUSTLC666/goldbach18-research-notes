@@ -1,0 +1,22 @@
+Official rows match. State / blank / marked at origin
+A 0R.0R 1R.0R
+B 0L.1L 1R.0L
+C 1L.1R 1L.0L
+D 0R.0L 1L.1L
+E 0L.0R 0R.1L
+F 1R.1R 1L.0R
+G 0L.1L 0L.0L
+H 1L.0R 1L.1L
+I 0R.0R 0R.0R
+J 0R.0R 0R.1L
+K 0R.1R 0R.0R
+L 0R.1R 1R.0R
+M 0R.0L 1L.0L
+N 1R.1R 1R.0L
+O halt 1R.0L
+P 1L.0L 1R.1L
+Q 0L.0L 0L
+Official two-step criterion: 16 / 64 ordered pairs separate
+Two fixed three-step tests separate all 17 ports in 64 variants
+Bare core aliases over all 64 variants: C=M, also C=K iff w=v
+Hard variant: two steps cannot separate J and L on any neighborhood

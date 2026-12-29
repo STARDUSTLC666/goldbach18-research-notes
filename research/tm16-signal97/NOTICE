@@ -1,0 +1,30 @@
+R97. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The 17-state transition table and proof are due to dukedomlyx with
+OpenAI Codex. src/TmGoldbach17BlankSearch.lean is the original source
+from the Goldbach project, commit 18907f35d5d7f9b31c3ae4941987166c03a012dc,
+blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+The source credits Teruhashisama, Google DeepMind Cryptids, skayla2007,
+and the Next17, Queue16, Ribbon14 and Cut studies by STARDUSTLC666.
+All original credits are retained. The 16-state quotient differs from
+that source by merging O into B and renumbering the last two states.
+
+RowClock, LeastOutput and Decode17 are from this repository's R96.
+The trace certificates, proof readers and classification arguments adapt
+the R93 trace work of STARDUSTLC666 and the representative-time approach
+of cyanseek in discussion 15484.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20861599
+For the present 16-state question the reference machine, observations,
+representative times, transition constraints and complete classification
+have changed. Tape68 is reused from R93. It adapts FastCoreSkeleton and
+the relative tape conventions of Google DeepMind Cryptids.
+https://github.com/google-deepmind/cryptids/blob/e525a72eafd243c034206e4a1ac2220f63661518/Cryptids/Goldbach19.lean
+Copyright (c) 2026 Google LLC. All rights reserved. Apache-2.0.
+
+Bound16.PublicGoal transcribes the official public problem for comparison.
+https://www.goldbach.tech/api/task?lemma=L-goldbach-tm-goldbach16-blank-search
+The auxiliary local signal and restricted prefix theorems do not solve
+the unrestricted halting challenge. Lean, Mathlib, Python, python-sat
+and CaDiCaL are separate dependencies under their own licenses.
