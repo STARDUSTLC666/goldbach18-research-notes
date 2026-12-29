@@ -1,0 +1,19 @@
+R100. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The 17-state transition table and proof are due to dukedomlyx with
+OpenAI Codex. src/TmGoldbach17BlankSearch.lean is the original source
+from the Goldbach project, commit 18907f35d5d7f9b31c3ae4941987166c03a012dc,
+blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+The source credits Teruhashisama, Google DeepMind Cryptids, skayla2007,
+and the Next17, Queue16, Ribbon14 and Cut studies by STARDUSTLC666.
+The original credits are retained.
+
+Fast20 and Number20 adapt the R99 search proofs for a local Q gate
+and a different blank initialization. The R99 proof adapts the 17-state
+work above. Gate and BootA/B/C concern 19-state preservation
+constraints on the R99 table. Exhaust uses the finite arithmetic
+certificate in R99 Prune, originally from R97 Prefix203Bounds.
+This conditional lower bound and reference construction do not solve
+the 16-state public problem. Lean, Mathlib and Python are dependencies.

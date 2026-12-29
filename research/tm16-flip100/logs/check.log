@@ -1,0 +1,93 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+proof 192053 Counter({'T': 84564, 'X': 30272, 'N': 28961, 'F': 27079, 'S': 11233, 'U': 5514, 'B': 3164, 'H': 1246, 'A': 14, 'L': 6}) Counter({'calls': 3254, 'full': 6})
+short 827785 Counter({'T': 305708, 'X': 176296, 'F': 120308, 'N': 67449, 'S': 65136, 'B': 51182, 'U': 36066, 'L': 4434, 'H': 1193, 'A': 13}) Counter({'calls': 64598, 'full': 4434})
+proof.cert: OK
+short.cert: OK
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking Polarity
+replaying Polarity
+checking Wheel
+'TM100.Flip.fullTrial' depends on axioms: [propext, Quot.sound]
+replaying Wheel
+checking Scan
+'TM100.Flip.leftTrial' depends on axioms: [propext, Quot.sound]
+'TM100.Flip.rightBack' depends on axioms: [propext, Quot.sound]
+replaying Scan
+checking ScanSearch
+'TM100.Flip.sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ScanSearch
+checking Advance
+'TM100.Flip.auxiliary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM100.Flip.gather' depends on axioms: [propext, Quot.sound]
+'TM100.Flip.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Advance
+checking BootH
+'TM100.Flip.boot' does not depend on any axioms
+replaying BootH
+checking TrueRows
+'TM100.Flip.finalStep' depends on axioms: [propext, Quot.sound]
+'TM100.Flip.openRow' depends on axioms: [propext, Quot.sound]
+'TM100.Flip.visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TrueRows
+checking Truth
+'TM100.Flip.blankGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Truth
+checking FinGate
+'TM100.Flip.numberedGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying FinGate
+checking Observed
+replaying Observed
+checking Counting
+replaying Counting
+checking ReadTree
+replaying ReadTree
+checking Unfold174
+'FlipBound.noExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Unfold174
+checking Exclude174
+'FlipBound.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Exclude174
+checking Emit
+'FlipBound.actual174' does not depend on any axioms
+'FlipBound.achieved' depends on axioms: [propext]
+replaying Emit
+checking Sharp174
+'FlipBound.noHole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlipBound.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Sharp174
+checking LeastGate
+'TM100.Flip.numberedOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying LeastGate
+checking Boundary
+'FlipBound.lower16' depends on axioms: [propext]
+'FlipBound.prefix126' depends on axioms: [propext]
+'FlipBound.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlipBound.entireRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Boundary
+checking UseAll
+'FlipBound.use34' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying UseAll
+checking Rules121
+replaying Rules121
+checking Reader121
+replaying Reader121
+checking Unfold121
+'Cut16.noExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Unfold121
+checking Exclude121
+'Cut16.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Exclude121
+checking Cutoff16
+'FlipBound.cutoff16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlipBound.use32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlipBound.range16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlipBound.range17' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Cutoff16
+checking PublicLimit
+'FlipBound.Web.same' depends on axioms: [propext]
+'FlipBound.Web.iffStrong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlipBound.Web.divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'FlipBound.Web.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PublicLimit
+kernel replay complete

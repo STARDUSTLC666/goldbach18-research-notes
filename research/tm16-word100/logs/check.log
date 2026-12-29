@@ -1,0 +1,37 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Cascade
+'TM16.Bridge.cascadeFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Cascade
+checking Witness
+'TM16.Bridge.bothPoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Witness
+checking Collide
+'TM16.Bridge.twins' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.sameStates' depends on axioms: [propext, Quot.sound]
+'TM16.Bridge.earlyWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Collide
+checking Parity
+'TM16.Bridge.wordZip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.warnMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Parity
+checking ParityRows
+'TM16.Bridge.phase_visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.phase_signalGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ParityRows
+checking Synchronize
+'TM16.Bridge.sync' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.pureFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Synchronize
+checking Control
+'TM16.Bridge.matchesGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.firstSame' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.firstMatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Control
+checking Length
+'TM16.Bridge.atFirst' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.rawBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Length
+checking Stream
+'TM16.Bridge.onlineIff' depends on axioms: [propext, Quot.sound]
+replaying Stream
+kernel replay complete

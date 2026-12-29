@@ -1,0 +1,17 @@
+R100. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The R99 blank-machine construction and proofs in ../tm16-local99
+retain the original 17-state solution by dukedomlyx with OpenAI Codex
+and its attribution. See ../tm16-local99/NOTICE and the original source
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+
+Cascade, Witness and Collide use the R99 proof of reaching the first
+unary output. Parity adapts our R98 state-word method. ParityRows is
+regenerated from R99 using gen.py to replace the observer's test and
+adapt the proof of passing each row. Synchronize, Control and Length
+use that observer to recover the least bad even number by counting
+control labels. Code for timing and progression uses proof methods
+from R96 and R99. The underlying 16-state machine is unchanged and
+is total. This is not a solution of the official true-halting task.
+Lean, Mathlib and Python remain separate dependencies.

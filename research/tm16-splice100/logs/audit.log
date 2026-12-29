@@ -1,0 +1,10 @@
+Original 17-state table passes all four tests.
+free ['B0', 'F1', 'C0', 'C1', 'O1'] tests [0, 1, 2, 3] total 1160290625 {'halt': 21677993, 'escape': 1136821112, 'loop': 1791520}
+free ['F1', 'C0', 'Q1', 'O1'] tests [3, 2] total 17850625 {'halt': 1422416, 'escape': 16139539, 'loop': 288670}
+free ['B0', 'F1', 'C0', 'C1', 'O1', 'Q1'] tests [0, 1, 2, 3] total 75418890625 {'halt': 1475347986, 'escape': 73780712419, 'loop': 162830220}
+{'F1': '1LC'} [('ok', 2), ('ok', 2), ('escape', 2), ('ok', 5)]
+{'F1': '1LC', 'C0': '0RB'} [('ok', 2), ('ok', 2), ('ok', 5), ('loop', 2)]
+{'C0': '1LN', 'C1': '1LF', 'F1': '1LG'} [('escape', 2), ('escape', 2), ('ok', 1), ('ok', 7)]
+{'F1': '1LO', 'O0': '0RB', 'O1': '1LG'} [('ok', 2), ('ok', 2), ('ok', 5), ('ok', 5)]
+Extended windows
+free ['B0', 'F1', 'C0', 'C1', 'O1', 'Q1'] tests [0, 1, 2, 3] total 75418890625 {'halt': 4594748506, 'escape': 70227315147, 'loop': 596826972}

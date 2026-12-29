@@ -1,0 +1,20 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Splice
+'Splice100.sound' depends on axioms: [propext, Quot.sound]
+replaying Splice
+checking Short
+'Splice100.gate' depends on axioms: [propext]
+replaying Short
+checking Contradiction
+'Splice100.noSplice' depends on axioms: [propext, Quot.sound]
+replaying Contradiction
+checking Pair
+'Splice100.noPair' depends on axioms: [propext, Quot.sound]
+replaying Pair
+checking Witness
+'Splice100.noWrapNeeded' depends on axioms: [propext, Quot.sound]
+'Splice100.noGrowNeeded' depends on axioms: [propext, Quot.sound]
+'Splice100.twoLive' depends on axioms: [propext, Quot.sound]
+'Splice100.allLive' depends on axioms: [propext, Quot.sound]
+replaying Witness
+kernel replay complete

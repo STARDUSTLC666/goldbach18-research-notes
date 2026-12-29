@@ -1,0 +1,14 @@
+R100. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The original 17-state machine in audit.py and the fixed transitions in
+Splice.lean come from the solution of dukedomlyx with OpenAI Codex.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+The source credits Teruhashisama, Google DeepMind Cryptids, skayla2007,
+and the Next17, Queue16, Ribbon14 and Cut studies by STARDUSTLC666.
+
+The protected-window checker in Splice.lean adapts our previous
+research/tm16-window98/src/Ports16.lean with different ports, tests,
+orientation and branching. The result is conditional on those local
+contracts and does not solve the general 16-state task.
+Lean and Python are separate dependencies.

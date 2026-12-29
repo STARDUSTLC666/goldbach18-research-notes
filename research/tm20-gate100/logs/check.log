@@ -1,0 +1,38 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Using the compiled accepted 17-state module. Sources matched by cmp.
+replaying TmGoldbach17BlankSearch
+checking Fast20
+'TM20.Fast.returnOK' does not depend on any axioms
+'TM20.Fast.boot' does not depend on any axioms
+'TM20.Fast.goal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Fast20
+checking Number20
+'TM20.Fast.numberedGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Number20
+checking Gate
+'TM19.Gate.narrow' depends on axioms: [propext]
+'TM19.Gate.localGate' does not depend on any axioms
+replaying Gate
+checking BootA
+'TM19.Gate.all0' depends on axioms: [propext, Quot.sound]
+'TM19.Gate.all1' depends on axioms: [propext, Quot.sound]
+'TM19.Gate.all2' depends on axioms: [propext, Quot.sound]
+'TM19.Gate.all3' depends on axioms: [propext, Quot.sound]
+replaying BootA
+checking BootB
+'TM19.Gate.all4' depends on axioms: [propext, Quot.sound]
+replaying BootB
+checking BootC
+'TM19.Gate.all5' depends on axioms: [propext, Quot.sound]
+'TM19.Gate.all6' depends on axioms: [propext, Quot.sound]
+'TM19.Gate.all7' depends on axioms: [propext, Quot.sound]
+'TM19.Gate.all8' depends on axioms: [propext, Quot.sound]
+replaying BootC
+checking Exhaust
+'TM19.Gate.outside' depends on axioms: [propext]
+'TM19.Gate.early' depends on axioms: [propext, Quot.sound]
+'TM19.Gate.impossible44' depends on axioms: [propext, Quot.sound]
+'TM19.Gate.sharp' depends on axioms: [propext, Quot.sound]
+'TM19.Gate.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Exhaust
+kernel replay complete

@@ -1,0 +1,25 @@
+R100. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The 17-state transition table and proof are due to dukedomlyx with
+OpenAI Codex. src/TmGoldbach17BlankSearch.lean is the original source
+from the Goldbach project, commit 18907f35d5d7f9b31c3ae4941987166c03a012dc,
+blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+The source credits Teruhashisama, Google DeepMind Cryptids, skayla2007,
+and the Next17, Queue16, Ribbon14 and Cut studies by STARDUSTLC666.
+The original credits are retained.
+The R100 table changes the trial polarity and start of our R99 table,
+and adds a two-state gate. Wheel, Scan, ScanSearch and Advance adapt the
+search and arithmetic from R99 and the credited 17-state development.
+FinGate and LeastGate adapt the numbering, clock and output proofs from
+our earlier work. The certificate generator and Lean proof calculus
+adapt R97 to a new word, new anchors and a new missing-instruction test.
+
+PublicLimit adapts the finite certificate from R99 Prune, and quotes the
+public 16-state theorem from goldbach.tech, accessed 2026-12-29.
+https://www.goldbach.tech/api/task?lemma=L-goldbach-tm-goldbach16-blank-search
+
+This construction has 18 control states. It does not establish the public
+16-state blank-search theorem and does not resolve Goldbach's conjecture.
+Lean, Mathlib and Python remain separate dependencies.

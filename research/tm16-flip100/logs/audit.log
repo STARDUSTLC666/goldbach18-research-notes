@@ -1,0 +1,10 @@
+H startup at t=246: M [-2, -1, 0, 2, 3, 4]
+381 octal digits match Observed.lean
+18 and fused 17 agree on writes and directions for 250000 steps
+alternative D startup halts prematurely at t=11
+synthetic n=8 advance after 17 moves: M [-4, -3, -2, -1, 0, 2, 3, 4]
+synthetic n=8 failure after 17 moves: X [-8, -7, -6, -5, -4, -3, -2]
+197 synthetic pairs of exits agree, even n=8..400
+near17 matched moves 173 missing slots 1 first difference action
+total16 matched moves 126 missing slots 0 first difference action
+near16 matched moves 120 missing slots 1 first difference action

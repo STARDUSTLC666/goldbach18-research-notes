@@ -1,6 +1,26 @@
 # Goldbach 18-State Turing Machine Research Notes (`L-goldbach-tm-goldbach18-behavior-challenge`)
 ---
 
+## R100 · 16 态保留停机格能复现到哪一步
+
+**对本次构造的空带轨迹，16 态且至少有一个未定义指令时，最多可复现前 120 步的写入和移动。17 态在同样条件下，最多复现 173 步。** 两个长度都有机表达到。Lean 还证明，凡是能再匹配一步的同规模机表，在这段运行中就已经读遍了全部 32 或 34 条指令。候选可以完全重写机表、改状态名和初态。
+
+[构造和证明说明](research/tm16-flip100/README.md) · [16 态界](research/tm16-flip100/src/Cutoff16.lean) · [17 态界及三张短前缀机表](research/tm16-flip100/src/Boundary.lean) · [全部指令的实际访问](research/tm16-flip100/src/UseAll.lean) · [内核重放](research/tm16-flip100/logs/check.log)
+
+**轨迹来自一张新的 18 态真停机表。** 在 R99 的 16 态搜索中改动试除标记和启动，加入两态，利用连续 1 的奇偶性和结束处的下一格区分换行与耗尽。全零双向带、初态 0，机器停机当且仅当有偶数哥德巴赫反例。若执行 t 步后停机，纸带上恰有连续 n−1 个 1，n 是最小反例，且 n²+948 ≤ 4t。[停机等价](research/tm16-flip100/src/FinGate.lean) · [最小反例与时间界](research/tm16-flip100/src/LeastGate.lean)
+
+[官网 16 态题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach16-blank-search)仍要求至多 16 个工作态和真正的缺指令停机。当前构造超出两态。保留停机格且能执行 121 步的 16 态方案必须在前 121 步中改变写入或移动。这个限制只针对这条具体轨迹。一般的 16 态问题和强哥德巴赫猜想仍未解决。已验收的 [17 态工作](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/18907f35d5d7f9b31c3ae4941987166c03a012dc)来自 dukedomlyx 与 OpenAI Codex。
+
+**与官网原题的关系**　[PublicLimit](research/tm16-flip100/src/PublicLimit.lean) 逐项对齐了官网命题。若额外规定保留这张表前 k 步的写位和移动，且 121 ≤ k ≤ 126，受限题就等价于强哥德巴赫猜想。满足前缀的 16 态表只能是全部指令都有定义的表，永不停机。反过来，若已知猜想成立，一张匹配 126 步的全定义表即可作证。官网没有规定轨迹。
+
+### 三项并行结果
+
+* [R99 只看状态的判据](research/tm16-word100/README.md)　外部观察者只需记住最近 9 个状态和两个布尔值。首次匹配 `MOP.{6}(PP)+Q` 时，末段 P 的个数等于最小反例。原 16 态表本身始终运行。
+* [保留 31 条动作的读回方案](research/tm20-gate100/README.md)　固定两步停机、五步恢复的协议及 (4,4) 入口后，20 态可实现，19 态无法启动到该入口。这说明为何要调整 R99 的其他动作。
+* [从验收表删去 M 的局部测试](research/tm16-splice100/README.md)　固定其余动作和窗口，允许五格任意改写，仍无法同时完成四个指定动作。另有四格排除证明，六格扩展仅为程序枚举。
+
+---
+
 ## R99 补充 · 两格信号的第四次匹配直接给出最小反例
 
 **无需改动 R99 的 16 态表。** 从全零带起，在状态 15 只看当前格为 1、右侧第 2 格为 0。前三次匹配恰好在第 11、24、83 步。Lean 证明第四次匹配出现当且仅当存在偶数哥德巴赫反例。届时纸带上连续 1 的个数就是最小反例。
