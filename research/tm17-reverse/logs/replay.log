@@ -1,0 +1,72 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking ReverseCore
+'TM17.Reverse.dispatch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Reverse.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ReverseCore
+checking ReverseReject
+'TM17.Reverse.leftBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Reverse.rightBad' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Reverse.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ReverseReject
+checking ReverseEnd
+'TM17.Reverse.exhausted' depends on axioms: [propext, Quot.sound]
+'TM17.Reverse.stop' depends on axioms: [propext]
+'TM17.Reverse.forever' depends on axioms: [propext]
+replaying ReverseEnd
+checking ReverseFour
+'TM17.Reverse.viewFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Reverse.generate' depends on axioms: [propext, Quot.sound]
+'TM17.Reverse.launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ReverseFour
+checking ReverseRow
+'TM17.Reverse.noPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Reverse.found' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ReverseRow
+checking ReverseSpec
+'TM17.Reverse.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Reverse.singleRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Reverse.clockBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Reverse.blankLive' depends on axioms: [propext, Quot.sound]
+replaying ReverseSpec
+checking ReverseZero
+'TM17.Reverse.exactClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Reverse.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Reverse.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Reverse.sample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Reverse.blankNever' depends on axioms: [propext, Quot.sound]
+replaying ReverseZero
+kernel replay complete

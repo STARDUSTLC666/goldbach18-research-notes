@@ -1,0 +1,13 @@
+All 34 actions agree with the Lean source.
+100 independent three-mark launches checked, even n from 6 through 204.
+n=  6  entry        39  first hit   3+ 3  D       106  marks [-11, -10, -5]
+n=  8  entry       179  first hit   5+ 3  D       340  marks [-13, -12, -5]
+n= 10  entry       455  first hit   7+ 3  D       798  marks [-15, -14, -5]
+n= 12  entry       963  first hit   7+ 5  D      1956  marks [-17, -16, -7]
+n= 14  entry      2133  first hit  11+ 3  D      3204  marks [-19, -18, -5]
+n= 24  entry     19467  first hit  19+ 5  D     29388  marks [-29, -28, -7]
+n= 98  entry   9999137  first hit  79+19  D  13467568  marks [-103, -102, -21]
+n=100  entry  13510653  first hit  97+ 3  D  14035076  marks [-105, -104, -5]
+Consecutive growth from 6 through 100, pairs 126 right composites 2 all 34 slots visited.
+Independent odd row 11 reaches B/M cycle at 1547
+Blank trajectory agrees with left drift for 100 checkpoints.

@@ -1,4 +1,35 @@
 # Goldbach 18-State Turing Machine Research Notes (`L-goldbach-tm-goldbach18-behavior-challenge`)
+---
+
+## R90 重点成果 · Relay17 双标记哥德巴赫搜索
+
+> [!IMPORTANT]
+> **固定一张 17 态二符号表，完整配置永不重复，当且仅当强哥德巴赫猜想成立。**
+>
+> 初态 0，读头在原点，双向带只在 +9、+10 写 1。若第 t 步与某个更早时刻配置相同，必有偶数反例满足 **4≤n<t**。配置包括状态和以读头为原点的整条纸带。
+>
+> **[主定理 twoMarkResult](research/tm17-relay90/src/RelayResult.lean) · [转移表](research/tm17-relay90/table.txt) · [证明导读与复核](research/tm17-relay90/README.md) · [内核重放](research/tm17-relay90/logs/check.log)**
+
+**结论范围**　这证明了二者等价。强哥德巴赫猜想仍未证明。[官网 17 态题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach17-blank-search)要求全零带起步和遇到反例真停机。Relay17 需要预写输入，34 条转移全部有定义，整行无解时进入循环。尚未交卷。
+
+### 这张表的新做法
+
+* **399 步进入 (7,3)**。[启动定理](research/tm17-relay90/src/RelaySeed.lean) 从状态 0 的两个相邻标记出发，随后自行搜索 10、12、14 等偶数。4、6、8 已单独给出分解。[两标记下界](research/tm17-relay90/src/RelaySparse.lean) 允许任意初态和时间。固定这张表，至多一个标记无法进入任何 p≥1 的标准数对入口。
+* **三段换行**。任一侧为合数时转到 (p−2,q+2)。两侧为素数时，令 n=p+q、c 为小于 p 的奇素数个数。机器在带上[自行计数再合并](research/tm17-relay90/src/RelayTriple.lean)，从 (n−1−2c, 3+2c) 开始搜索 n+2。[模 210 估计](research/tm17-relay90/src/RestartWheel.lean)与[覆盖证明](research/tm17-relay90/src/RestartCover.lean)保证若新行有解，就不会跳过所有分解。
+* **按纸带上 1 的数量限制重复时间**。[RelayTwo](research/tm17-relay90/src/RelayTwo.lean) 证明每个已到达的 n 行入口都有 n+2 个 1。若第 t 步重复，则此后所有配置都曾在 t 之前出现，至多有 t+1 个 1。由逐行推进得到 n<t 的反例。
+* **独立复算**。[模拟记录](research/tm17-relay90/logs/audit.log)中第 98 行从 (65,33) 出发找到 61+37，第 19,367,589 步进入 102 行。有限模拟用于复查带形和时刻。
+
+仓库 R85 的 Next17 已有另一张单标记等价机。Relay17 的主要进展在于三段换行、动态起点的全称覆盖证明，以及对固定表进入指定带形所需标记数的精确下界。
+
+### 同期独立构造
+
+| 机器 | 经 Lean 验证的结果 |
+|---|---|
+| [Pivot17](research/tm17-pivot/README.md) | 三个标记在 −9、−8、−5，39 步进入第 6 行。此后用双块合并换行。强哥德巴赫等价于轨迹永不重复，也等价于任意晚仍会访问 D。若有反例，最小反例处进入最小周期为 2 的循环 |
+| [Reverse17](research/tm17-reverse/README.md) | 任意 n≥4，从四个标记经 3n+5 步进入 (n−2,2)。无分解时真停，有分解时保留左项最大的解后右漂。每次判定一个预写输入 |
+
+以上三包共 57 条 Lean 4.36.0 模块重放记录，去重后 45 个模块。附独立复算、日志、来源及校验清单。
+---
 
 > **范围声明 / Scope Disclaimer**
 > 本仓库为 [CGandGameEngineLearner/goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs) 研究题 `L-goldbach-tm-goldbach18-behavior-challenge`（[Discussion #9250](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/9250)）的**阶段性公开研究笔记、Lean 4.36.0 形式化组件与精确障碍图谱**。

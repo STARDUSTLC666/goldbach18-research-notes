@@ -1,0 +1,96 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking PivotCore
+'TM17.Pivot.left' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.doublePrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.total' depends on axioms: [propext]
+replaying PivotCore
+checking PivotReturn
+'TM17.Pivot.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PivotReturn
+checking PivotMerge
+'TM17.Pivot.reload' depends on axioms: [propext, Quot.sound]
+'TM17.Pivot.restore' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.success' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PivotMerge
+checking PivotLine
+'TM17.Pivot.exhausted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.tailLoop' depends on axioms: [propext]
+'TM17.Pivot.reachLane' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PivotLine
+checking PivotSeed
+'TM17.Pivot.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.launch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PivotSeed
+checking PivotTrack
+'TM17.Pivot.stage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.blankRun' depends on axioms: [propext, Quot.sound]
+'TM17.Pivot.noStop' depends on axioms: [propext]
+replaying PivotTrack
+checking PivotBound
+'TM17.Pivot.noRepeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.outputBound' depends on axioms: [propext, Quot.sound]
+replaying PivotBound
+checking PivotResult
+'TM17.Pivot.reportPeriod' depends on axioms: [propext, Quot.sound]
+'TM17.Pivot.periodTwo' depends on axioms: [propext, Quot.sound]
+'TM17.Pivot.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.oneSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.strongGoldbach' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PivotResult
+checking PivotCycle
+'TM17.Pivot.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.exactPeriod' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PivotCycle
+checking PivotSpec
+'TM17.Pivot.tripleEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.fixedStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.exactStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.everyDefined' depends on axioms: [propext]
+'TM17.Pivot.genuineBlank' depends on axioms: [propext, Quot.sound]
+replaying PivotSpec
+checking PivotRead
+'TM17.Pivot.firstHit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.rowMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.milestone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Pivot.returnD' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PivotRead
+kernel replay complete

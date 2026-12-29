@@ -1,0 +1,143 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking RestartCount
+replaying RestartCount
+checking RelayCore
+'TM17.Relay.launch' depends on axioms: [propext, Quot.sound]
+'TM17.Relay.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.inside' depends on axioms: [propext, Quot.sound]
+'TM17.Relay.outside' depends on axioms: [propext, Quot.sound]
+'TM17.Relay.fuse' depends on axioms: [propext, Quot.sound]
+replaying RelayCore
+checking RelayPair
+'TM17.Relay.badLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.badRight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.badMiddle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.closeThird' depends on axioms: [propext, Quot.sound]
+'TM17.Relay.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RelayPair
+checking RelayTriple
+'TM17.Relay.merge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.advanceExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.advance' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RelayTriple
+checking RelayCycle
+'TM17.Relay.joined' depends on axioms: [propext, Quot.sound]
+'TM17.Relay.repeatBlock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.total' depends on axioms: [propext]
+replaying RelayCycle
+checking RelayBlank
+'TM17.Relay.Blank.all' depends on axioms: [propext, Quot.sound]
+'TM17.Relay.Blank.noPair' depends on axioms: [propext, Quot.sound]
+replaying RelayBlank
+checking RelayRigid
+'TM17.Relay.Rigid.observations' depends on axioms: [propext]
+'TM17.Relay.Rigid.rigid' depends on axioms: [propext, Quot.sound]
+replaying RelayRigid
+checking CutPair
+'TM17.Cut.coversFrom' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.keeps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Cut.uniqueCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CutPair
+checking RestartWheel
+'TM17.Restart.slots' depends on axioms: [propext]
+'TM17.Restart.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Restart.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Restart.coarse' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RestartWheel
+checking RestartCover
+'TM17.Restart.shortRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Restart.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Restart.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RestartCover
+checking RepeatSpan
+'TM17.Repeat.earlier' depends on axioms: [propext, Quot.sound]
+'TM17.Repeat.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Repeat.cycleFrom.repeat' depends on axioms: [propext, Quot.sound]
+replaying RepeatSpan
+checking RepeatSearch
+'TM17.Repeat.arrive' depends on axioms: [propext, Quot.sound]
+'TM17.Repeat.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Repeat.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RepeatSearch
+checking RepeatMarks
+'TM17.Repeat.few.after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Repeat.markLimit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RepeatMarks
+checking RelayView
+'TM17.Relay.Search.initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Search.width' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RelayView
+checking RelaySearch
+'TM17.Relay.Search.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Search.system' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Search.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RelaySearch
+checking RelaySeed
+'TM17.Relay.twinView' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.enterOne' depends on axioms: [propext]
+'TM17.Relay.twinBoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RelaySeed
+checking RelayTwo
+'TM17.Relay.Two.pairMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Two.arrive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Two.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Two.equivalence' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RelayTwo
+checking RelayBound
+'TM17.Relay.Sparse.casesTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Sparse.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RelayBound
+checking RelaySparse
+'TM17.Relay.Sparse.noPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Sparse.required' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.Sparse.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RelaySparse
+checking RelayResult
+'TM17.Relay.live' depends on axioms: [propext, Quot.sound]
+'TM17.Relay.twoMarkResult' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RelayResult
+checking RelaySmall
+'TM17.Relay.fromThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.fromFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Relay.shortEight' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying RelaySmall
+kernel replay complete

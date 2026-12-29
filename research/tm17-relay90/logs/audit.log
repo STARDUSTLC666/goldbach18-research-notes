@@ -1,0 +1,99 @@
+blank A→A@0 B→G@2 C→E@1 D→O@2 E→E@0 F→F@0 G→G@0 H→H@0 I→A@1 J→O@3 K→N@1 L→L@0 M→G@1 N→N@0 O→O@0 P→O@4 Q→O@1
+all 34 actions identified, final new action E0 at t=4141
+single-block cycles checked for 18 boundary inputs
+advance 3+3 → 5+3 steps=120
+advance 5+3 → 5+5 steps=316
+advance 7+3 → 5+7 steps=698
+advance 11+3 → 7+9 steps=2358
+advance 13+3 → 7+11 steps=4082
+advance 17+3 → 9+13 steps=9332
+advance 19+3 → 9+15 steps=14120
+advance 23+3 → 11+17 steps=26232
+advance 31+3 → 15+21 steps=77150
+advance 43+3 → 21+27 steps=255970
+n=6 start=3+3 hit=3+3 next=5+3 t=120
+n=8 start=5+3 hit=5+3 next=5+5 t=436
+n=10 start=5+5 hit=5+5 next=7+5 t=904
+n=12 start=7+5 hit=7+5 next=7+7 t=1806
+n=14 start=7+7 hit=7+7 next=9+7 t=3064
+n=16 start=9+7 hit=5+11 next=13+5 t=5934
+n=18 start=13+5 hit=13+5 next=9+11 t=10420
+n=20 start=9+11 hit=7+13 next=15+7 t=14458
+n=22 start=15+7 hit=11+11 next=15+9 t=23080
+n=24 start=15+9 hit=13+11 next=15+11 t=31806
+n=26 start=15+11 hit=13+13 next=17+11 t=42244
+n=28 start=17+11 hit=17+11 next=17+13 t=56268
+n=30 start=17+13 hit=17+13 next=19+13 t=72576
+n=32 start=19+13 hit=19+13 next=19+15 t=94332
+n=34 start=19+15 hit=17+17 next=23+13 t=123088
+n=36 start=23+13 hit=23+13 next=21+17 t=159616
+n=38 start=21+17 hit=19+19 next=25+15 t=196360
+n=40 start=25+15 hit=23+17 next=25+17 t=249098
+n=42 start=25+17 hit=23+19 next=27+17 t=307610
+n=44 start=27+17 hit=13+31 next=35+11 t=412556
+n=46 start=35+11 hit=29+17 next=29+19 t=550320
+n=48 start=29+19 hit=29+19 next=31+19 t=645338
+n=50 start=31+19 hit=31+19 next=31+21 t=761050
+n=52 start=31+21 hit=29+23 next=35+19 t=897892
+n=54 start=35+19 hit=31+23 next=35+21 t=1064822
+n=56 start=35+21 hit=19+37 next=43+15 t=1303742
+n=58 start=43+15 hit=41+17 next=35+25 t=1612876
+n=60 start=35+25 hit=31+29 next=41+21 t=1822524
+n=62 start=41+21 hit=31+31 next=43+21 t=2152784
+n=64 start=43+21 hit=41+23 next=41+25 t=2508126
+n=66 start=41+25 hit=37+29 next=45+23 t=2855528
+n=68 start=45+23 hit=37+31 next=47+23 t=3308154
+n=70 start=47+23 hit=47+23 next=43+29 t=3774706
+n=72 start=43+29 hit=43+29 next=47+27 t=4194148
+n=74 start=47+27 hit=43+31 next=49+27 t=4737158
+n=76 start=49+27 hit=47+29 next=49+29 t=5332386
+n=78 start=49+29 hit=47+31 next=51+29 t=5957162
+continuous run left failures=32 right failures=19 steps=5957162
+A, marks {9,10} reached P at 7 with 7+3 after 399
+two n=10 start=7+3 hit=7+3 next=5+7 t=1097
+two n=12 start=5+7 hit=5+7 next=9+5 t=1837
+two n=14 start=9+5 hit=7+7 next=9+7 t=3479
+two n=16 start=9+7 hit=5+11 next=13+5 t=6349
+two n=18 start=13+5 hit=13+5 next=9+11 t=10835
+two n=20 start=9+11 hit=7+13 next=15+7 t=14873
+two n=22 start=15+7 hit=11+11 next=15+9 t=23495
+two n=24 start=15+9 hit=13+11 next=15+11 t=32221
+two n=26 start=15+11 hit=13+13 next=17+11 t=42659
+two n=28 start=17+11 hit=17+11 next=17+13 t=56683
+two n=30 start=17+13 hit=17+13 next=19+13 t=72991
+two n=32 start=19+13 hit=19+13 next=19+15 t=94747
+two n=34 start=19+15 hit=17+17 next=23+13 t=123503
+two n=36 start=23+13 hit=23+13 next=21+17 t=160031
+two n=38 start=21+17 hit=19+19 next=25+15 t=196775
+two n=40 start=25+15 hit=23+17 next=25+17 t=249513
+two n=42 start=25+17 hit=23+19 next=27+17 t=308025
+two n=44 start=27+17 hit=13+31 next=35+11 t=412971
+two n=46 start=35+11 hit=29+17 next=29+19 t=550735
+two n=48 start=29+19 hit=29+19 next=31+19 t=645753
+two n=50 start=31+19 hit=31+19 next=31+21 t=761465
+two n=52 start=31+21 hit=29+23 next=35+19 t=898307
+two n=54 start=35+19 hit=31+23 next=35+21 t=1065237
+two n=56 start=35+21 hit=19+37 next=43+15 t=1304157
+two n=58 start=43+15 hit=41+17 next=35+25 t=1613291
+two n=60 start=35+25 hit=31+29 next=41+21 t=1822939
+two n=62 start=41+21 hit=31+31 next=43+21 t=2153199
+two n=64 start=43+21 hit=41+23 next=41+25 t=2508541
+two n=66 start=41+25 hit=37+29 next=45+23 t=2855943
+two n=68 start=45+23 hit=37+31 next=47+23 t=3308569
+two n=70 start=47+23 hit=47+23 next=43+29 t=3775121
+two n=72 start=43+29 hit=43+29 next=47+27 t=4194563
+two n=74 start=47+27 hit=43+31 next=49+27 t=4737573
+two n=76 start=49+27 hit=47+29 next=49+29 t=5332801
+two n=78 start=49+29 hit=47+31 next=51+29 t=5957577
+two n=80 start=51+29 hit=43+37 next=55+27 t=6695679
+two n=82 start=55+27 hit=53+29 next=53+31 t=7551321
+two n=84 start=53+31 hit=53+31 next=55+31 t=8374189
+two n=86 start=55+31 hit=43+43 next=61+27 t=9409115
+two n=88 start=61+27 hit=59+29 next=57+33 t=10658081
+two n=90 start=57+33 hit=53+37 next=61+31 t=11731649
+two n=92 start=61+31 hit=61+31 next=59+35 t=13023293
+two n=94 start=59+35 hit=53+41 next=65+31 t=14339451
+two n=96 start=65+31 hit=59+37 next=65+33 t=15978413
+two n=98 start=65+33 hit=61+37 next=65+35 t=17609289
+two n=100 start=65+35 hit=59+41 next=69+33 t=19367589
+two-mark run left failures=51 right failures=26 steps=19367589

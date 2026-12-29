@@ -1,0 +1,7 @@
+n 4 seed to row 17 total 47 left values [2]
+n 6 seed to row 23 total 147 left values [4, 3]
+n 11 seed to row 38 total 2026 left values [9, 8, 7, 6, 5, 4, 3, 2, 1]
+n 12 seed to row 41 total 1363 left values [10, 9, 8, 7]
+n 17 seed to row 56 total 9924 left values [15, 14, 13, 12, 11, 10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+n 25 seed to row 80 total 8155 left values [23]
+Both tables and four-mark launch agree for all n from 4 through 35.
