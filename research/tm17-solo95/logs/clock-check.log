@@ -1,0 +1,48 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking ShiftCost
+'TM17.Shift.sweepFloor' depends on axioms: [propext, Quot.sound]
+'TM17.Shift.oddTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftCost
+checking ShiftTimer
+'TM17.Shift.timedScan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shift.timedSearch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shift.timedAdvance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shift.atStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftTimer
+checking ShiftGrowth
+'TM17.Shift.startFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shift.spentFloor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shift.quartic' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftGrowth
+checking ShiftLast
+'TM17.Shift.beforeTrigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shift.bounce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shift.loopForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftLast
+checking ShiftExact
+'TM17.Shift.exactRepeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shift.firstRepeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shift.repeatBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftExact
+checking SoloTimer
+'TM17.Solo.scanTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.stageTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.atStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.synchrony' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SoloTimer
+checking SoloLast
+'TM17.Solo.beforeTrigger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.bounce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.loopForm' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SoloLast
+checking SoloExact
+'TM17.Solo.exactRepeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.firstRepeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.repeatBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SoloExact
+checking SoloMinimum
+'TM17.Solo.Minimum.verified' depends on axioms: [propext]
+'TM17.Solo.Minimum.noBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Solo.Minimum.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SoloMinimum
+kernel replay complete

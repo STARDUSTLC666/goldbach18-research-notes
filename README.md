@@ -57,6 +57,26 @@
 以上三包共 57 条 Lean 4.36.0 模块重放记录，去重后 45 个模块。附独立复算、日志、来源及校验清单。
 ---
 
+## R95 · Solo17 单标记启动与两张表的精确循环时间
+
+> **[Solo17](research/tm17-solo95/README.md) 只在 −2 写一个 1，从 D 态、原点起步，14 步到达 (2,2)，77 步到达 (3,3)。完整配置永不重复当且仅当强哥德巴赫成立。** [最少标记证明](research/tm17-solo95/src/SoloMinimum.lean) 排除了同一张表从任意初态的全零带进入标准数对的可能。
+>
+> [转移表](research/tm17-solo95/solo.txt) · [主定理](research/tm17-solo95/src/SoloSpec.lean) · [时间公式](research/tm17-solo95/src/SoloTimer.lean) · [复核日志](research/tm17-solo95/logs/clock-check.log)
+
+若存在最小反例 n，可由 n 精确计算两张表各自进入循环的时刻 T。第一次观测到重复发生在 T+2。对任意 i<j，配置相同当且仅当 i≥T 且 j−i 为偶数。若没有反例，整个运行中不存在这样的 i、j。
+
+| 固定机表 | 由重复时刻 i 推得的最小反例上界 |
+|---|---|
+| [Shift17 两标记版](research/tm17-solo95/src/ShiftExact.lean) | n⁴+4n²+14944 ≤ 32i |
+| [Solo17 单标记版](research/tm17-solo95/src/SoloExact.lean) | n⁴+4n²+14272 ≤ 32i |
+
+[计时工具及复核方法](research/tm17-solo95/README.md)可比较两张表到达相同候选的时间。两台机器对所有输入都不停机。这里的结果不解决[现行空带真停机题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach17-blank-search)，也没有判定猜想。
+
+基于上方已验证的 **Fold17 全零带绝对配置判据**，已向网站仓库提交[配套题建议 #15891](https://github.com/CGandGameEngineLearner/goldbach-proofs/issues/15891)，提议保留原停机要求，另设循环题。
+
+
+---
+
 ## R93 · 真正会停的 17 态机最多保留 1,024 步
 
 > [!IMPORTANT]
