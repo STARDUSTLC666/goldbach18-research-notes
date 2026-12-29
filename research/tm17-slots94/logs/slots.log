@@ -1,0 +1,12 @@
+checking ShiftCut
+'TM17.Shift.Cut.onSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shift.Cut.onTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftCut
+checking ShiftSlots
+'TM17.Shift.Slots.earliest' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftSlots
+checking ShiftRigid
+'TM17.Shift.Slots.covered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shift.Slots.deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Shift.Slots.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ShiftRigid

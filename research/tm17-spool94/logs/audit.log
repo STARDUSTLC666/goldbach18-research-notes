@@ -1,0 +1,12 @@
+Spool17 actions agree with SpoolCore.lean
+n=4  row starts (sum, step)=[(4, 17), (6, 197), (4, 328), (6, 508), (4, 639)]  moves between pairs=8  right-composite=0
+n=6  row starts (sum, step)=[(6, 21), (4, 152), (6, 332), (4, 463), (6, 643), (4, 774)]  moves between pairs=10  right-composite=0
+n=8  row starts (sum, step)=[(8, 25), (4, 306), (6, 486), (4, 617), (6, 797), (4, 928)]  moves between pairs=10  right-composite=0
+n=12  row starts (sum, step)=[(12, 33), (6, 1364), (4, 1495), (6, 1675), (4, 1806), (6, 1986), (4, 2117)]  moves between pairs=14  right-composite=0
+n=18  row starts (sum, step)=[(18, 45), (6, 4910), (4, 5041), (6, 5221), (4, 5352), (6, 5532), (4, 5663)]  moves between pairs=14  right-composite=0
+n=38  row starts (sum, step)=[(38, 85), (8, 73334), (4, 73615), (6, 73795), (4, 73926), (6, 74106), (4, 74237)]  moves between pairs=16  right-composite=0
+n=98  row starts (sum, step)=[(98, 205), (20, 3626720), (4, 3631601), (6, 3631781), (4, 3631912), (6, 3632092), (4, 3632223)]  moves between pairs=28  right-composite=2
+n=23  stop at step 38308  J0 at -22  ones=27
+n=37  stop at step 211206  J0 at -36  ones=41
+Blank, halts through step 511 {'D': 9, 'J': 0, 'O': 8, 'P': 1, 'Q': 9}
+Single marks at -100 through 100, drift confirmed at step 512

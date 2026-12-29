@@ -1,6 +1,32 @@
 # Goldbach 18-State Turing Machine Research Notes (`L-goldbach-tm-goldbach18-behavior-challenge`)
 ---
 
+## R94 重点成果 · Fold17 的全零带判据与 Shift17 的直接换行
+
+> [!IMPORTANT]
+> **[Fold17](research/tm17-absolute94/README.md) 从状态 0、全零带启动。包括绝对读头坐标在内的完整配置永不重复，当且仅当强哥德巴赫成立。** [Shift17](research/tm17-shift94/README.md) 用另一张固定 17 态表，从两个预写标记出发，每次成功都回到下一行的第一个候选。下方另列 R90 的 Relay17。
+>
+> **[Fold17 总定理](research/tm17-absolute94/src/FoldPublic.lean) · [机表](research/tm17-absolute94/table.txt) · [绝对坐标证明](research/tm17-absolute94/src/FoldAbsolute.lean) · [内核重放](research/tm17-absolute94/logs/check.log)**
+
+### Fold17 如何报告最小反例
+
+对 R75 的同一张表，现已用 Lean 证明，对任意两个时刻，按读头相对位置和按绝对坐标比较整带，重复判定完全一致。若第 i 步与第 j 步配置相同且 i<j，则从 i 起进入最小周期为 2 的循环，最小偶数反例 n 满足 **4≤n≤i+1**。在 B 读 0 且左邻为 1 时，严格右侧连续的 1 有 n−1 个。
+
+### Shift17 如何直接换行
+
+只在坐标 −12 和 −11 写 1，从原点 O 态出发，576 步到达 (7,3)。若 p 和 q 都是素数且 p+q=n 为偶数，则直接转到 **(n−1,3)**，正好从右数 3 开始搜索 n+2。左数为合数时左减一、右加一。左素右合时左减二、右加二。左数降到 1 时进入两步循环。[两标记等价定理](research/tm17-shift94/src/ShiftSeed.lean) · [整行搜索](research/tm17-shift94/src/ShiftRow.lean) · [具体转移表](research/tm17-shift94/table.txt)
+
+[34 项首次读取证明](research/tm17-slots94/README.md)表明，两个标记启动时，前 33 项已在第 921 步读齐。第 11,880,366 步才第一次用到 E0，当时正在检查 89+9。删除它会在有解的第 98 行误停。结论仅涉及这张表和这段轨迹。
+
+### 真停机分支
+
+[Spool17](research/tm17-spool94/README.md) 对输入 n 在 3−n 和 +2 写入两个 1。对每个上界 N，在 4 到 N 的偶数输入中至少有一个会真停机，当且仅当该区间存在反例。两者的最小值相同。换 n 需要移动标记。
+
+**适用范围**　Fold17 和 Shift17 全部动作都有定义，Spool17 需要逐个给定输入。[官网 17 态题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach17-blank-search)要求一次全零带运行，在存在反例时遇到未定义动作而停机。此项仍开放。以上等价定理没有证明强哥德巴赫猜想。
+
+
+---
+
 ## R90 重点成果 · Relay17 双标记哥德巴赫搜索
 
 > [!IMPORTANT]

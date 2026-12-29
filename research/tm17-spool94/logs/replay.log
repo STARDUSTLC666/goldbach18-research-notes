@@ -1,0 +1,85 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking TwigColor
+'TM17.TwigColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.TwigColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying TwigColor
+checking SpoolCore
+'TM17.Spool.launch' depends on axioms: [propext, Quot.sound]
+'TM17.Spool.right' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Spool.inside' depends on axioms: [propext, Quot.sound]
+'TM17.Spool.outside' depends on axioms: [propext, Quot.sound]
+replaying SpoolCore
+checking SpoolPair
+'TM17.Spool.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Spool.accepted' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SpoolPair
+checking SpoolRow
+'TM17.Spool.search' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Spool.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SpoolRow
+checking SpoolDoor
+'TM17.Spool.exhaust' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Spool.push' depends on axioms: [propext, Quot.sound]
+'TM17.Spool.backSix' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SpoolDoor
+checking SpoolSeed
+'TM17.Spool.loadLeft' depends on axioms: [propext]
+'TM17.Spool.boot' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SpoolSeed
+checking SpoolTail
+'TM17.Spool.branch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Spool.descend' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Spool.stitch' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Spool.repeatTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SpoolTail
+checking SpoolClock
+'TM17.Spool.evenMiss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Spool.oddTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SpoolClock
+checking SpoolSpec
+'TM17.Spool.safeTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Spool.certify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Spool.boundedIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Spool.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Spool.earliestClock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Spool.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SpoolSpec
+checking SpoolBlank
+'TM17.Spool.blankPath' depends on axioms: [propext]
+'TM17.Spool.twoNeeded' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Spool.twoSuffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SpoolBlank
+checking SpoolAll
+'TM17.Spool.allStarts' depends on axioms: [propext, Quot.sound]
+replaying SpoolAll
+kernel replay complete
