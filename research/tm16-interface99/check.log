@@ -1,0 +1,10 @@
+replaying Probe99
+replaying Limit99
+'R99.occupied' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R99.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R99.only_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R99.partial_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R99.Example.cut16' depends on axioms: [propext]
+'R99.Example.full16' does not depend on any axioms
+'R99.Example.partial17' depends on axioms: [propext]
+replaying Sharp99

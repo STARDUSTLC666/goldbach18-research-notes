@@ -1,0 +1,16 @@
+checking Numbered19
+'TM19.Online.numberedGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Numbered19
+checking Window19
+'TM19.Window.edge' does not depend on any axioms
+'TM19.Online.witness' depends on axioms: [propext]
+replaying Window19
+checking Marker19
+'TM19.Marker.detect' depends on axioms: [propext, Quot.sound]
+'TM19.Marker.marked' depends on axioms: [propext, Quot.sound]
+'TM19.Marker.failsD' depends on axioms: [propext]
+'TM19.Marker.failsO' depends on axioms: [propext]
+replaying Marker19
+checking Early19
+'TM19.Marker.blocked' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Early19

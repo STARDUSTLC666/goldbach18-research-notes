@@ -1,0 +1,21 @@
+TM16. Nine-state divisor signals and the sharp delayed-return core size.
+Apache License 2.0. See LICENSE.
+
+src/TmGoldbach17BlankSearch.lean is a verbatim copy of the official solution.
+Construction and proof for dukedomlyx with OpenAI Codex.
+Original repository and file
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+Git blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/LICENSE
+The upstream source credits Teruhashisama and google-deepmind/cryptids,
+skayla2007, and the Next17, Queue16, Ribbon14 and Cut work of
+STARDUSTLC666/goldbach18-research-notes, rounds 85 to 89.
+These credits are retained verbatim in the source.
+
+Additional work by STARDUSTLC666 with OpenAI Codex.
+NineSpec and NineTrial adapt the trial equations and path arguments of
+the upstream file named above and the R98 tm16-odd98 Rotor modification.
+NineRank and NineFold extend the R97 CoreSize16 / CoreTrap16 equations.
+NineRoute proves the exit bound and the return routing condition.
+NineSignal, NineGap and audit.py cover the nine-state readout.
+Lean, Mathlib and Python are separate dependencies under their own licenses.

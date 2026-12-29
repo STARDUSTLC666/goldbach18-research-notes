@@ -1,0 +1,15 @@
+R99. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The 17-state reference table and proof are due to dukedomlyx with
+OpenAI Codex. The reference source is
+from the Goldbach project, commit 18907f35d5d7f9b31c3ae4941987166c03a012dc,
+blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+The source credits Teruhashisama, Google DeepMind Cryptids, skayla2007,
+and the Next17, Queue16, Ribbon14 and Cut studies by STARDUSTLC666.
+Sharp99.lean instantiates the interface with the R98 table and two
+local variants. The original 17-state file is not needed in this folder.
+The mathematical lower bounds in Probe99.lean and Limit99.lean concern
+specific local tests. They do not solve the public task.
+Lean and Mathlib remain separate dependencies.

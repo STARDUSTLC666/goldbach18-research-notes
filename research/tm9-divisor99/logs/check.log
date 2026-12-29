@@ -1,0 +1,34 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking NineSpec
+replaying NineSpec
+checking NineRank
+'TM16.Nine.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.aliases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.exactColors' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NineRank
+checking NineFold
+'TM16.Nine.exactRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.sharp10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.noStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NineFold
+checking NineTrial
+'TM16.Nine.fullTrial' depends on axioms: [propext, Quot.sound]
+replaying NineTrial
+checking NineSignal
+'TM16.Nine.Signal.factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NineSignal
+checking NineGap
+'TM16.Nine.Signal.read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.Signal.primeCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.Signal.later' depends on axioms: [propext, Quot.sound]
+replaying NineGap
+checking NineRoute
+'TM16.Nine.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.forcedN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.gather' depends on axioms: [propext]
+'TM16.Nine.tenRequired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.explicitExit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NineRoute
+kernel replay complete

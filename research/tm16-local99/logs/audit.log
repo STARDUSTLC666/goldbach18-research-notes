@@ -1,0 +1,9 @@
+D last new slot B1 at 164
+O last new slot B1 at 163
+B last new slot B1 at 165
+M last new slot B1 at 164
+Remaining 12 starts have no new slot after time 7 through 999.
+Even rows starting with right operand 4 [(236, 4, 4), (492, 6, 4), (1044, 8, 4), (2198, 10, 4), (4446, 12, 4), (8234, 14, 4), (14562, 16, 4), (24224, 18, 4), (38756, 20, 4), (59992, 22, 4), (88920, 24, 4), (128842, 26, 4), (182876, 28, 4)]
+Two-probe collisions for nominal output 8, visits [83, 202, 450, 855, 1043]
+Checked phase gaps at distances 4 to 866.
+Both synthetic exits verified at every even size 8 to 400.

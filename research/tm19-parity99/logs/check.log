@@ -1,0 +1,23 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking Online19
+'TM19.Online.fullTrial' depends on axioms: [propext, Quot.sound]
+'TM19.Online.leftTrial' depends on axioms: [propext, Quot.sound]
+'TM19.Online.rightBack' depends on axioms: [propext, Quot.sound]
+'TM19.Online.sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM19.Online.boot' does not depend on any axioms
+replaying Online19
+checking Parity19
+'TM19.Online.auxiliary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM19.Online.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM19.Online.blankGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Parity19
+checking Lower19
+'TM19.Gate.need_three' depends on axioms: [propext]
+'TM19.Online.reserved' depends on axioms: [propext]
+'TM19.Online.oddRelease' does not depend on any axioms
+'TM19.Online.exactEvenStop' depends on axioms: [propext, Quot.sound]
+'TM19.Online.evenNotRelease' depends on axioms: [propext]
+replaying Lower19
+kernel replay complete

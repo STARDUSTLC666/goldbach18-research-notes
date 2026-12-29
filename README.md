@@ -1,6 +1,27 @@
 # Goldbach 18-State Turing Machine Research Notes (`L-goldbach-tm-goldbach18-behavior-challenge`)
 ---
 
+## R99 · 16 态空带机在一个时刻读三格，第一次信号直接写出最小反例
+
+> [!IMPORTANT]
+> **[官网 16 态题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach16-blank-search)仍要求真停机。** 这张表保留了全部 32 项转移，Lean 证明它永不停机。这里验证的是外部识别信号的等价式。这份结果未解决官网题目或强哥德巴赫猜想。
+
+[说明与转移表](research/tm16-local99/README.md) · [16 态定理](research/tm16-local99/src/Numbered.lean) · [首次输出](research/tm16-local99/src/Unary.lean) · [两格下界](research/tm16-local99/src/Locality.lean) · [内核重放](research/tm16-local99/logs/check.log)
+
+**识别方法**　从全零双向带、状态 0 出发。在状态 15，若左侧第 4 格、当前格、右侧第 2 格依次为 1、1、0，就出现信号。Lean 证明，信号出现当且仅当存在偶数哥德巴赫反例。第一次出现时，全带恰有连续 n 个 1，n 是最小反例，读头落在倒数第二个 1 上。此时已执行 t 步，且 n²+908 ≤ 4t。
+
+**改动与证明**　基于 dukedomlyx 与 OpenAI Codex 的 [17 态验收工作](https://github.com/CGandGameEngineLearner/goldbach-proofs/commit/18907f35d5d7f9b31c3ae4941987166c03a012dc)，沿用 R98 的奇数辅助搜索，只把 M0 从 0RN 改成 0RO。第 236 步到达 (4,4)。之后从 (n−4,4) 开始每一行，交换两个素数即可覆盖省去的端点。正常换行留下的两枚标记，使右侧第 2 格足以区分两类耗尽。
+
+**两格的局限**　仅看当前状态和两个读数，且没有时钟和记忆时，即使第二个位置可依第一次读数选择，只要两次都不越过左侧第 866 格，能认出第一次真信号的观察者必然更早误报。向右的距离不限。这个下界不限制多步改写。另有[精确删除界](research/tm16-local99/src/Prune.lean)，任选空带初态，仅删指令时若停机就至多执行 165 步。
+
+三条配套研究均附 Lean 源码与重放记录。
+
+* [16 态回退约束](research/tm16-interface99/README.md)给出一组局部条件，允许重写其他动作时唯一可能的空格是 M0。若仍要用 M0，就至少需要 17 态才能留出空格。
+* [九态试除器](research/tm9-divisor99/README.md)用状态间隔读出最大真因数。它需要预置输入。保留指定方程且要有可达的停机出口时至少需要十态。
+* [19 态真停机对照](research/tm19-parity99/README.md)在 R98 上添加三个状态，把奇偶判别接入机器。两个局部下界说明指定单向扫描接口为何需要三个新态。已知的 17 态解采用其他设计。
+
+---
+
 ## R98 · 16 态全零带机用奇数和换行，连续 B 的个数给出最小反例
 
 > [!IMPORTANT]

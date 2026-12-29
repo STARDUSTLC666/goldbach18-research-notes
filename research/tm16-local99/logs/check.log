@@ -1,0 +1,79 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking Observe
+replaying Observe
+checking Rotor
+'TM16.Bridge.fullTrial' depends on axioms: [propext, Quot.sound]
+replaying Rotor
+checking Bridge
+'TM16.Bridge.leftTrial' depends on axioms: [propext, Quot.sound]
+'TM16.Bridge.rightBack' depends on axioms: [propext, Quot.sound]
+replaying Bridge
+checking Search
+'TM16.Bridge.sweep' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Search
+checking Odd
+'TM16.Bridge.auxiliary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.gather' depends on axioms: [propext]
+'TM16.Bridge.grow' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Odd
+checking Start
+'TM16.Bridge.boot' depends on axioms: [propext]
+replaying Start
+checking States
+'TM16.Bridge.signalView' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying States
+checking Rows
+'TM16.Bridge.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.openRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.visit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Rows
+checking Result
+'TM16.Bridge.never' depends on axioms: [propext]
+'TM16.Bridge.signalGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Result
+checking Clock
+'TM16.Bridge.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Clock
+checking Readout
+'TM16.Bridge.firstOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Readout
+checking Starts
+'TM16.Bridge.covered' depends on axioms: [propext, Quot.sound]
+'TM16.Bridge.cycleP' depends on axioms: [propext, Quot.sound]
+replaying Starts
+checking Prune
+'TM16.Bridge.early' depends on axioms: [propext, Quot.sound]
+'TM16.Bridge.barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Prune
+checking Exact
+'TM16.Bridge.sharp' depends on axioms: [propext, Quot.sound]
+replaying Exact
+checking Numbered
+'TM16.Bridge.publicSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.noHalt' depends on axioms: [propext, Quot.sound]
+replaying Numbered
+checking Unary
+'TM16.Bridge.shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.exactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.numberedOutput' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Unary
+checking Visits
+'TM16.Bridge.good1043' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Visits
+checking Probes
+'TM16.Bridge.twoFail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.threeSuffice' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Probes
+checking Routes
+'TM16.Bridge.certifiedRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.twoStages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.twoSamples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.cleanStrip' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Routes
+checking Locality
+'TM16.Bridge.localTwoFail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Bridge.premature' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Locality
+kernel replay complete
