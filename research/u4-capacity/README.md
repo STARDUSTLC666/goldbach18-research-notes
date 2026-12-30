@@ -1,0 +1,56 @@
+# U4 第十三版 · 部分覆盖和每对只取一个素数
+
+[完整笔记](note.md) · [本地复核清单](verification.json) · [原项目研究 PR #16369](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/16369) · [Goldbach.tech 题目](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**现行 U4 仍未解决。** 本目录单独保存筛法路线的研究结果，与本仓库原有的图灵机实验分开。笔记同[原项目分支的固定版本](https://github.com/STARDUSTLC666/pequalnp-proofs/blob/932264975b27c679f50a2fedd7f91b029888eaf0/research/notes/goldbach-u4-free-deletions.md)逐字一致。
+
+## 这次推进了什么
+
+令 $N$ 为偶数，$L=\log N$，$\ell=\log L$。从小于 $N$ 的素数集中删去 $D$，加入同样多的合数 $A\subseteq[2,N)$，要求没有两个元素相加为 $N$，包括两个相等的元素。对所有模数 $q\le\sqrt N$ 的狄利克雷特征 $\chi$，还要求
+
+$$
+\left|\sum_{a\in A}\chi(a)-\sum_{d\in D}\chi(d)\right|\le \sqrt N L^C.
+$$
+
+U4 要求每个固定 $C\ge0$ 在所有充分大的偶数上满足统一上界 $|D|\ll_C N\ell^2/L^3$。
+
+**无条件的部分结果**　对两侧各选一张素数表，表项在 $(L,32L]$ 内且不整除 $N$。一个元素的补数只要被任一表项整除，就算覆盖一次。若两张表的长度之积至多为 $L$，且至多共用三项，则两侧各覆盖 $1/2+b/\ell$ 的比例就能得到目标量级，$b>0$ 固定。允许两侧覆盖率不同的计数不等式见[式 (28)](note.md#各覆盖一半离容量上界还有多远)。
+
+**有条件的分界**　将上述比例降至 $1/2+1/\ell^2$。对于式 (5) 附加了位置、素因子与补数条件的替换，在本原非主特征零点假设下，证明这个受限容量上界等价于证明所有充分大的偶数都有素数表示。可取任意固定 $C>0$，也可取 $C=\ell^{-1/4}$。详见式 (33)。
+
+**已有表示时**　例如 $10=3+7=5+5$，删掉 7 和 5 就能消除这两种表示。对一般 $N$，每对只删较大的一端就能达到最小的端点删除数。利用这一点，若另一类允许已有表示的受限容量上界和前述零点假设都成立，则对每个固定 $0<\eta<1$，充分大偶数的有序表示数超过 $(1-\eta)\sqrt N L^C$。两项前提都保留在[式 (35)](note.md#每对只删一个端点表示数能推到哪里)。
+
+## 复核公开部分
+
+在这个目录使用 Python 3.10 或更高版本，只需标准库。
+
+~~~bash
+python3 -B audit_half.py
+~~~
+
+脚本重新计算并对照 [half-checks.json](half-checks.json)。这组有限检查独立于 Lean。它只验证组合计数，无法判定渐近起点、全部特征不等式或零点位置。
+
+| 检查 | 规模 | 范围 |
+| --- | ---: | --- |
+| 两侧拆表与覆盖提高 | 57,600 | 14,400 对小型输入，每对检查四档共同项预算 |
+| 每对删一个端点 | 36,324 | 偶数 4 至 80 的全部表示端点子集，含对角表示 |
+| 两侧基数修正 | 612,535 | 枚举整数误差，在并集大小的两个端点检查代价 |
+| 同一个新增数去重 | 35,072 | 有限替换与小除数表，逐组比较新旧漏项 |
+
+[verification.json](verification.json) 记录了题面、94 份本地 Lean 源码及公理检查日志的 SHA-256，另列 19 个新模块的 59 条定理声明。全部 1,195 条声明含历版结果和辅助引理。Lean 4.36.0 本地重编使用了 317 个已核对源码的上游模块，新增模块另经 `leanchecker` 重放。公理检查只出现 `propext`、`Classical.choice`、`Quot.sound`，定理的显式数学前提仍然有效。
+
+本目录公开笔记、有限检查和复核清单。Lean 证明包和官网私密题解均未包含在内。核对公开文件可运行以下命令。
+
+~~~bash
+python3 - <<'PY'
+from pathlib import Path
+import hashlib, json
+
+report = json.loads(Path('verification.json').read_text(encoding='utf-8'))
+for name, expected in report['visible_files'].items():
+    actual = hashlib.sha256(Path(name).read_bytes()).hexdigest()
+    if actual != expected:
+        raise SystemExit('Digest mismatch for ' + name)
+    print(name, actual)
+PY
+~~~
