@@ -1,0 +1,18 @@
+{
+  "quotas": {
+    "ordered_pairs": 14400,
+    "with_quota": 57600
+  },
+  "endpoints": {
+    "even_targets": 39,
+    "diagonal_targets": 12,
+    "subsets": 36324,
+    "hitting_sets": 6335
+  },
+  "repair": 612535,
+  "leakage": {
+    "cases": 35072,
+    "strict": 34432,
+    "repeated": 16388
+  }
+}
