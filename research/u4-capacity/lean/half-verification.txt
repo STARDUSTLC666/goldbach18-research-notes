@@ -1,0 +1,121 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Verified 317 Goldbach project modules at 08448dac710a863aaefa784b2b31b7838b6d70f4
+L-sieve-parity-u4-beurling-capacity-obstruction 5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a
+Compiled GoldbachCertificates.lean from source.
+Compiled GoldbachDensity.lean from source.
+Compiled GoldbachFree.lean from source.
+Compiled GoldbachWindow.lean from source.
+Compiled GoldbachProfile.lean from source.
+Compiled GoldbachSlices.lean from source.
+Compiled GoldbachInverse.lean from source.
+Compiled GoldbachDual.lean from source.
+Compiled GoldbachSparse.lean from source.
+Compiled GoldbachPairs.lean from source.
+Compiled GoldbachEdge.lean from source.
+Compiled GoldbachMix.lean from source.
+Compiled GoldbachJoint.lean from source.
+Compiled GoldbachPack.lean from source.
+Compiled GoldbachExample.lean from source.
+Compiled GoldbachPsi.lean from source.
+Compiled GoldbachNarrow.lean from source.
+Compiled GoldbachStrip.lean from source.
+Compiled GoldbachZero.lean from source.
+Compiled GoldbachSupport.lean from source.
+Compiled GoldbachFrame.lean from source.
+Compiled GoldbachMarked.lean from source.
+Compiled GoldbachFixed.lean from source.
+Compiled GoldbachDivisor.lean from source.
+Compiled GoldbachTag.lean from source.
+Compiled GoldbachCover.lean from source.
+Compiled GoldbachLayers.lean from source.
+Compiled GoldbachTune.lean from source.
+Compiled GoldbachPrescribe.lean from source.
+Compiled GoldbachThreshold.lean from source.
+Compiled GoldbachTranslate.lean from source.
+Compiled GoldbachFamily.lean from source.
+Compiled GoldbachThresholdCheck.lean from source.
+Compiled GoldbachLocal.lean from source.
+Compiled GoldbachStock.lean from source.
+Compiled GoldbachReserve.lean from source.
+Compiled GoldbachAccuracy.lean from source.
+Compiled GoldbachChannel.lean from source.
+Compiled GoldbachOne.lean from source.
+Compiled GoldbachLane.lean from source.
+Compiled GoldbachCriterion.lean from source.
+Compiled GoldbachFocus.lean from source.
+Compiled GoldbachPropagate.lean from source.
+Compiled GoldbachWidth.lean from source.
+Compiled GoldbachFine.lean from source.
+Compiled GoldbachPinpoint.lean from source.
+Compiled GoldbachNearTwo.lean from source.
+Compiled GoldbachDilution.lean from source.
+Compiled GoldbachNearOne.lean from source.
+Compiled GoldbachBump.lean from source.
+Compiled GoldbachTail.lean from source.
+Compiled GoldbachSlabs.lean from source.
+Compiled GoldbachSmoothPrimes.lean from source.
+Compiled GoldbachVariance.lean from source.
+Compiled GoldbachSample.lean from source.
+Compiled GoldbachSmoothPair.lean from source.
+Compiled GoldbachSmoothPool.lean from source.
+Compiled GoldbachFineRound.lean from source.
+Compiled GoldbachSmoothBudget.lean from source.
+Compiled GoldbachSmoothList.lean from source.
+Compiled GoldbachLowZero.lean from source.
+Compiled GoldbachAllPositive.lean from source.
+Compiled GoldbachSmoothLane.lean from source.
+Compiled GoldbachExactRoot.lean from source.
+Compiled GoldbachEndpoint.lean from source.
+Compiled GoldbachPrimorial.lean from source.
+Compiled GoldbachCrossCover.lean from source.
+Compiled GoldbachJointCost.lean from source.
+Compiled GoldbachOverlap.lean from source.
+Compiled GoldbachIntersection.lean from source.
+Compiled GoldbachNeighbors.lean from source.
+Compiled GoldbachLeak.lean from source.
+Compiled GoldbachGraph.lean from source.
+Compiled GoldbachDrift.lean from source.
+Compiled GoldbachVanishing.lean from source.
+Compiled GoldbachContact.lean from source.
+Compiled GoldbachPrice.lean from source.
+Compiled GoldbachSurplus.lean from source.
+Compiled GoldbachVisible.lean from source.
+Compiled GoldbachBisect.lean from source.
+Compiled GoldbachGain.lean from source.
+Compiled GoldbachQuota.lean from source.
+Compiled GoldbachAbove.lean from source.
+Compiled GoldbachBoundary.lean from source.
+Compiled GoldbachOrient.lean from source.
+Compiled GoldbachRepair.lean from source.
+Compiled GoldbachFramed.lean from source.
+Compiled GoldbachRefill.lean from source.
+Compiled GoldbachRoom.lean from source.
+Compiled GoldbachBuffer.lean from source.
+Compiled GoldbachNearFull.lean from source.
+Compiled GoldbachAbundance.lean from source.
+Compiled GoldbachHalf.lean from source.
+Compiled GoldbachUnique.lean from source.
+Lean OK. 1195 theorem declarations. Axioms Classical.choice, Quot.sound, propext
+U4 is open. The zero alternatives are unconditional. The threshold equivalence and representation corollary use PrimitiveLine.
+Partial covers and endpoint repair {'quotas': {'ordered_pairs': 14400, 'with_quota': 57600}, 'endpoints': {'even_targets': 39, 'diagonal_targets': 12, 'subsets': 36324, 'hitting_sets': 6335}, 'repair': 612535, 'leakage': {'cases': 35072, 'strict': 34432, 'repeated': 16388}}
+Smoothing and joint covers {'tables': {'cases': 6144, 'ordered_pairs': 38400, 'disjoint': 1458, 'overlapping': 4686}, 'fractions': {'cases': 518, 'composite_or_prime_pairs': 41440, 'common_factor_pairs': 19166, 'double_hits': 196686}, 'links': {'cases': 862, 'rows': 6806, 'entries': 33062, 'prime_complements': 341, 'multiple_matches': 8194, 'loops': 2772, 'empty_neighbors': 1320}, 'bounds': {'variance': 228, 'decay': 10152, 'endpoint': 1920}}
+Restricted conductor checks {'conductors': {'examples': 650, 'tested_moduli': 43630, 'divisor_tests': 495742, 'largest_by_size': [812, 468512]}, 'multiples': {'examples': 9641, 'composite_complements': 530024}, 'scaling': 7200}
+Divisor and list checks {'rotations': {'cases': 12288, 'quotient_not_coprime': 4672, 'units': 182272, 'passes': 228736}, 'tuning': 100234, 'weights': {'cases': 1240, 'strict_cap': 919}}
+Fixed exponent checks {'support': {'evens': 1023, 'marked_primes': 51592, 'marked_products': 46029, 'layouts': 390, 'restored': 4341}, 'example': {'N': 326, 'deleting': [7, 13, 19, 43, 97, 103, 127, 163, 199, 223, 229, 283, 307, 313], 'adding': [10, 14, 21, 22, 34, 35, 39, 46, 51, 58, 62, 65, 74, 77], 'restorable': [7], 'tags': [[7, 11], [10, 79], [14, 13], [21, 61], [22, 19], [34, 73], [35, 97], [39, 7], [46, 7], [51, 11], [58, 67], [62, 11], [65, 29], [74, 7], [77, 83]]}, 'repairs': 1072730}
+Exact Abel, height and prime-power checks {'abel': 24645, 'heights': 4095, 'character_prefixes': 3584}
+Exact mixture checks {'families': 430, 'integer_prices': 391, 'integer_mixtures': 1329} 17850
+Two valid decompositions at N=128 {'N': 128, 'sizes': [31, 43, 19], 'conflicts': [[15, 113], [19, 109], [21, 107], [25, 103], [27, 101], [31, 97], [39, 89], [45, 83], [61, 67]], 'twice_avg_bounds': [0, 1, 9, 1, 4, 10, 7, 3, 9, 5, 7], 'rounded': [{'deleted': [19, 31, 61, 103, 107, 113], 'added': [9, 15, 21, 25, 33, 35], 'unit_bounds': [0, 0, 4, 4, 3, 4, 4, 4, 4, 3, 5]}, {'deleted': [67, 83, 89, 97, 101, 109], 'added': [4, 27, 39, 45, 51, 63], 'unit_bounds': [0, 1, 5, 5, 1, 6, 3, 5, 5, 2, 8]}]}
+Pairs {'subsets': 32764, 'relaxed': 7146, 'peak': 28584, 'weights': 714, 'clean': 17480, 'eligible_shapes': 742} tagged divisors 84457
+Small tests {'subsets': 32764, 'allowed': 4370, 'grid_checks': 1040} boost 1799
+Integer result {'N': 35928036, 'sqrt': 5994, 'C': 0, 'k': 0, 'moduli': [5177, 4727, 5809, 3473, 5662, 5977, 5617, 2227, 5969, 5989, 4251, 5885, 721, 5959, 5917, 5963, 5893, 5767], 'repetitions': 971028, 'prime_count': 2200111, 'peak': 1573148, 'cost': 431607, 'bound': 2004755, 'integer_score': 0, 'score_if_one_less': 34887128941008}
+Checked 20 lifts {'residues': 660744, 'masked': 72858, 'periods': 1799113, 'steps': 126488, 'affine': 49014}
+Checked 10 windows {'tests': 39420, 'hits': 13185, 'repeated': 1394, 'extra': 5389, 'multiple': 1396}
+Checked 5 dilations {'pairs': 962}
+Manual labels 63 {'truncations': 40320, 'events': 848, 'permutations': 7560}
+Synthetic graphs 30 left subsets 97152
+Replayed 31 earlier cases and verified 27 marked sieve cases.
+Full-period checks for all marked squares and 68495 eligible residue and prime-set combinations.
+Checked the N=128 swap at the manually selected level z=5.
+Checked 24 auxiliary-target cases with exact rational arithmetic.
+{'masks': 86, 'positions': 69333, 'covered': 8991, 'multiple_factors': 730, 'weight_vectors': 120}

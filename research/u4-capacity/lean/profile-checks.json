@@ -1,0 +1,1009 @@
+{
+  "example": {
+    "N": 128,
+    "D": [
+      3,
+      5,
+      19,
+      31,
+      61
+    ],
+    "A": [
+      9,
+      33,
+      35,
+      51,
+      63
+    ],
+    "original_pairs": [
+      [
+        19,
+        109
+      ],
+      [
+        31,
+        97
+      ],
+      [
+        61,
+        67
+      ]
+    ],
+    "active": [
+      19,
+      31,
+      61
+    ],
+    "free": [
+      3,
+      5
+    ],
+    "after_size": 31,
+    "restored_size": 33,
+    "character_bound": 10
+  },
+  "manual_cutoffs": [
+    {
+      "N": 128,
+      "y": 1,
+      "q": 1,
+      "truncations": 640,
+      "repeated_powers": 0,
+      "permutations": 120,
+      "deficiency": 1,
+      "events": 2
+    },
+    {
+      "N": 128,
+      "y": 1,
+      "q": 2,
+      "truncations": 640,
+      "repeated_powers": 0,
+      "permutations": 120,
+      "deficiency": 1,
+      "events": 2
+    },
+    {
+      "N": 128,
+      "y": 1,
+      "q": 3,
+      "truncations": 640,
+      "repeated_powers": 0,
+      "permutations": 120,
+      "deficiency": 3,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 1,
+      "q": 4,
+      "truncations": 640,
+      "repeated_powers": 0,
+      "permutations": 120,
+      "deficiency": 1,
+      "events": 4
+    },
+    {
+      "N": 128,
+      "y": 1,
+      "q": 5,
+      "truncations": 640,
+      "repeated_powers": 0,
+      "permutations": 120,
+      "deficiency": 1,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 1,
+      "q": 6,
+      "truncations": 640,
+      "repeated_powers": 0,
+      "permutations": 120,
+      "deficiency": 3,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 1,
+      "q": 7,
+      "truncations": 640,
+      "repeated_powers": 0,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 4
+    },
+    {
+      "N": 128,
+      "y": 1,
+      "q": 8,
+      "truncations": 640,
+      "repeated_powers": 0,
+      "permutations": 120,
+      "deficiency": 3,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 1,
+      "q": 9,
+      "truncations": 640,
+      "repeated_powers": 0,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 32
+    },
+    {
+      "N": 128,
+      "y": 2,
+      "q": 1,
+      "truncations": 640,
+      "repeated_powers": 32,
+      "permutations": 120,
+      "deficiency": 1,
+      "events": 2
+    },
+    {
+      "N": 128,
+      "y": 2,
+      "q": 2,
+      "truncations": 640,
+      "repeated_powers": 32,
+      "permutations": 120,
+      "deficiency": 1,
+      "events": 2
+    },
+    {
+      "N": 128,
+      "y": 2,
+      "q": 3,
+      "truncations": 640,
+      "repeated_powers": 32,
+      "permutations": 120,
+      "deficiency": 3,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 2,
+      "q": 4,
+      "truncations": 640,
+      "repeated_powers": 32,
+      "permutations": 120,
+      "deficiency": 1,
+      "events": 4
+    },
+    {
+      "N": 128,
+      "y": 2,
+      "q": 5,
+      "truncations": 640,
+      "repeated_powers": 32,
+      "permutations": 120,
+      "deficiency": 1,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 2,
+      "q": 6,
+      "truncations": 640,
+      "repeated_powers": 32,
+      "permutations": 120,
+      "deficiency": 3,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 2,
+      "q": 7,
+      "truncations": 640,
+      "repeated_powers": 32,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 4
+    },
+    {
+      "N": 128,
+      "y": 2,
+      "q": 8,
+      "truncations": 640,
+      "repeated_powers": 32,
+      "permutations": 120,
+      "deficiency": 3,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 2,
+      "q": 9,
+      "truncations": 640,
+      "repeated_powers": 32,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 32
+    },
+    {
+      "N": 128,
+      "y": 3,
+      "q": 1,
+      "truncations": 640,
+      "repeated_powers": 43,
+      "permutations": 120,
+      "deficiency": 1,
+      "events": 4
+    },
+    {
+      "N": 128,
+      "y": 3,
+      "q": 2,
+      "truncations": 640,
+      "repeated_powers": 43,
+      "permutations": 120,
+      "deficiency": 1,
+      "events": 4
+    },
+    {
+      "N": 128,
+      "y": 3,
+      "q": 3,
+      "truncations": 640,
+      "repeated_powers": 43,
+      "permutations": 120,
+      "deficiency": 3,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 3,
+      "q": 4,
+      "truncations": 640,
+      "repeated_powers": 43,
+      "permutations": 120,
+      "deficiency": 3,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 3,
+      "q": 5,
+      "truncations": 640,
+      "repeated_powers": 43,
+      "permutations": 120,
+      "deficiency": 1,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 3,
+      "q": 6,
+      "truncations": 640,
+      "repeated_powers": 43,
+      "permutations": 120,
+      "deficiency": 3,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 3,
+      "q": 7,
+      "truncations": 640,
+      "repeated_powers": 43,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 3,
+      "q": 8,
+      "truncations": 640,
+      "repeated_powers": 43,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 3,
+      "q": 9,
+      "truncations": 640,
+      "repeated_powers": 43,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 32
+    },
+    {
+      "N": 128,
+      "y": 5,
+      "q": 1,
+      "truncations": 640,
+      "repeated_powers": 47,
+      "permutations": 120,
+      "deficiency": 2,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 5,
+      "q": 2,
+      "truncations": 640,
+      "repeated_powers": 47,
+      "permutations": 120,
+      "deficiency": 2,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 5,
+      "q": 3,
+      "truncations": 640,
+      "repeated_powers": 47,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 5,
+      "q": 4,
+      "truncations": 640,
+      "repeated_powers": 47,
+      "permutations": 120,
+      "deficiency": 3,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 5,
+      "q": 5,
+      "truncations": 640,
+      "repeated_powers": 47,
+      "permutations": 120,
+      "deficiency": 2,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 5,
+      "q": 6,
+      "truncations": 640,
+      "repeated_powers": 47,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 5,
+      "q": 7,
+      "truncations": 640,
+      "repeated_powers": 47,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 5,
+      "q": 8,
+      "truncations": 640,
+      "repeated_powers": 47,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 32
+    },
+    {
+      "N": 128,
+      "y": 5,
+      "q": 9,
+      "truncations": 640,
+      "repeated_powers": 47,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 32
+    },
+    {
+      "N": 128,
+      "y": 7,
+      "q": 1,
+      "truncations": 640,
+      "repeated_powers": 49,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 7,
+      "q": 2,
+      "truncations": 640,
+      "repeated_powers": 49,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 7,
+      "q": 3,
+      "truncations": 640,
+      "repeated_powers": 49,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 7,
+      "q": 4,
+      "truncations": 640,
+      "repeated_powers": 49,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 7,
+      "q": 5,
+      "truncations": 640,
+      "repeated_powers": 49,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 7,
+      "q": 6,
+      "truncations": 640,
+      "repeated_powers": 49,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 7,
+      "q": 7,
+      "truncations": 640,
+      "repeated_powers": 49,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 7,
+      "q": 8,
+      "truncations": 640,
+      "repeated_powers": 49,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 32
+    },
+    {
+      "N": 128,
+      "y": 7,
+      "q": 9,
+      "truncations": 640,
+      "repeated_powers": 49,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 32
+    },
+    {
+      "N": 128,
+      "y": 11,
+      "q": 1,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 11,
+      "q": 2,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 11,
+      "q": 3,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 11,
+      "q": 4,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 11,
+      "q": 5,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 11,
+      "q": 6,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 11,
+      "q": 7,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 11,
+      "q": 8,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 32
+    },
+    {
+      "N": 128,
+      "y": 11,
+      "q": 9,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 32
+    },
+    {
+      "N": 128,
+      "y": 13,
+      "q": 1,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 13,
+      "q": 2,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 13,
+      "q": 3,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 13,
+      "q": 4,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 13,
+      "q": 5,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 13,
+      "q": 6,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 4,
+      "events": 8
+    },
+    {
+      "N": 128,
+      "y": 13,
+      "q": 7,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 16
+    },
+    {
+      "N": 128,
+      "y": 13,
+      "q": 8,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 32
+    },
+    {
+      "N": 128,
+      "y": 13,
+      "q": 9,
+      "truncations": 640,
+      "repeated_powers": 50,
+      "permutations": 120,
+      "deficiency": 5,
+      "events": 32
+    }
+  ],
+  "synthetic_graphs": [
+    {
+      "n": 8,
+      "width": 8,
+      "variant": 0,
+      "left_subsets": 128,
+      "retained": [
+        7,
+        8
+      ],
+      "four_times_score": 104
+    },
+    {
+      "n": 8,
+      "width": 8,
+      "variant": 1,
+      "left_subsets": 128,
+      "retained": [
+        7,
+        8
+      ],
+      "four_times_score": 76
+    },
+    {
+      "n": 8,
+      "width": 8,
+      "variant": 2,
+      "left_subsets": 128,
+      "retained": [
+        7,
+        7
+      ],
+      "four_times_score": 84
+    },
+    {
+      "n": 10,
+      "width": 8,
+      "variant": 0,
+      "left_subsets": 512,
+      "retained": [
+        9,
+        10
+      ],
+      "four_times_score": 136
+    },
+    {
+      "n": 10,
+      "width": 8,
+      "variant": 1,
+      "left_subsets": 512,
+      "retained": [
+        9,
+        10
+      ],
+      "four_times_score": 100
+    },
+    {
+      "n": 10,
+      "width": 8,
+      "variant": 2,
+      "left_subsets": 512,
+      "retained": [
+        9,
+        9
+      ],
+      "four_times_score": 116
+    },
+    {
+      "n": 10,
+      "width": 9,
+      "variant": 0,
+      "left_subsets": 512,
+      "retained": [
+        9,
+        10
+      ],
+      "four_times_score": 153
+    },
+    {
+      "n": 10,
+      "width": 9,
+      "variant": 1,
+      "left_subsets": 512,
+      "retained": [
+        9,
+        10
+      ],
+      "four_times_score": 117
+    },
+    {
+      "n": 10,
+      "width": 9,
+      "variant": 2,
+      "left_subsets": 512,
+      "retained": [
+        9,
+        9
+      ],
+      "four_times_score": 130
+    },
+    {
+      "n": 10,
+      "width": 10,
+      "variant": 0,
+      "left_subsets": 512,
+      "retained": [
+        9,
+        10
+      ],
+      "four_times_score": 170
+    },
+    {
+      "n": 10,
+      "width": 10,
+      "variant": 1,
+      "left_subsets": 512,
+      "retained": [
+        9,
+        10
+      ],
+      "four_times_score": 134
+    },
+    {
+      "n": 10,
+      "width": 10,
+      "variant": 2,
+      "left_subsets": 512,
+      "retained": [
+        9,
+        9
+      ],
+      "four_times_score": 144
+    },
+    {
+      "n": 12,
+      "width": 8,
+      "variant": 0,
+      "left_subsets": 2048,
+      "retained": [
+        11,
+        12
+      ],
+      "four_times_score": 168
+    },
+    {
+      "n": 12,
+      "width": 8,
+      "variant": 1,
+      "left_subsets": 2048,
+      "retained": [
+        11,
+        12
+      ],
+      "four_times_score": 124
+    },
+    {
+      "n": 12,
+      "width": 8,
+      "variant": 2,
+      "left_subsets": 2048,
+      "retained": [
+        11,
+        11
+      ],
+      "four_times_score": 148
+    },
+    {
+      "n": 12,
+      "width": 11,
+      "variant": 0,
+      "left_subsets": 2048,
+      "retained": [
+        11,
+        12
+      ],
+      "four_times_score": 231
+    },
+    {
+      "n": 12,
+      "width": 11,
+      "variant": 1,
+      "left_subsets": 2048,
+      "retained": [
+        11,
+        12
+      ],
+      "four_times_score": 187
+    },
+    {
+      "n": 12,
+      "width": 11,
+      "variant": 2,
+      "left_subsets": 2048,
+      "retained": [
+        11,
+        11
+      ],
+      "four_times_score": 202
+    },
+    {
+      "n": 12,
+      "width": 12,
+      "variant": 0,
+      "left_subsets": 2048,
+      "retained": [
+        11,
+        12
+      ],
+      "four_times_score": 252
+    },
+    {
+      "n": 12,
+      "width": 12,
+      "variant": 1,
+      "left_subsets": 2048,
+      "retained": [
+        11,
+        12
+      ],
+      "four_times_score": 208
+    },
+    {
+      "n": 12,
+      "width": 12,
+      "variant": 2,
+      "left_subsets": 2048,
+      "retained": [
+        11,
+        11
+      ],
+      "four_times_score": 220
+    },
+    {
+      "n": 14,
+      "width": 8,
+      "variant": 0,
+      "left_subsets": 8192,
+      "retained": [
+        13,
+        14
+      ],
+      "four_times_score": 200
+    },
+    {
+      "n": 14,
+      "width": 8,
+      "variant": 1,
+      "left_subsets": 8192,
+      "retained": [
+        13,
+        14
+      ],
+      "four_times_score": 148
+    },
+    {
+      "n": 14,
+      "width": 8,
+      "variant": 2,
+      "left_subsets": 8192,
+      "retained": [
+        13,
+        13
+      ],
+      "four_times_score": 180
+    },
+    {
+      "n": 14,
+      "width": 13,
+      "variant": 0,
+      "left_subsets": 8192,
+      "retained": [
+        13,
+        14
+      ],
+      "four_times_score": 325
+    },
+    {
+      "n": 14,
+      "width": 13,
+      "variant": 1,
+      "left_subsets": 8192,
+      "retained": [
+        13,
+        14
+      ],
+      "four_times_score": 273
+    },
+    {
+      "n": 14,
+      "width": 13,
+      "variant": 2,
+      "left_subsets": 8192,
+      "retained": [
+        13,
+        13
+      ],
+      "four_times_score": 290
+    },
+    {
+      "n": 14,
+      "width": 14,
+      "variant": 0,
+      "left_subsets": 8192,
+      "retained": [
+        13,
+        14
+      ],
+      "four_times_score": 350
+    },
+    {
+      "n": 14,
+      "width": 14,
+      "variant": 1,
+      "left_subsets": 8192,
+      "retained": [
+        13,
+        14
+      ],
+      "four_times_score": 298
+    },
+    {
+      "n": 14,
+      "width": 14,
+      "variant": 2,
+      "left_subsets": 8192,
+      "retained": [
+        13,
+        13
+      ],
+      "four_times_score": 312
+    }
+  ]
+}

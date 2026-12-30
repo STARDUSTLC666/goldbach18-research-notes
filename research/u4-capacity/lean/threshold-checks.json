@@ -1,0 +1,13 @@
+{
+  "rotations": {
+    "cases": 12288,
+    "quotient_not_coprime": 4672,
+    "units": 182272,
+    "passes": 228736
+  },
+  "tuning": 100234,
+  "weights": {
+    "cases": 1240,
+    "strict_cap": 919
+  }
+}

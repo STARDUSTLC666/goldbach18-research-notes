@@ -1,0 +1,16 @@
+{
+  "conductors": {
+    "examples": 650,
+    "tested_moduli": 43630,
+    "divisor_tests": 495742,
+    "largest_by_size": [
+      812,
+      468512
+    ]
+  },
+  "multiples": {
+    "examples": 9641,
+    "composite_complements": 530024
+  },
+  "scaling": 7200
+}

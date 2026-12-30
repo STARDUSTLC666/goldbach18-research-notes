@@ -1,0 +1,132 @@
+{
+  "sizes": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
+  "details": [
+    {
+      "subsets": 4,
+      "relaxed": 4,
+      "peak": 16,
+      "weights": 0,
+      "clean": 8,
+      "eligible_shapes": 0
+    },
+    {
+      "subsets": 8,
+      "relaxed": 8,
+      "peak": 32,
+      "weights": 1,
+      "clean": 24,
+      "eligible_shapes": 2
+    },
+    {
+      "subsets": 16,
+      "relaxed": 12,
+      "peak": 48,
+      "weights": 0,
+      "clean": 24,
+      "eligible_shapes": 0
+    },
+    {
+      "subsets": 32,
+      "relaxed": 24,
+      "peak": 96,
+      "weights": 3,
+      "clean": 72,
+      "eligible_shapes": 4
+    },
+    {
+      "subsets": 64,
+      "relaxed": 24,
+      "peak": 96,
+      "weights": 6,
+      "clean": 72,
+      "eligible_shapes": 0
+    },
+    {
+      "subsets": 128,
+      "relaxed": 72,
+      "peak": 288,
+      "weights": 10,
+      "clean": 216,
+      "eligible_shapes": 8
+    },
+    {
+      "subsets": 256,
+      "relaxed": 144,
+      "peak": 576,
+      "weights": 5,
+      "clean": 216,
+      "eligible_shapes": 8
+    },
+    {
+      "subsets": 512,
+      "relaxed": 162,
+      "peak": 648,
+      "weights": 0,
+      "clean": 648,
+      "eligible_shapes": 48
+    },
+    {
+      "subsets": 1024,
+      "relaxed": 216,
+      "peak": 864,
+      "weights": 56,
+      "clean": 648,
+      "eligible_shapes": 16
+    },
+    {
+      "subsets": 2048,
+      "relaxed": 648,
+      "peak": 2592,
+      "weights": 84,
+      "clean": 1944,
+      "eligible_shapes": 112
+    },
+    {
+      "subsets": 4096,
+      "relaxed": 1296,
+      "peak": 5184,
+      "weights": 84,
+      "clean": 1944,
+      "eligible_shapes": 32
+    },
+    {
+      "subsets": 8192,
+      "relaxed": 1944,
+      "peak": 7776,
+      "weights": 330,
+      "clean": 5832,
+      "eligible_shapes": 256
+    },
+    {
+      "subsets": 16384,
+      "relaxed": 2592,
+      "peak": 10368,
+      "weights": 135,
+      "clean": 5832,
+      "eligible_shapes": 256
+    }
+  ],
+  "totals": {
+    "subsets": 32764,
+    "relaxed": 7146,
+    "peak": 28584,
+    "weights": 714,
+    "clean": 17480,
+    "eligible_shapes": 742
+  },
+  "tagged": 84457
+}

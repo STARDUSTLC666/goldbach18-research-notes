@@ -1,0 +1,242 @@
+[
+  {
+    "N": "128",
+    "manual_z": 1,
+    "masks": 1,
+    "period": 1,
+    "positions": 1,
+    "covered": 1,
+    "multiple_factors": 0,
+    "weight_vectors": 5
+  },
+  {
+    "N": "210",
+    "manual_z": 1,
+    "masks": 1,
+    "period": 1,
+    "positions": 1,
+    "covered": 1,
+    "multiple_factors": 0,
+    "weight_vectors": 5
+  },
+  {
+    "N": "2",
+    "manual_z": 1,
+    "masks": 1,
+    "period": 1,
+    "positions": 1,
+    "covered": 1,
+    "multiple_factors": 0,
+    "weight_vectors": 5
+  },
+  {
+    "N": "128",
+    "manual_z": 2,
+    "masks": 1,
+    "period": 2,
+    "positions": 2,
+    "covered": 1,
+    "multiple_factors": 0,
+    "weight_vectors": 5
+  },
+  {
+    "N": "210",
+    "manual_z": 2,
+    "masks": 1,
+    "period": 2,
+    "positions": 2,
+    "covered": 1,
+    "multiple_factors": 0,
+    "weight_vectors": 5
+  },
+  {
+    "N": "8589934592",
+    "manual_z": 2,
+    "masks": 1,
+    "period": 2,
+    "positions": 2,
+    "covered": 1,
+    "multiple_factors": 0,
+    "weight_vectors": 5
+  },
+  {
+    "N": "128",
+    "manual_z": 3,
+    "masks": 2,
+    "period": 6,
+    "positions": 12,
+    "covered": 3,
+    "multiple_factors": 0,
+    "weight_vectors": 5
+  },
+  {
+    "N": "210",
+    "manual_z": 3,
+    "masks": 1,
+    "period": 6,
+    "positions": 6,
+    "covered": 2,
+    "multiple_factors": 0,
+    "weight_vectors": 5
+  },
+  {
+    "N": "3706040377703682",
+    "manual_z": 3,
+    "masks": 1,
+    "period": 6,
+    "positions": 6,
+    "covered": 2,
+    "multiple_factors": 0,
+    "weight_vectors": 5
+  },
+  {
+    "N": "128",
+    "manual_z": 5,
+    "masks": 4,
+    "period": 30,
+    "positions": 120,
+    "covered": 21,
+    "multiple_factors": 1,
+    "weight_vectors": 5
+  },
+  {
+    "N": "210",
+    "manual_z": 5,
+    "masks": 1,
+    "period": 30,
+    "positions": 30,
+    "covered": 8,
+    "multiple_factors": 0,
+    "weight_vectors": 5
+  },
+  {
+    "N": "46566128730773925781250",
+    "manual_z": 5,
+    "masks": 2,
+    "period": 30,
+    "positions": 60,
+    "covered": 12,
+    "multiple_factors": 0,
+    "weight_vectors": 5
+  },
+  {
+    "N": "128",
+    "manual_z": 7,
+    "masks": 8,
+    "period": 210,
+    "positions": 1680,
+    "covered": 231,
+    "multiple_factors": 19,
+    "weight_vectors": 5
+  },
+  {
+    "N": "210",
+    "manual_z": 7,
+    "masks": 1,
+    "period": 210,
+    "positions": 210,
+    "covered": 48,
+    "multiple_factors": 0,
+    "weight_vectors": 5
+  },
+  {
+    "N": "2208855348487841292610598402",
+    "manual_z": 7,
+    "masks": 4,
+    "period": 210,
+    "positions": 840,
+    "covered": 126,
+    "multiple_factors": 6,
+    "weight_vectors": 5
+  },
+  {
+    "N": "128",
+    "manual_z": 8,
+    "masks": 8,
+    "period": 210,
+    "positions": 1680,
+    "covered": 231,
+    "multiple_factors": 19,
+    "weight_vectors": 5
+  },
+  {
+    "N": "210",
+    "manual_z": 8,
+    "masks": 1,
+    "period": 210,
+    "positions": 210,
+    "covered": 48,
+    "multiple_factors": 0,
+    "weight_vectors": 5
+  },
+  {
+    "N": "158456325028528675187087900672",
+    "manual_z": 8,
+    "masks": 8,
+    "period": 210,
+    "positions": 1680,
+    "covered": 231,
+    "multiple_factors": 19,
+    "weight_vectors": 5
+  },
+  {
+    "N": "128",
+    "manual_z": 10,
+    "masks": 8,
+    "period": 210,
+    "positions": 1680,
+    "covered": 231,
+    "multiple_factors": 19,
+    "weight_vectors": 5
+  },
+  {
+    "N": "210",
+    "manual_z": 10,
+    "masks": 1,
+    "period": 210,
+    "positions": 210,
+    "covered": 48,
+    "multiple_factors": 0,
+    "weight_vectors": 5
+  },
+  {
+    "N": "200000000000000000000000000000000",
+    "manual_z": 10,
+    "masks": 4,
+    "period": 210,
+    "positions": 840,
+    "covered": 132,
+    "multiple_factors": 4,
+    "weight_vectors": 5
+  },
+  {
+    "N": "128",
+    "manual_z": 11,
+    "masks": 16,
+    "period": 2310,
+    "positions": 36960,
+    "covered": 4389,
+    "multiple_factors": 453,
+    "weight_vectors": 5
+  },
+  {
+    "N": "210",
+    "manual_z": 11,
+    "masks": 2,
+    "period": 2310,
+    "positions": 4620,
+    "covered": 912,
+    "multiple_factors": 0,
+    "weight_vectors": 5
+  },
+  {
+    "N": "4222755349070510571091230508419842",
+    "manual_z": 11,
+    "masks": 8,
+    "period": 2310,
+    "positions": 18480,
+    "covered": 2310,
+    "multiple_factors": 190,
+    "weight_vectors": 5
+  }
+]

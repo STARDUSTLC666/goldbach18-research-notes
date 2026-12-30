@@ -1,0 +1,116 @@
+{
+  "small": [
+    {
+      "N": 4,
+      "subsets": 4,
+      "allowed": 2,
+      "grid_checks": 80
+    },
+    {
+      "N": 5,
+      "subsets": 8,
+      "allowed": 6,
+      "grid_checks": 80
+    },
+    {
+      "N": 6,
+      "subsets": 16,
+      "allowed": 6,
+      "grid_checks": 80
+    },
+    {
+      "N": 7,
+      "subsets": 32,
+      "allowed": 18,
+      "grid_checks": 80
+    },
+    {
+      "N": 8,
+      "subsets": 64,
+      "allowed": 18,
+      "grid_checks": 80
+    },
+    {
+      "N": 9,
+      "subsets": 128,
+      "allowed": 54,
+      "grid_checks": 80
+    },
+    {
+      "N": 10,
+      "subsets": 256,
+      "allowed": 54,
+      "grid_checks": 80
+    },
+    {
+      "N": 11,
+      "subsets": 512,
+      "allowed": 162,
+      "grid_checks": 80
+    },
+    {
+      "N": 12,
+      "subsets": 1024,
+      "allowed": 162,
+      "grid_checks": 80
+    },
+    {
+      "N": 13,
+      "subsets": 2048,
+      "allowed": 486,
+      "grid_checks": 80
+    },
+    {
+      "N": 14,
+      "subsets": 4096,
+      "allowed": 486,
+      "grid_checks": 80
+    },
+    {
+      "N": 15,
+      "subsets": 8192,
+      "allowed": 1458,
+      "grid_checks": 80
+    },
+    {
+      "N": 16,
+      "subsets": 16384,
+      "allowed": 1458,
+      "grid_checks": 80
+    }
+  ],
+  "booster_checks": 1799,
+  "certificate": {
+    "N": 35928036,
+    "sqrt": 5994,
+    "C": 0,
+    "k": 0,
+    "moduli": [
+      5177,
+      4727,
+      5809,
+      3473,
+      5662,
+      5977,
+      5617,
+      2227,
+      5969,
+      5989,
+      4251,
+      5885,
+      721,
+      5959,
+      5917,
+      5963,
+      5893,
+      5767
+    ],
+    "repetitions": 971028,
+    "prime_count": 2200111,
+    "peak": 1573148,
+    "cost": 431607,
+    "bound": 2004755,
+    "integer_score": 0,
+    "score_if_one_less": 34887128941008
+  }
+}

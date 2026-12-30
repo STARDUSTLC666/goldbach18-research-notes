@@ -1,0 +1,28 @@
+{
+  "tables": {
+    "cases": 6144,
+    "ordered_pairs": 38400,
+    "disjoint": 1458,
+    "overlapping": 4686
+  },
+  "fractions": {
+    "cases": 518,
+    "composite_or_prime_pairs": 41440,
+    "common_factor_pairs": 19166,
+    "double_hits": 196686
+  },
+  "links": {
+    "cases": 862,
+    "rows": 6806,
+    "entries": 33062,
+    "prime_complements": 341,
+    "multiple_matches": 8194,
+    "loops": 2772,
+    "empty_neighbors": 1320
+  },
+  "bounds": {
+    "variance": 228,
+    "decay": 10152,
+    "endpoint": 1920
+  }
+}
