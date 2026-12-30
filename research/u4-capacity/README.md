@@ -1,8 +1,8 @@
 # U4 第十三版 · 部分覆盖和每对只取一个素数
 
-[完整笔记](note.md) · [本地复核清单](verification.json) · [原项目研究 PR #16369](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/16369) · [Goldbach.tech 题目](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+[完整笔记](note.md) · [Lean 研究源码与重编说明](lean/README.md) · [本地复核清单](verification.json) · [原项目研究 PR #16369](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/16369) · [Goldbach.tech 题目](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 
-**现行 U4 仍未解决。** 本目录单独保存筛法路线的研究结果，与本仓库原有的图灵机实验分开。笔记同[原项目分支的固定版本](https://github.com/STARDUSTLC666/pequalnp-proofs/blob/932264975b27c679f50a2fedd7f91b029888eaf0/research/notes/goldbach-u4-free-deletions.md)逐字一致。
+**现行 U4 仍未解决。** 本目录单独保存筛法路线的研究结果，与本仓库原有的图灵机实验分开。笔记同[原项目分支的固定版本](https://github.com/STARDUSTLC666/pequalnp-proofs/blob/fc62cc13148e8f0706990a7922f8838817a89128/research/notes/goldbach-u4-free-deletions.md)逐字一致。
 
 ## 这次推进了什么
 
@@ -39,7 +39,11 @@ python3 -B audit_half.py
 
 [verification.json](verification.json) 记录了题面、94 份本地 Lean 源码及公理检查日志的 SHA-256，另列 19 个新模块的 59 条定理声明。全部 1,195 条声明含历版结果和辅助引理。Lean 4.36.0 本地重编使用了 317 个已核对源码的上游模块，新增模块另经 `leanchecker` 重放。公理检查只出现 `propext`、`Classical.choice`、`Quot.sound`，定理的显式数学前提仍然有效。
 
-本目录公开笔记、有限检查和复核清单。Lean 证明包和官网私密题解均未包含在内。核对公开文件可运行以下命令。
+## 完整证明和脚本在哪里
+
+[lean/](lean/) 内包含 94 份研究源码、[主验证脚本](lean/verify_half.py)、上游源码摘要、有限检查及本地验证日志。完整重编步骤见 [lean/README.md](lean/README.md)。建议从 [GoldbachAbove.lean](lean/GoldbachAbove.lean) 的无条件上界、[GoldbachBoundary.lean](lean/GoldbachBoundary.lean) 的条件分界和 [GoldbachAbundance.lean](lean/GoldbachAbundance.lean) 的条件推论开始。官网私密题解未上传。本分支仅为研究归档，主分支保留原来的图灵机研究。
+
+在本目录运行以下命令可以核对笔记、有限检查与每个研究模块的摘要。
 
 ~~~bash
 python3 - <<'PY'
@@ -47,7 +51,10 @@ from pathlib import Path
 import hashlib, json
 
 report = json.loads(Path('verification.json').read_text(encoding='utf-8'))
-for name, expected in report['visible_files'].items():
+files = dict(report['visible_files'])
+for source in report['source_hashes']:
+    files['lean/' + source['file']] = source['sha256']
+for name, expected in files.items():
     actual = hashlib.sha256(Path(name).read_bytes()).hexdigest()
     if actual != expected:
         raise SystemExit('Digest mismatch for ' + name)

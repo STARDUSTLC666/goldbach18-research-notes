@@ -1097,7 +1097,7 @@ $$
 
 ## 检查范围与版本
 
-本笔记只记录研究结论和未决问题。证明源码保留在私有复核包中。以下为本地验证结果。
+[第十三版 U4 研究源码与复核脚本](https://github.com/STARDUSTLC666/goldbach18-research-notes/tree/84649edce9aecae938ab3c1dfc0e682f5a72a387/research/u4-capacity/lean) 已单独归档。该目录包含 94 个 Lean 研究模块和验证说明，未包含官网私密题解。以下为本地验证结果。
 
 - 在 Lean 4.36.0、Mathlib `fc4f59e577feb1a4956671bc04ac18aaaf8cd842` 下重编 94 个本地模块，核对 1,195 条定理声明，含辅助引理。另为 v2 题面检查了一个直接推论。公理检查只出现 `propext`、`Classical.choice`、`Quot.sound`。
 - 零点相关结果使用官方仓库 `08448dac710a863aaefa784b2b31b7838b6d70f4` 的 317 个上游模块。本次逐份核对上游源码摘要并复用此前编译的上游模块。上游内部声明未计入上述数量。
@@ -1190,7 +1190,7 @@ $$
 | `GoldbachBisect.lean` | `a6fabef31631bda86ee54bac6543e9341bdfff619569a8dc12acfecab4d4e115` |
 | `GoldbachGain.lean` | `ee3cb0effca742d1033ecfd3d349c87e918647c0d532951b441cdacdbcd1ef71` |
 | `GoldbachQuota.lean` | `822b7f78ff6b50572f7ab65d3e7c0d378320532e5b1a5dd3d04bd31536cec3b5` |
-| `GoldbachAbove.lean` | `ff686bb1eda5e5b45f820d89e51b5b8d1af30fb6008869c16bbef331b8740de1` |
+| `GoldbachAbove.lean` | `58f527d6870a87717345cb731caf47312b7dfcabcb55816d552429fceba7e8d1` |
 | `GoldbachBoundary.lean` | `e51d3782d1b74b5239c58f5f67c2cb501667aa940d89fac47cab6e5657318cf7` |
 | `GoldbachOrient.lean` | `af6dfadb66b932d1bd10f9a161f5f2cea0f8066f81a99ca83257a3ae39beadbb` |
 | `GoldbachRepair.lean` | `8f22504a97144723a55d72b082695ea3f56455a0e593046e7082f4e512d10e2f` |

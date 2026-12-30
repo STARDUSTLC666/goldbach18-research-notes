@@ -2,12 +2,17 @@
   "version": 13,
   "task": "L-sieve-parity-u4-beurling-capacity-obstruction",
   "statement_sha256": "5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a",
+  "source_commit": "84649edce9aecae938ab3c1dfc0e682f5a72a387",
   "open_problem_solved": false,
-  "note_commit": "932264975b27c679f50a2fedd7f91b029888eaf0",
+  "note_commit": "fc62cc13148e8f0706990a7922f8838817a89128",
   "visible_files": {
-    "note.md": "a7e8e89e5903065627e0cf64d045cd7ba3ee4121a8aa39e01b39a5807b837aba",
+    "note.md": "037f0fc9f7bee8b46dfc06f82b376d898e4262779fbed7d7a146838d293d2480",
     "audit_half.py": "30644eeee2c8488963f31d8d26c3538db3328c58f468b6ebd3b855f76f3d6690",
-    "half-checks.json": "5d4e88901051a5a1266913e63749874e98cdd37b3f97bcd6bde3a20ea32e2f9b"
+    "half-checks.json": "5d4e88901051a5a1266913e63749874e98cdd37b3f97bcd6bde3a20ea32e2f9b",
+    "lean/SHA256SUMS": "382938788f17fa7fa9e7b335a39b1c291740de62b593b58c4397d54226b6e305",
+    "lean/verify_half.py": "1c9aaaeb76712716035dd6bf85c40025056e5c50873aaeaca3f93789fa17b82f",
+    "lean/half-axioms.txt": "676f2d5aaec03102c9de6c9a838dc5fc207136fc14c94213b2be3dd53c80ccf0",
+    "lean/half-verification.txt": "a71c3f1f6b9d5962c4e57e15230b28ea1698330bf0086aa1e22bc7adffae5202"
   },
   "local_lean_checks": {
     "lean": "4.36.0",
@@ -488,7 +493,7 @@
     {
       "file": "GoldbachAbove.lean",
       "theorems": 6,
-      "sha256": "ff686bb1eda5e5b45f820d89e51b5b8d1af30fb6008869c16bbef331b8740de1",
+      "sha256": "58f527d6870a87717345cb731caf47312b7dfcabcb55816d552429fceba7e8d1",
       "new_in_v13": true,
       "exports": [
         "PartialCover.factor_pos",
