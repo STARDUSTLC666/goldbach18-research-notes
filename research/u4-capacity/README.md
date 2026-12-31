@@ -1,4 +1,26 @@
-# U4 研究 · 第十九版
+# U4 研究 · 第二十版
+
+[两边一起筛，损失只算一次](lean/PEELING.md) · [筛选规则](lean/GoldbachPeelLoop.lean) · [主定理](lean/GoldbachPeelReduction.lean) · [最终归约](lean/GoldbachPeelRemaining.lean) · [Goldbach.tech 题目](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 本版证明了一个可反复应用的判据。任取合格替换中的删除子集 $S$。以 $S$ 和新增集合中[指定区间内的半素数](lean/PEELING.md)为初始两列，逐轮同时去掉无法在两边继续分组的元素。记第 $i$ 轮后的集合为 $S_i,T_i$，则对每个轮数 $i$ 都有
+
+$$
+|S|\le\min\{|S_i|,|T_i|\}+K_{C,b}\frac{N(\log\log N)^2}{(\log N)^3}.
+$$
+
+这里 $C$ 是原题的检验指数，$b$ 控制每个余数类所需的第二层素数个数。固定参数后，误差与轮数无关。若任一轮有一列降到目标量级，原集合就达到同一量级的上界。[最大保留集合](lean/GoldbachPeelFixed.lean)在有限轮后得到。仍需排除两边一直保留大量元素的情形。一般上界与目标仍相差 $\log N/\log\log N$。
+
+[同一张排除表下的差值估计](lean/GoldbachMaskCompare.lean)和[所有未标记余数类的两层覆盖](lean/GoldbachMaskStrong.lean)是证明的关键。新增 29 个 Lean 模块和 90 条定理声明，包含辅助引理。完整复核链有 143 个模块、1,102 条声明。在本目录运行
+
+~~~bash
+cd lean
+sha256sum -c peeling-SHA256SUMS
+python3 -B audit_peeling.py
+~~~
+
+[复核脚本](lean/verify_peeling.py) · [有限检查](lean/peeling-checks.json) · [公理清单](lean/peeling-axioms.txt) · [内核回放](lean/peeling-kernel.txt) · [编译记录](lean/peeling-verification.txt)
+
+## 存档 · U4 第十九版
 
 [两层余数覆盖与重复配对](lean/BRANCHES.md) · [每个余数类的保证](lean/GoldbachBranchTree.lean) · [按元素计的例外总量](lean/GoldbachMassRows.lean) · [共同配对](lean/GoldbachBranchPacking.lean) · [等价归约](lean/GoldbachBranchRemaining.lean) · [Goldbach.tech 题目](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 
