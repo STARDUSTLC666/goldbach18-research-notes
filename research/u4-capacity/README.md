@@ -1,4 +1,32 @@
-# U4 研究 · 第十八版
+# U4 研究 · 第十九版
+
+[两层余数覆盖与重复配对](lean/BRANCHES.md) · [每个余数类的保证](lean/GoldbachBranchTree.lean) · [按元素计的例外总量](lean/GoldbachMassRows.lean) · [共同配对](lean/GoldbachBranchPacking.lean) · [等价归约](lean/GoldbachBranchRemaining.lean) · [Goldbach.tech 题目](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 记 $L=\log N$、$\ell=\log L$、$F=N\ell^2/L^3$、$X=\lfloor N^{1/16}\rfloor$、$t=\lfloor N^{1/512}\rfloor$。对合格替换，可预先选出一批被删素数 $V\subseteq D$，损失至多 $26F$。固定非负整数 $k,b$，任取 $U\subseteq D$。用[正文第 2、3 节](lean/BRANCHES.md)的常数，若
+
+$
+|U|>\max\{A_C(k,b),2B_C(k)+26\}F ,
+$
+
+则 $S=U\cap V$ 同时满足以下要求。
+
+- 超过 $L^k$ 个素数 $L^{k+1}<p\le t$ 满足 $p\nmid N$，而且其每个非零余数类都能继续选超过 $b$ 个奇素数 $q\le t$、$q\ne p$。对每个非零余数 $u\bmod q$，相应双重同余类中 $S$ 的元素都超过 $N/(L^3(p-1)(q-1))$ 个。
+- 对任一素数 $p\le t$，超过一半的元素所在的类能选超过 $L^k$ 个 $q$，还可要求 $q>L^{k+1}$ 且 $q\nmid pN$。这些选择可随第一层余数类改变。
+- 在每个上述双重同余类里，超过一半的元素各有至少 $X^3/2$ 个不同的同余新增半素数伙伴，两个素因子都落在[指定区间](lean/BRANCHES.md)内。所有类使用同一套预先选好的配对。
+
+[剩余任务](lean/GoldbachBranchRemaining.lean)是控制在每个至少占一半的子集中都表现出这些性质的情形，还需保留前面各版的分布和配对条件。一般上界与 U4 目标仍相差 $L/\ell$。
+
+本版新增 20 个 Lean 模块和 74 条定理声明，含辅助引理。完整复核链共 114 个模块、1,012 条声明。在本目录运行
+
+~~~bash
+cd lean
+sha256sum -c branches-SHA256SUMS
+python3 -B audit_branches.py
+~~~
+
+[复核脚本](lean/verify_branches.py) · [有限检查](lean/branches-checks.json) · [公理清单](lean/branches-axioms.txt) · [内核回放](lean/branches-kernel.txt) · [源码编译记录](lean/branches-verification.txt)
+
+## 存档 · U4 第十八版
 
 [大删除集必须覆盖哪些余数](lean/FILTERS.md) · [次数下界](lean/GoldbachFreeRich.lean) · [分组估计](lean/GoldbachFreeInverse.lean) · [等价归约](lean/GoldbachFreeRemaining.lean) · [Goldbach.tech 题目](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 

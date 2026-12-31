@@ -1,0 +1,17 @@
+{
+  "adaptive": {
+    "multiple_failures": 626544,
+    "tables": 875840
+  },
+  "balanced": 132814,
+  "incidence": 720,
+  "mass": {
+    "nonempty_sparse": 1025,
+    "rich": 827,
+    "unit_rows": 1872
+  },
+  "repeated": {
+    "large_retained": 118,
+    "small": 2214
+  }
+}
