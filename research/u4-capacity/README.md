@@ -1,4 +1,21 @@
-# U4 研究 · 第二十一版
+# U4 研究 · 第二十二版
+
+[中文证明与复核方法](lean/DEFICITS.md) · [素数占比](lean/GoldbachDeficitCoverage.lean) · [分组上界](lean/GoldbachDeficitTail.lean) · [带权判据](lean/GoldbachDeficitCertificate.lean) · [剩余命题](lean/GoldbachDeficitRemaining.lean) · [Goldbach.tech 题目](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 本版证明了两项结果。记 $L=\log N$、$\ell=\log L$、$F=N\ell^2/L^3$，只考虑充分大的 $N$ 和合格替换。
+
+1. 把任一列的元素按允许的模数 $m$ 分组。对一个组，在每个 $p\le\exp(L/(1024\ell))$、$p\nmid m$ 的素数上，统计人数至多等于均分人数四分之一的非零余数类占比。若这些比例之和至少为 $4\log(L/\ell)$，就把该组计入。[所有计入的组](lean/GoldbachDeficitUniform.lean)合起来只有 $O_C(F)$ 个元素。这个结论对每个 $m$ 分别成立。
+2. 若初始删除子集超过[指定常数](lean/GoldbachDeficitAlternative.lean)乘以 $F$，则在上述素数范围内，超过 $255/256$ 的素数各自只需少于 $4L$ 个例外余数。其余每个非零余数在左右两列的人数都严格超过对应稳定列长度除以 $4(p-1)$。例外余数可以固定，所有轮次共用。[素数个数估计](lean/GoldbachDeficitFrequency.lean)也适用于由 2 起算、终点充分大的每个较短范围。
+
+还需给出分布接近均匀的稳定集合的上界。一般界与目标相差 $L/\ell$。新增 23 个 Lean 模块、73 条定理声明（含辅助引理）。[196 个模块从源码编译通过](lean/deficits-verification.txt)，[1,265 条声明的公理依赖](lean/deficits-axioms.txt)和[新增模块的内核回放](lean/deficits-kernel.txt)均已检查。可在本目录快速复核。
+
+~~~bash
+cd lean
+sha256sum -c deficits-SHA256SUMS
+python3 -B audit_deficits.py
+~~~
+
+## 存档 · U4 第二十一版
 
 [中文证明与复核方法](lean/PRODUCTS.md) · [计数判据](lean/GoldbachProductThreshold.lean) · [素数个数下界](lean/GoldbachProductGrowth.lean) · [跨轮共用的例外](lean/GoldbachProductCommon.lean) · [剩余命题](lean/GoldbachProductRemaining.lean) · [Goldbach.tech 题目](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 

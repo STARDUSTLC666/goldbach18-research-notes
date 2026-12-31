@@ -1,0 +1,26 @@
+{
+  "mask_average": {
+    "tables": 4096,
+    "point_identities": 196608,
+    "density_identities": 32768
+  },
+  "conditional_rows": {
+    "subsets": 4096,
+    "moduli": 8,
+    "fibers": 147456,
+    "incidence_checks": 196608,
+    "nonempty_thin": 339,
+    "positive_ties": 199
+  },
+  "shared_exceptions": {
+    "column_pairs": 65536,
+    "superset_checks": 74133,
+    "proportion_bounds": 393216,
+    "prime_initial_segments": 393216
+  },
+  "fractional_cover": {
+    "weight_vectors": 2187,
+    "covers": 655,
+    "debit_checks": 10935
+  }
+}
