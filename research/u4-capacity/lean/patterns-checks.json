@@ -1,0 +1,32 @@
+{
+  "correlation": {
+    "W": [
+      3,
+      5,
+      7
+    ],
+    "kl_coupled": "1.70604353",
+    "kl_full_support_mixture": "0.43791273",
+    "kl_independent": "0E-8",
+    "labels": 768,
+    "model_prediction": "65/288",
+    "q": 97
+  },
+  "crt": {
+    "laws": 650,
+    "list_rules": 3250,
+    "reduced_residues": 207232
+  },
+  "lift": {
+    "lifts": 15825,
+    "local_tests": 274200
+  },
+  "swap": {
+    "N": 128,
+    "fractional_mixtures": 81,
+    "nonunit_projections": 6,
+    "subset_modulus_pairs": 4092,
+    "subsets": 1023,
+    "variational_tests": 12276
+  }
+}

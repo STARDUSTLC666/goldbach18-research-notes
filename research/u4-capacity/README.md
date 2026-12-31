@@ -1,4 +1,30 @@
-# U4 研究 · 第十四版
+# U4 研究 · 第十五版
+
+[余数与小素因子的联合分布](lean/PATTERNS.md) · [最终等价归约](lean/GoldbachPatternRemaining.lean) · [重编译脚本](lean/verify_patterns.py) · [公理清单](lean/patterns-axioms.txt) · [Goldbach.tech 题面](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 在第十四版的约数上界之外，本版考察原数模 $q$ 的余数与补数有哪些小素因子。这可以识别单独看两边的频率时看不到的关联。
+
+令 $L=\log N$、$\ell=\log L$、$F=N\ell^2/L^3$。对每个合格替换、任意 $U\subseteq D\cup A$ 且 $|U|\ge F$，本版证明
+
+$$
+|U|\exp I_{q,W}(U)\ll_C \frac{N\ell}{L^2}.
+$$
+
+$I_{q,W}$ 度量联合分布相对于独立参考模型的偏离程度，模数和素数范围见[研究说明](lean/PATTERNS.md)。若 $I_{q,W}(U)\ge\ell-\log\ell$，则 $|U|\ll_C F$。本版也给出了用多个模数分别覆盖不同元素的充分条件。仍需控制约数较少、联合分布分散且不满足覆盖条件的可恢复删除。
+
+本版新增 14 个 Lean 模块和 61 条定理声明，含辅助引理。复核链共 46 个模块、728 条声明。下方保留以前版本及各自的验证记录。在本目录运行
+
+~~~bash
+cd lean
+sha256sum -c patterns-SHA256SUMS
+python3 -B audit_patterns.py
+~~~
+
+[有限检查](lean/patterns-checks.json) · [Lean 内核回放](lean/patterns-kernel.txt) · [从源码重编译的输出](lean/patterns-verification.txt)
+
+---
+
+## 存档 · U4 第十四版
 
 [补数的约数上限与剩余问题](lean/MOMENTS.md) · [Lean 归约入口](lean/GoldbachRemaining.lean) · [重编译脚本](lean/verify_moments.py) · [公理检查](lean/moments-axioms.txt) · [Goldbach.tech 题面](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 

@@ -1,0 +1,52 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+L-sieve-parity-u4-beurling-capacity-obstruction 5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a
+Compiled GoldbachCertificates.lean from source.
+Compiled GoldbachDensity.lean from source.
+Compiled GoldbachFree.lean from source.
+Compiled GoldbachWindow.lean from source.
+Compiled GoldbachProfile.lean from source.
+Compiled GoldbachSlices.lean from source.
+Compiled GoldbachInverse.lean from source.
+Compiled GoldbachDivisor.lean from source.
+Compiled GoldbachTag.lean from source.
+Compiled GoldbachCover.lean from source.
+Compiled GoldbachTranslate.lean from source.
+Compiled GoldbachFamily.lean from source.
+Compiled GoldbachPrefix.lean from source.
+Compiled GoldbachLogBudget.lean from source.
+Compiled GoldbachEulerCover.lean from source.
+Compiled GoldbachTilt.lean from source.
+Compiled GoldbachCleanRows.lean from source.
+Compiled GoldbachWideRows.lean from source.
+Compiled GoldbachRowMoment.lean from source.
+Compiled GoldbachOutliers.lean from source.
+Compiled GoldbachFullMoment.lean from source.
+Compiled GoldbachPrimeCount.lean from source.
+Compiled GoldbachSquarePrice.lean from source.
+Compiled GoldbachSquareRows.lean from source.
+Compiled GoldbachTauPowers.lean from source.
+Compiled GoldbachTauError.lean from source.
+Compiled GoldbachTauMoment.lean from source.
+Compiled GoldbachTauCut.lean from source.
+Compiled GoldbachTauReduction.lean from source.
+Compiled GoldbachEmpirical.lean from source.
+Compiled GoldbachOptimize.lean from source.
+Compiled GoldbachRemaining.lean from source.
+Compiled GoldbachOffsetRows.lean from source.
+Compiled GoldbachOffsetEnergy.lean from source.
+Compiled GoldbachOffsetSieve.lean from source.
+Compiled GoldbachPatternLaw.lean from source.
+Compiled GoldbachPatternCost.lean from source.
+Compiled GoldbachPatternAtoms.lean from source.
+Compiled GoldbachPatternTransfer.lean from source.
+Compiled GoldbachPatternEvent.lean from source.
+Compiled GoldbachPatternScore.lean from source.
+Compiled GoldbachPatternEntropy.lean from source.
+Compiled GoldbachPatternKL.lean from source.
+Compiled GoldbachPatternPredict.lean from source.
+Compiled GoldbachPatternMix.lean from source.
+Compiled GoldbachPatternRemaining.lean from source.
+Lean OK. 728 theorem declarations. Axioms Classical.choice, Quot.sound, propext
+Finite checks OK. {"correlation": {"W": [3, 5, 7], "kl_coupled": "1.70604353", "kl_full_support_mixture": "0.43791273", "kl_independent": "0E-8", "labels": 768, "model_prediction": "65/288", "q": 97}, "crt": {"laws": 650, "list_rules": 3250, "reduced_residues": 207232}, "lift": {"lifts": 15825, "local_tests": 274200}, "swap": {"N": 128, "fractional_mixtures": 81, "nonunit_projections": 6, "subset_modulus_pairs": 4092, "subsets": 1023, "variational_tests": 12276}}
+The U4 bound remains open for the diffuse residual set.
