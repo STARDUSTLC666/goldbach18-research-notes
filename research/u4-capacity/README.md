@@ -1,4 +1,21 @@
-# U4 研究 · 第二十二版
+# U4 研究 · 第二十三版
+
+[中文证明与复核方法](lean/BALANCE.md) · [原集合上界](lean/GoldbachBalanceOriginal.lean) · [跨轮分布](lean/GoldbachBalanceCoverage.lean) · [等价归约](lean/GoldbachBalanceRemaining.lean) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 记 $L=\log N$、$\ell=\log L$、$F=N\ell^2/L^3$、$Z=\lfloor\exp(L/(1024\ell))\rfloor$。下述结论对充分大的 $N$ 和合格替换成立。
+
+- 将任一列的任意子集按一个允许的模数 $m$ 分组。对每组 $T$，用 $d_p(T)$ 表示模 $p$ 的实际分布与非零类均匀分布的总变差。[累计偏差](lean/GoldbachBalanceOriginal.lean) $\sum_{p\le Z,\,p\nmid m}(d_p(T)-1/L)_+^2$ 至少为 $32\log(L/\ell)$ 的所有组，合计只有 $O_C(F)$ 个元素。该结论对每个 $m$ 分别成立，计数包括原集合的全部元素。
+- 若初始删除子集超过[指定常数](lean/GoldbachBalanceAlternative.lean)乘以 $F$，则在 $p\le Z$ 的素数中，少于 $1/L$ 的素数需要排除。对其余素数，任意一组非零余数的实际占比和均匀占比之差的绝对值均小于 $3/L$。[同一份例外素数名单](lean/GoldbachBalanceCoverage.lean)用于左右两列和所有轮次，分母取各列当轮人数。
+
+满足这些分布条件的稳定集合仍需要规模上界。一般界与目标相差 $L/\ell$。本版新增 31 个 Lean 模块和 121 条定理声明，含辅助引理。[227 个模块从源码编译通过](lean/balance-verification.txt)，[1,386 条定理声明的公理依赖](lean/balance-axioms.txt)和[新增模块的内核回放](lean/balance-kernel.txt)均已检查。
+
+~~~bash
+cd lean
+sha256sum -c balance-SHA256SUMS
+python3 -B audit_balance.py
+~~~
+
+## 存档 · U4 第二十二版
 
 [中文证明与复核方法](lean/DEFICITS.md) · [素数占比](lean/GoldbachDeficitCoverage.lean) · [分组上界](lean/GoldbachDeficitTail.lean) · [带权判据](lean/GoldbachDeficitCertificate.lean) · [剩余命题](lean/GoldbachDeficitRemaining.lean) · [Goldbach.tech 题目](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 

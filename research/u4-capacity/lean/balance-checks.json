@@ -1,0 +1,15 @@
+{
+  "chain_comparisons": 1728,
+  "clipped_inequalities": 19968,
+  "crt_gate_identities": 900,
+  "crt_polynomial_cases": 270,
+  "empirical_lower_bounds": 225,
+  "event_inequalities": 22016,
+  "nested_pairs": 26244,
+  "p3_counts_9_11": {
+    "old_thin_fraction": "0",
+    "total_variation": "1/20",
+    "triangular_discrimination": "2/399"
+  },
+  "scope": "Finite diagnostics only. Exact rational counts, floating-point exponentials."
+}
