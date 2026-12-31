@@ -1,0 +1,77 @@
+Clean dependency build in two stages
+
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Compiled GoldbachCertificates.lean from source.
+Compiled GoldbachDensity.lean from source.
+Compiled GoldbachFree.lean from source.
+Compiled GoldbachWindow.lean from source.
+Compiled GoldbachProfile.lean from source.
+Compiled GoldbachSlices.lean from source.
+Compiled GoldbachInverse.lean from source.
+Compiled GoldbachDivisor.lean from source.
+Compiled GoldbachTag.lean from source.
+Compiled GoldbachCover.lean from source.
+Compiled GoldbachTranslate.lean from source.
+Compiled GoldbachFamily.lean from source.
+Compiled GoldbachPrefix.lean from source.
+Compiled GoldbachLogBudget.lean from source.
+Compiled GoldbachEulerCover.lean from source.
+Compiled GoldbachTilt.lean from source.
+Compiled GoldbachCleanRows.lean from source.
+Compiled GoldbachWideRows.lean from source.
+Compiled GoldbachRowMoment.lean from source.
+Compiled GoldbachOutliers.lean from source.
+Compiled GoldbachFullMoment.lean from source.
+Compiled GoldbachPrimeCount.lean from source.
+Compiled GoldbachSquarePrice.lean from source.
+Compiled GoldbachSquareRows.lean from source.
+Compiled GoldbachTauPowers.lean from source.
+Compiled GoldbachTauError.lean from source.
+Compiled GoldbachTauMoment.lean from source.
+Compiled GoldbachTauCut.lean from source.
+Compiled GoldbachTauReduction.lean from source.
+Compiled GoldbachEmpirical.lean from source.
+Compiled GoldbachOptimize.lean from source.
+Compiled GoldbachRemaining.lean from source.
+Compiled GoldbachOffsetRows.lean from source.
+Compiled GoldbachOffsetEnergy.lean from source.
+Compiled GoldbachOffsetSieve.lean from source.
+Compiled GoldbachPatternLaw.lean from source.
+Compiled GoldbachPatternCost.lean from source.
+Compiled GoldbachPatternAtoms.lean from source.
+Compiled GoldbachPatternTransfer.lean from source.
+Compiled GoldbachPatternEvent.lean from source.
+Compiled GoldbachPatternScore.lean from source.
+Compiled GoldbachPatternEntropy.lean from source.
+Compiled GoldbachPatternKL.lean from source.
+Compiled GoldbachPatternPredict.lean from source.
+Compiled GoldbachPatternMix.lean from source.
+Compiled GoldbachPatternRemaining.lean from source.
+Lean OK. 728 theorem declarations. Axioms Classical.choice, Quot.sound, propext
+
+Additional sources in the same isolated build directory
+
+Compiled GoldbachPeriodAverage.lean from source.
+Compiled GoldbachPeriodBlocks.lean from source.
+Compiled GoldbachPeriodEnergy.lean from source.
+Compiled GoldbachPeriodMax.lean from source.
+Compiled GoldbachLocalSieve.lean from source.
+Compiled GoldbachLocalMobius.lean from source.
+Compiled GoldbachLocalTransfer.lean from source.
+Compiled GoldbachCommonErrors.lean from source.
+Compiled GoldbachCommonRows.lean from source.
+Compiled GoldbachCommonSet.lean from source.
+Compiled GoldbachCommonAtoms.lean from source.
+Compiled GoldbachCommonCover.lean from source.
+Compiled GoldbachCommonProjection.lean from source.
+Compiled GoldbachLocalChoice.lean from source.
+Compiled GoldbachClassUnion.lean from source.
+Compiled GoldbachChoiceRemaining.lean from source.
+
+Axiom check of the combined closure
+
+L-sieve-parity-u4-beurling-capacity-obstruction 5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a
+Lean OK. 796 theorem declarations. Axioms Classical.choice, Quot.sound, propext
+
+Finite checks OK. {"blocks": {"intervals": 84, "period_pairs": 1680, "signed_inputs": 28, "thresholds": 1260}, "comparison": {"N": "2^128", "X": 256, "adaptive_score": "4.23339301", "best_fixed_modulus": 137, "fixed_score": "1.88116811", "labels": "empty prime set", "sample_primes": 608, "threshold": "2.98466350"}, "mobius": {"classes": 15040, "points": 55680, "truncations_with_error": 6524}, "swap": {"N": 128, "moduli": 7, "nonunit_projections": 13, "observations": 35840, "strict_improvements": 638, "subsets": 1023}}

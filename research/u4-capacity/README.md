@@ -1,4 +1,32 @@
-# U4 研究 · 第十五版
+# U4 研究 · 第十六版
+
+[逐项选择模数的判据与证明](lean/CHOICES.md) · [最终等价归约](lean/GoldbachChoiceRemaining.lean) · [重编译脚本](lean/verify_choices.py) · [公理清单](lean/choices-axioms.txt) · [Goldbach.tech 题面](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 本版证明，同一集合中不同元素可以分别选择模数和用于观察补数的小素数表。这样能识别分散在不同同余类中的集中现象。
+
+令 $L=\log N$、$\ell=\log L$、$F=N\ell^2/L^3$。对合格替换的任意 $U\subseteq D\cup A$，若 $|U|\ge F$，则
+
+$$
+|U|\exp J\ll_C N\ell/L^2 .
+$$
+
+$J$ 是逐项选择后的平均对数概率比。每个选择都在整个 $U$ 上计算频率，允许的模数满足 $1\le q\le N^{1/16}$ 和 $\tau(q)\le L^{16}$。只要 $J\ge\ell-\log\ell$ 就有 $|U|\ll_C F$。选择范围和[算例](lean/CHOICES.md)见研究说明。
+
+[共同例外集](lean/GoldbachCommonSet.lean)的误差只需计算一次。这也使[加权覆盖](lean/GoldbachCommonCover.lean)可以去掉各函数上界之和的限制。另一条[同余类并集估计](lean/GoldbachClassUnion.lean)允许模数达到 $N^{1/8}$ 且约数个数不超过 $L^{22}$。仍需控制得分低且不能低代价覆盖的可恢复删除。
+
+本版新增 16 个 Lean 模块、68 条定理声明，含辅助引理。完整复核链共 62 个模块、796 条声明。在本目录运行
+
+~~~bash
+cd lean
+sha256sum -c choices-SHA256SUMS
+python3 -B audit_choices.py
+~~~
+
+[有限检查](lean/choices-checks.json) · [Lean 内核回放](lean/choices-kernel.txt) · [从源码重编译的输出](lean/choices-verification.txt)
+
+---
+
+## 存档 · U4 第十五版
 
 [余数与小素因子的联合分布](lean/PATTERNS.md) · [最终等价归约](lean/GoldbachPatternRemaining.lean) · [重编译脚本](lean/verify_patterns.py) · [公理清单](lean/patterns-axioms.txt) · [Goldbach.tech 题面](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 

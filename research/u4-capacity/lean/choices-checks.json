@@ -1,0 +1,31 @@
+{
+  "blocks": {
+    "intervals": 84,
+    "period_pairs": 1680,
+    "signed_inputs": 28,
+    "thresholds": 1260
+  },
+  "comparison": {
+    "N": "2^128",
+    "X": 256,
+    "adaptive_score": "4.23339301",
+    "best_fixed_modulus": 137,
+    "fixed_score": "1.88116811",
+    "labels": "empty prime set",
+    "sample_primes": 608,
+    "threshold": "2.98466350"
+  },
+  "mobius": {
+    "classes": 15040,
+    "points": 55680,
+    "truncations_with_error": 6524
+  },
+  "swap": {
+    "N": 128,
+    "moduli": 7,
+    "nonunit_projections": 13,
+    "observations": 35840,
+    "strict_improvements": 638,
+    "subsets": 1023
+  }
+}
