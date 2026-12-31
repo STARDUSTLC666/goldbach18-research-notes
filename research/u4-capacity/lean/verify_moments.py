@@ -1,0 +1,136 @@
+"""Check the U4 moment reduction from Lean sources with only Mathlib as an external import."""
+
+import argparse
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import sys
+import tempfile
+
+ROOT = Path(__file__).resolve().parent
+MATHLIB = 'fc4f59e577feb1a4956671bc04ac18aaaf8cd842'
+PUBLISHED = '5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a'
+TARGET = 'L-sieve-parity-u4-beurling-capacity-obstruction'
+BASE = 'Certificates Density Free Window Profile Slices Inverse Divisor Tag Cover Translate Family'.split()
+NEW = 'Prefix LogBudget EulerCover Tilt CleanRows WideRows RowMoment Outliers FullMoment PrimeCount SquarePrice SquareRows TauPowers TauError TauMoment TauCut TauReduction Empirical Optimize Remaining'.split()
+COUNTS = [164, 17, 71, 57, 70, 95, 81, 4, 7, 5, 5, 6, 5, 3, 4, 4, 5, 5, 4, 3, 5, 4, 6, 5, 5, 3, 2, 6, 5, 4, 5, 2]
+ALLOWED = {'propext', 'Quot.sound', 'Classical.choice'}
+
+
+def digest(b):
+    return hashlib.sha256(b).hexdigest()
+
+
+def environment(use_path):
+    env = os.environ.copy()
+    if not use_path:
+        for key in ('PATH', 'LEAN_PATH'):
+            env[key] = subprocess.check_output(['lake', 'env', 'printenv', key], text=True).strip()
+    env['LEAN_PATH'] = os.pathsep.join(str(Path(v).resolve()) for v in env['LEAN_PATH'].split(os.pathsep) if v)
+    version = subprocess.check_output(['lean', '--version'], env=env, text=True).strip()
+    assert 'version 4.36.0' in version, version
+    pins = json.loads(Path('lake-manifest.json').read_text(encoding='utf8'))['packages']
+    assert [p.get('rev') for p in pins if p['name'] == 'mathlib'] == [MATHLIB]
+    print(version, flush=True)
+    print('Mathlib', MATHLIB, flush=True)
+    return env
+
+
+def sources():
+    names, modules, deps = [], {}, {}
+    for s, count in zip(BASE+NEW, COUNTS, strict=True):
+        n = 'Goldbach'+s
+        text = (ROOT / (n+'.lean')).read_text(encoding='utf8')
+        imports = re.findall(r'^import (\S+)', text, re.M)
+        assert imports and all(d in modules or d == 'Mathlib' for d in imports), n
+        deps[n] = set(imports) - {'Mathlib'}
+        assert not re.search(r'\b(sorry|admit|axiom|native_decide|unsafe)\b', text), n
+        stack = []
+        start = len(names)
+        for cmd, x in re.findall(r'^(namespace|theorem|end) ([^\s:]+)', text, re.M):
+            if cmd == 'namespace':
+                stack.append(x)
+            elif cmd == 'end':
+                assert stack.pop() == x, (n,x)
+            else:
+                names.append('.'.join(stack+[x]))
+        assert not stack and len(names)-start == count, n
+        modules[n] = text
+    seen = set()
+    def visit(n):
+        if n not in seen:
+            seen.add(n)
+            for d in deps[n]:
+                visit(d)
+    visit('GoldbachRemaining')
+    assert seen == set(modules)
+    assert len(names) == len(set(names)) == sum(COUNTS) == 667
+    assert sum(COUNTS[len(BASE):]) == 85
+    frozen = modules['GoldbachCertificates'].split('def Published : Prop :=\n  ')[1].splitlines()[0]
+    assert digest(frozen.encode()) == PUBLISHED
+    assert {'SwapMoment.full', 'PrimeCount.endpoint', 'SquareRows.quotient_moment',
+            'TauMoment.full', 'TauCut.upper', 'TauCut.shape', 'TauReduction.exact_free',
+            'TauReduction.exact_window', 'TauReduction.restrictions', 'Empirical.optimal',
+            'RemainingCapacity.alternative', 'RemainingCapacity.exact_remaining'} <= set(names)
+    return modules, names
+
+
+def compile_sources(td, env, modules):
+    cmd = ['lean', '-DautoImplicit=false', '-DrelaxedAutoImplicit=false',
+           '-DwarningAsError=true', '--tstack=131072', '--root='+str(td)]
+    for name, text in modules.items():
+        path = td / (name+'.lean')
+        path.write_text(text, encoding='utf8')
+        subprocess.run(cmd+['-o',str(path.with_suffix('.olean')),str(path)], env=env, check=True)
+        print('Compiled',path.name,'from source.',flush=True)
+    return cmd
+
+
+def axioms(td, env, cmd, names):
+    path = td/'CheckResults.lean'
+    path.write_text('import GoldbachRemaining\n'+''.join('#print axioms '+n+'\n' for n in names),encoding='utf8')
+    r = subprocess.run(cmd+[str(path)], env=env, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, encoding='utf8')
+    if r.returncode:
+        raise RuntimeError(r.stdout)
+    found = {}
+    for line in r.stdout.splitlines():
+        m = re.fullmatch(r"'([^']+)' (?:depends on axioms: \[(.*?)\]|does not depend on any axioms)", line)
+        assert m and m[1] not in found, line
+        found[m[1]] = set(m[2].split(', ')) if m[2] else set()
+        assert found[m[1]] <= ALLOWED, line
+    assert set(found) == set(names)
+    record = ROOT/'moments-axioms.txt'
+    if record.exists():
+        assert sorted(record.read_text(encoding='utf8').splitlines()) == sorted(r.stdout.splitlines())
+    else:
+        record.write_text(r.stdout, encoding='utf8')
+    print('Lean OK.',len(names),'theorem declarations. Axioms',', '.join(sorted(set.union(*found.values()))),flush=True)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument('--use-lean-path',action='store_true',help='Use the configured Lean binary and LEAN_PATH.')
+    ap.add_argument('--kernel',action='store_true',help='Also run leanchecker on each of the 20 new modules.')
+    args = ap.parse_args()
+    if not __debug__:
+        raise RuntimeError('Enable Python assertions for this check.')
+    env = environment(args.use_lean_path)
+    modules, names = sources()
+    print(TARGET,PUBLISHED,flush=True)
+    with tempfile.TemporaryDirectory(prefix='u4-moments-') as td:
+        td = Path(td).resolve()
+        env['LEAN_PATH'] = str(td)+os.pathsep+env['LEAN_PATH']
+        cmd = compile_sources(td,env,modules)
+        axioms(td,env,cmd,names)
+        if args.kernel:
+            for s in NEW:
+                subprocess.run(['leanchecker','-v','Goldbach'+s],cwd=td,env=env,check=True)
+    subprocess.run([sys.executable,'-B',str(ROOT/'audit_moments.py')],check=True)
+    print('The U4 estimate on the residual set is open. No zero hypothesis is needed for these moment estimates.')
+
+
+if __name__ == '__main__':
+    main()

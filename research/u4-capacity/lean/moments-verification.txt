@@ -1,0 +1,38 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+L-sieve-parity-u4-beurling-capacity-obstruction 5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a
+Compiled GoldbachCertificates.lean from source.
+Compiled GoldbachDensity.lean from source.
+Compiled GoldbachFree.lean from source.
+Compiled GoldbachWindow.lean from source.
+Compiled GoldbachProfile.lean from source.
+Compiled GoldbachSlices.lean from source.
+Compiled GoldbachInverse.lean from source.
+Compiled GoldbachDivisor.lean from source.
+Compiled GoldbachTag.lean from source.
+Compiled GoldbachCover.lean from source.
+Compiled GoldbachTranslate.lean from source.
+Compiled GoldbachFamily.lean from source.
+Compiled GoldbachPrefix.lean from source.
+Compiled GoldbachLogBudget.lean from source.
+Compiled GoldbachEulerCover.lean from source.
+Compiled GoldbachTilt.lean from source.
+Compiled GoldbachCleanRows.lean from source.
+Compiled GoldbachWideRows.lean from source.
+Compiled GoldbachRowMoment.lean from source.
+Compiled GoldbachOutliers.lean from source.
+Compiled GoldbachFullMoment.lean from source.
+Compiled GoldbachPrimeCount.lean from source.
+Compiled GoldbachSquarePrice.lean from source.
+Compiled GoldbachSquareRows.lean from source.
+Compiled GoldbachTauPowers.lean from source.
+Compiled GoldbachTauError.lean from source.
+Compiled GoldbachTauMoment.lean from source.
+Compiled GoldbachTauCut.lean from source.
+Compiled GoldbachTauReduction.lean from source.
+Compiled GoldbachEmpirical.lean from source.
+Compiled GoldbachOptimize.lean from source.
+Compiled GoldbachRemaining.lean from source.
+Lean OK. 667 theorem declarations. Axioms Classical.choice, Quot.sound, propext
+Finite checks OK. {"euler": 1152, "prefix": {"crossing": 8893, "empty": 1427, "exact_floor": 1838, "full": 2592, "many_omitted": 16, "samples": 12886}, "rows": 3500, "squares": {"inputs": 20000, "noncoprime_square_root_and_quotient": 2368}, "swap": {"N": 128, "complements": [65, 67, 77, 93, 95, 97, 105, 109, 119, 123], "largest_score_rounded": "2.08508872", "subsets": 1023}}
+The U4 estimate on the residual set is open. No zero hypothesis is needed for these moment estimates.

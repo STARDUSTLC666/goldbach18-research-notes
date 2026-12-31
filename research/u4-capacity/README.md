@@ -1,4 +1,29 @@
-# U4 第十三版 · 部分覆盖和每对只取一个素数
+# U4 研究 · 第十四版
+
+[补数的约数上限与剩余问题](lean/MOMENTS.md) · [Lean 归约入口](lean/GoldbachRemaining.lean) · [重编译脚本](lean/verify_moments.py) · [公理检查](lean/moments-axioms.txt) · [Goldbach.tech 题面](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**现行 U4 仍开放。** 对充分大的偶数 $N$，记 $L=\log N$、$\ell=\log L$。对每个满足原条件的替换，已证明
+
+$$
+\#\left\{n\in D\cup A:\tau(N-n)\ge\frac{L^{e\log 2}}{\ell^{\log 2}}\right\}
+\ll_C \frac{N\ell^2}{L^3}.
+$$
+
+这里 $\tau$ 表示正约数个数。现在只需控制约数个数低于该分界的可恢复删除。分界小于 $L^{1.89}$，此前归约使用 $L^4$。这项估计没有额外覆盖条件或零点假设。约数少的补数对应多少删除，仍缺统一上界。
+
+本次增加 20 个 Lean 模块、85 条定理声明，包含辅助引理。第十四版的复核链只需其中的新增模块和 12 个既有模块，共 667 条声明。它用独立的核对清单，保留下方第十三版的笔记、源码和验证记录。在本目录可运行
+
+~~~bash
+cd lean
+sha256sum -c moments-SHA256SUMS
+python3 -B audit_moments.py
+~~~
+
+[详细编译说明](lean/MOMENTS.md#4-如何复核) · [有限检查](lean/moments-checks.json) · [Lean 内核回放](lean/moments-kernel.txt) · [从源码重编译的输出](lean/moments-verification.txt)
+
+---
+
+## 存档 · U4 第十三版 · 部分覆盖和每对只取一个素数
 
 [完整笔记](note.md) · [Lean 研究源码与重编说明](lean/README.md) · [本地复核清单](verification.json) · [原项目研究 PR #16369](https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/16369) · [Goldbach.tech 题目](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 
