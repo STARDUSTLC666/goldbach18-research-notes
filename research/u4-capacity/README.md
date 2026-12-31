@@ -1,4 +1,17 @@
-# U4 研究 · 第二十三版
+# U4 研究 · 第二十四版
+
+[中文证明与复核方法](lean/RARE.md) · [连续偶数上的归约](lean/GoldbachRareRun.lean) · [逐点估计](lean/GoldbachRareShift.lean) · [例外目标计数](lean/GoldbachRareCount.lean) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 令 $L=\log N$、$\ell=\log L$、$F=N\ell^2/L^3$。本版分别处理单个大偶数上的删除上界和允许合格替换的偶数有多少。
+
+- 对任一列 $U=D$ 或 $A$，从 $N$ 到 $N+\lfloor\ell\rfloor$ 检查所有偶数 $y$。至多 $O_C(F)$ 个元素 $x\in U$ 能在某个位置使 $y-x$ 为素数、属于 $A$ 或不含任何不超过 $\lfloor\exp(L/512)\rfloor^{16}$ 的素因子。若能在任意一列把其余元素也控制到 $O_C(F)$，则可完成原题。见 [RareRun.exact_run](lean/GoldbachRareRun.lean)。
+- 对每个固定的 $C\ge0$ 和自然数 $k$，在 $[1,X]$ 中允许合格替换的偶数只有 $o(X/(\log X)^k)$ 个。任意一组替换之后，$[N/2,N]$ 中保留的有序素数对不足或等于 $N/(32L^2)$ 组的偶数，都落在同一份稀疏名单内。名单只依赖普通素数表示数。见 [RareShared.shared](lean/GoldbachRareShared.lean) 和 [RareNearby.union_bound](lean/GoldbachRareNearby.lean)。
+
+本版新增 24 个 Lean 模块、95 条定理声明，含辅助引理。逐点版可独立于社区解析数论模块复核，稀疏性计数另需 46 个固定版本的社区模块。完整证明仍缺少对剩余元素的统一上界。未向 Goldbach.tech 提交整题。
+
+[验证脚本](lean/verify_rare.py) · [独立算例](lean/audit_rare.py) · [验证记录](lean/rare-verification.txt) · [公理依赖](lean/rare-axioms.txt) · [校验清单](lean/rare-SHA256SUMS)
+
+## 存档 · U4 第二十三版
 
 [中文证明与复核方法](lean/BALANCE.md) · [原集合上界](lean/GoldbachBalanceOriginal.lean) · [跨轮分布](lean/GoldbachBalanceCoverage.lean) · [等价归约](lean/GoldbachBalanceRemaining.lean) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 

@@ -1,0 +1,11 @@
+{
+  "coefficient_checks": 647,
+  "equal_size_swaps": 15709,
+  "fractional_and_block_checks": 7596,
+  "ordered_count_checks": 135388,
+  "prime_midpoints_deleted": 34947,
+  "short_interval_checks": 16120,
+  "sieve_square_checks": 18431,
+  "survival_checks": 9239,
+  "swaps_without_target_pair": 888
+}

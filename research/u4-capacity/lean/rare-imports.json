@@ -1,0 +1,350 @@
+{
+  "repository": "CGandGameEngineLearner/goldbach-proofs",
+  "commit": "b58251873257f04342dfe9662fd8a56c02da9ee0",
+  "root": "lean",
+  "catalog": "https://www.goldbach.tech/verified-imports.json",
+  "roots": [
+    "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinaryMean",
+    "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinaryPrimePowers"
+  ],
+  "modules": [
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AnalyticTools.QuadraticEulerFactors",
+      "sha256": "11af5de2d04bc80e82edc8672dfcb872cb860842137bd7e95c2db4359faaf491",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.CircleMethod",
+      "sha256": "9cdad6167f7e73583980a5a688a67a23dfe05f5295c1b3aa50fd22f738726f7c",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangModularPartitions.AnalyticNumberTheory.AnalyticTools.Gamma.InfiniteProducts",
+      "sha256": "7840dacb5b7d5f75cf3a512e63e338a63bd8ee9907e9be132f9f713c91d736ba",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletLFunctions.GaussSums",
+      "sha256": "f146e33cda1ab9c5fac09d9e989d6032238af7023e53776c122368681bfd5be3",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.DivisorSums",
+      "sha256": "42f590cfcba6c3bdf569f2fba9850740e059e222cbcf1cb892549486c9697bd0",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+      "sha256": "9d72af1a83981f0263c93e23b304d5f9c232106be407767d6cee8036c6e55d91",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+      "sha256": "66be5fd931f90366778e7b406d78e12d8eab6ac833b4776852e6606f9b09ea26",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.Chebyshev",
+      "sha256": "487b99c2e8c5794a3d189236b90c66f1ab066318fb55cdcfca67cddb26a90677",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.ExponentialSums.VaughanIdentity",
+      "sha256": "09fc51ac442c04a107cbff727f0997909399b109da319089e3d8ae1f2cf82273",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.DivisorSums",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.Chebyshev"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.Convergence",
+      "sha256": "a199beecced302412944e8f45cf3f9793c54c44754b317012e950a5f0ec0dcfe",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.Perron",
+      "sha256": "b32b2dae75407635cec838627221c9380a6ca7950595492ab87d178adc0648ca",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.Convergence"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.PerronRectangle",
+      "sha256": "008a606223b67ca1ff890f63bfa9335de4395c572257566ac0bde3dbd82384c7",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.Perron"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions",
+      "sha256": "ba41596c3b6df2f52c2fdb46fdfbe948cf27d570c74a8c8267341ff44d7b0cc5",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.PerronRectangle",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.Perron"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.Goldbach",
+      "sha256": "7fe34f56a49112cc4b0c49c66c349c4a042305fef8737a97e82af0dccdd270ba",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AnalyticTools.QuadraticEulerFactors",
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.CircleMethod",
+        "Conjectures.EmberEdisonNumberTheory.LixiangModularPartitions.AnalyticNumberTheory.AnalyticTools.Gamma.InfiniteProducts",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletLFunctions.GaussSums",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.ExponentialSums.VaughanIdentity",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.Chebyshev"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachMajorArcs",
+      "sha256": "34ed5b0b59d3abb5ce36506e36af732ba134ba03f819210e301e81fbb2f5d9f8",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.Goldbach",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.Abel"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachMajorArcIntegral",
+      "sha256": "9ad3380601278ea73fc8bdafea31524d6da9ac6af2a79c40db32d3a640d511ea",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachMajorArcs"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.ExponentialSums.LinearAndWeyl",
+      "sha256": "4a64a443f3308e52316e98fc3d2e8b9231c4669b07ac7893243a73f46636ecfb",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachSingularIntegral",
+      "sha256": "4dd4f95246aeb31cefb8773d78d993dcd4b83a47f680cd65a10367711bb6f8e7",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachMajorArcIntegral",
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.ExponentialSums.LinearAndWeyl"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinarySeries",
+      "sha256": "52f179435102e0c964ebbd663ced695bc9dec0dff14bdad0aa401ca9c6cce841",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.Goldbach",
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.ExponentialSums.LinearAndWeyl"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinaryMajorArcs",
+      "sha256": "bc8f95f403977d15e9a93851de494a0a5adaa445b157b2dc8393b01249b38f93",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachSingularIntegral",
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinarySeries"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinaryMinorArcs",
+      "sha256": "21beb3800d06e2cfdc8b3c24b82a0fc40e7ec769e42f39f1b079d1ae69a5e99d",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.Goldbach"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachMajorArcReduction",
+      "sha256": "689c756308de8cf0f049c9d1869ea5920d86d6bb5306c48aa7edecca5c7ffe60",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachSingularIntegral"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachAsymptotic",
+      "sha256": "1d84a2d8004c59735fec70d15782563635c0477f850f9216b01fca7afc2880a0",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachMajorArcReduction"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory",
+      "sha256": "a24816bfac1ebf9cb846bd979c8ee1d61844fe3b132fa1131903f835f247a584",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.Operations",
+      "sha256": "b313b8edbcfdaebb49294ec766d9a4f40eca727c0d689bf5bbe67d8478c5b928",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Transforms",
+      "sha256": "ec0960a9c0bd701695d1b7ccdba63b53b95cc95a235a4319bbdf63f922aee966",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Gamma.Basic",
+      "sha256": "4404aae475d327bc5477e82e0bdbd2c870c7af57703bb6c55b158ae0d0babce2",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Gamma.Stirling",
+      "sha256": "1193a046a642b3c8dda2825775e3e17b8422691d94c245f88c10e250db57e1e4",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Gamma.Basic"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.EntireFunctions.Order",
+      "sha256": "8d71e5e233d320ad6d895e5065331f5ae5e90f0e39dc29780ce501e30132017b",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.RiemannZeta.FunctionalEquation",
+      "sha256": "dfe0f04eba5d08c46af0dd28e2f2569aa8c41ef51bffef98e9c68e3b126fc3b4",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Transforms",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Gamma.Basic",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Gamma.Stirling",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.EntireFunctions.Order"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof",
+      "sha256": "1d70bb88cf8b318ab49643869aa400e340fc4b48996bf1ac69425669e1421581",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.VerticalOrder",
+      "sha256": "e25cf068b3f180f1c12ca39e4f681a9c93e045b9e9a9dfd50ab9ac55f780253b",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.Convergence"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.RiemannZeta.PoleAndBounds",
+      "sha256": "b7987b7cb91bbb61c821dde59b710964ca2ab62afac8aaf7d1a8c283d02d36f6",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Transforms",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Gamma.Basic",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Gamma.Stirling",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.VerticalOrder"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.HalfIntegerPerron",
+      "sha256": "661574519f6721716a6500dd12c770f5c98270a0189fdef202b0a5ea1db6fddb",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.Perron"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.TwistedPerron",
+      "sha256": "a6660e8b843c73407c002bf893f98ed2420cf3edd8e9006b70b9631171545bcc",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.HalfIntegerPerron",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.ArithmeticProgressions"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.PrimeNumberTheorem",
+      "sha256": "88d2dc5039384fe014a20426827e87e08349f8fee3b92b9710d85e83a67090d8",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.Operations",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.Perron",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.RiemannZeta.FunctionalEquation",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.RiemannZeta.PoleAndBounds",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.Chebyshev",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.TwistedPerron"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.EulerProduct",
+      "sha256": "ab0317a5328c18d67c99e852a8b1e6b1f61cf79d2890725395869b24aa0bc079",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletLFunctions.Characters",
+      "sha256": "e03c2dc08509f3cc95300891b62ea47feecfe8babeb161c9d389aeebdb62a590",
+      "imports": []
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletLFunctions.CharacterSums",
+      "sha256": "25e33ff49ac9d45435a161b49f9d461e3c58dfef6259690b30e69db8941b1245",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.Convergence"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletLFunctions.FunctionalEquation",
+      "sha256": "6b5067753fa3076ec3774f37b2a77b99728ee4f12911d1cbe0f79fb1ce0ac6e6",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.PhragmenLindelof",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Gamma.Stirling",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.Abel",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.Summation.EulerMaclaurin"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletLFunctions.ZeroFreeRegion",
+      "sha256": "a2b99e61ded9d3ac0067d829e56d817e3ab27bb4477a2ebc60075cd45e4402b2",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.AnalyticTools.ComplexAnalysis.BorelCaratheodory",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.EulerProduct",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletSeries.Operations",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.RiemannZeta.FunctionalEquation",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.RiemannZeta.PoleAndBounds",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletLFunctions.Characters",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletLFunctions.CharacterSums",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletLFunctions.FunctionalEquation"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.CharacterLogDerivRectangle",
+      "sha256": "cc91e4f3d6436f408de66a109acec43db83a85952cb03ddc48805cc59e0c64cc",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.DirichletLFunctions.ZeroFreeRegion"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.SiegelWalfiszRegion",
+      "sha256": "c0bf3e7e1c6899dc9bb7ed328704334da931e95fa90aa2d53e4fc7fdf77c032c",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.CharacterLogDerivRectangle"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.SiegelWalfisz",
+      "sha256": "81a66326fced883d5bd503a63790c7be5897d707b78e4c8f6c982d7c5d025822",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.PrimeNumberTheorem",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.SiegelWalfiszRegion"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinaryMean",
+      "sha256": "bbe249e6b4d1930fbe15b14e7caf457ed59d27833b58a0e40f41401b2156fe5c",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinaryMajorArcs",
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinaryMinorArcs",
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachAsymptotic",
+        "Conjectures.EmberEdisonNumberTheory.LixiangBombieriVinogradov.AnalyticNumberTheory.PrimeDistribution.SiegelWalfisz"
+      ]
+    },
+    {
+      "module": "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.GoldbachBinaryPrimePowers",
+      "sha256": "8e3449e92e1e4fa9df52399c3a8d6a9d8e6d6d8759851594e95929c2bcad70f0",
+      "imports": [
+        "Conjectures.EmberEdisonNumberTheory.LixiangGoldbachExceptionalSet.AnalyticNumberTheory.AdditiveNumberTheory.Goldbach"
+      ]
+    }
+  ]
+}
