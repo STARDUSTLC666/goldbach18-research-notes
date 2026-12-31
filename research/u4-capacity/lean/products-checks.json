@@ -1,0 +1,70 @@
+{
+  "product_sieve": {
+    "tables": 1024,
+    "ordered_cross_products": 65536,
+    "truncations": 8192,
+    "certified_half": 1061,
+    "survivor_values": 30720,
+    "example": {
+      "denominator": 30,
+      "forbidden": [
+        [
+          0
+        ],
+        [
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "z": 15,
+      "survivors": [
+        7,
+        13,
+        17,
+        19,
+        23,
+        29
+      ],
+      "density_numerator": 6,
+      "share_numerator": 28,
+      "square_numerator": 168,
+      "square_denominator": 900
+    }
+  },
+  "two_sides": {
+    "pairs": 538083,
+    "choices": 2857824,
+    "only_joint": 373936
+  },
+  "same_set": {
+    "initial_pairs": 65536,
+    "paired_round_checks": 1177840,
+    "good_for_all_rounds": 256,
+    "initially_good_then_lost": 87584,
+    "trace": [
+      [
+        8,
+        8
+      ],
+      [
+        7,
+        7
+      ],
+      [
+        6,
+        6
+      ],
+      [
+        5,
+        5
+      ],
+      [
+        4,
+        4
+      ]
+    ]
+  }
+}

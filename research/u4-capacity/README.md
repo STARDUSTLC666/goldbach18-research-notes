@@ -1,4 +1,26 @@
-# U4 研究 · 第二十版
+# U4 研究 · 第二十一版
+
+[中文证明与复核方法](lean/PRODUCTS.md) · [计数判据](lean/GoldbachProductThreshold.lean) · [素数个数下界](lean/GoldbachProductGrowth.lean) · [跨轮共用的例外](lean/GoldbachProductCommon.lean) · [剩余命题](lean/GoldbachProductRemaining.lean) · [Goldbach.tech 题目](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 本版证明了大删除集必须满足的一条必要条件。沿用第二十版的两列筛选，左列起始于被删素数的任意子集 $S$，右列起始于新增集合中指定区间内的半素数。固定题设参数 $C$ 和筛选参数 $b$，记 $L=\log N$、$\ell=\log L$。对充分大的 $N$，若 $|S|>K_{C,b}N\ell^2/L^3$，则满足下述要求的素数 $p\le \exp(L/(64\ell))$ 的个数严格大于
+
+$$
+\exp\left(\frac{1}{2048}\sqrt{\frac{L}{\ell}}-1\right)-1.
+$$
+
+每个这样的 $p$ 至多允许一个例外非零余数。在其余所有非零余数类中，两列的元素个数都超过[给定门槛](lean/PRODUCTS.md)。两列在所有轮次共用同一个例外。证明中对每个余数分别选择人数较少的一列，再用[乘积筛](lean/GoldbachProductGlobal.lean)合并估计。
+
+若稳定后两列都足够大，上述限制还适用于初始左列中[每个至少占一半的子集](lean/GoldbachProductAlternative.lean)，每次从该子集重新筛选。尚缺满足这些限制的稳定集合的上界。一般界与目标仍差 $L/\ell$。
+
+新增 30 个 Lean 模块、90 条定理声明（含辅助引理）。[全部 173 个模块从源码编译通过](lean/products-verification.txt)，[1,192 条声明的公理依赖](lean/products-axioms.txt)已检查，[30 个新增模块的内核回放](lean/products-kernel.txt)通过。在本目录执行以下命令可快速复核，完整 Lean 验证见[说明](lean/PRODUCTS.md)。
+
+~~~bash
+cd lean
+sha256sum -c products-SHA256SUMS
+python3 -B audit_products.py
+~~~
+
+## 存档 · U4 第二十版
 
 [两边一起筛，损失只算一次](lean/PEELING.md) · [筛选规则](lean/GoldbachPeelLoop.lean) · [主定理](lean/GoldbachPeelReduction.lean) · [最终归约](lean/GoldbachPeelRemaining.lean) · [Goldbach.tech 题目](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 
