@@ -1,0 +1,22 @@
+{
+  "crt": {
+    "all_coincident": 30,
+    "tables": 450,
+    "tests": 13500
+  },
+  "envelope": {
+    "choices": 7239
+  },
+  "moments": {
+    "lcm_and_roots": 312,
+    "rectangles": 4950
+  },
+  "pruning": {
+    "samples": 4096
+  },
+  "rows": {
+    "complete": 19792,
+    "masked": 28408,
+    "rows_with_shift": 22100
+  }
+}

@@ -1,4 +1,32 @@
-# U4 研究 · 第十七版
+# U4 研究 · 第十八版
+
+[大删除集必须覆盖哪些余数](lean/FILTERS.md) · [次数下界](lean/GoldbachFreeRich.lean) · [分组估计](lean/GoldbachFreeInverse.lean) · [等价归约](lean/GoldbachFreeRemaining.lean) · [Goldbach.tech 题目](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 设 $L=\log N$、$\ell=\log L$、$F=N\ell^2/L^3$。本版证明，对每个固定非负整数 $k$，若合格替换中的某个删除子集超过[显式给出的常数](lean/FILTERS.md)乘以 $F$，就有超过 $L^k$ 个素数 $p$ 满足
+
+$$
+L^{k+1}<p\le N^{1/512},\qquad p\nmid N .
+$$
+
+对其中每个 $p$ 的**每个非零余数类**，该子集落在其中的元素个数都超过
+
+$$
+\frac{F}{\ell(p-1)}+\frac{F\log p}{Lp}.
+$$
+
+[按余数分组的筛法](lean/GoldbachFreeSieve.lean)允许先观察各组，再独立选取要排除的余数。固定一个不超过 $\lfloor N^{1/16}\rfloor^3$ 的正整数模数后，各组共用的误差预算为 $11N/L^4$。[尚未解决的情形](lean/GoldbachFreeRemaining.lean)要求每个至少占一半的剩余子集均具有上述覆盖性质，并且所有允许的分组都超过给定的代价上限。一般上界仍与 U4 目标相差 $L/\ell$。
+
+本版新增 13 个 Lean 模块、69 条定理声明，包含辅助引理。完整复核链共 94 个模块、938 条声明。在本目录运行
+
+~~~bash
+cd lean
+sha256sum -c filters-SHA256SUMS
+python3 -B audit_filters.py
+~~~
+
+[复核脚本](lean/verify_filters.py) · [有限检查](lean/filters-checks.json) · [公理清单](lean/filters-axioms.txt) · [内核回放](lean/filters-kernel.txt) · [源码编译记录](lean/filters-verification.txt)
+
+## 存档 · U4 第十七版
 
 [直到平方根的同时配对](lean/PACKING.md) · [配对定理](lean/GoldbachRootPacking.lean) · [最终等价归约](lean/GoldbachRootRemaining.lean) · [复核脚本](lean/verify_packing.py) · [Goldbach.tech 题面](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 
