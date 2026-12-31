@@ -1,0 +1,35 @@
+{
+  "prices": {
+    "covers": 945,
+    "distinct_edges": 8
+  },
+  "profiles": {
+    "N": 255,
+    "divisibility": 19380,
+    "inversions": 5865,
+    "prime_cutoff": 7
+  },
+  "selection": {
+    "discarded": 7740,
+    "orders": 966,
+    "restricted": 153,
+    "retained": 43884,
+    "rounds": 5538
+  },
+  "swap": {
+    "N": 128,
+    "characters": 42,
+    "distinct_pairs": 1,
+    "moduli": 11,
+    "pair_moduli": [
+      5,
+      10
+    ],
+    "repeated_pair": [
+      31,
+      51
+    ],
+    "residue_unions": 4094,
+    "separate_matches": 2
+  }
+}

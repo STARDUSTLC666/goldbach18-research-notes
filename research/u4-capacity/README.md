@@ -1,4 +1,26 @@
-# U4 研究 · 第十六版
+# U4 研究 · 第十七版
+
+[直到平方根的同时配对](lean/PACKING.md) · [配对定理](lean/GoldbachRootPacking.lean) · [最终等价归约](lean/GoldbachRootRemaining.lean) · [复核脚本](lean/verify_packing.py) · [Goldbach.tech 题面](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 对任一合格替换，本版证明从模数 1 到 $\lfloor\sqrt N\rfloor$ 可以同时把被删素数与同余的新增半素数配对。各轮之间不重复使用同一对元素。每个模数单独漏掉的删除至多为 $671N/(\log N)^4$。
+
+记 $X=\lfloor N^{1/16}\rfloor$。当 $qX\le\sqrt N$ 时，配对还保留补数的小素因子及其重数。这一范围包括 $1\le q\le X^7$。此前的[联合配对](lean/GoldbachProfile.lean)做到 $q\le X$。
+
+[加权覆盖判据](lean/GoldbachRootCost.lean)利用不同模数不能重复使用同一条边的性质计数。[剩余任务](lean/GoldbachRootRemaining.lean)是控制仍然有大量不同配对、分布分散且缺少低代价覆盖的可恢复删除。一般删除量上界还未达到官网要求。
+
+本版新增 19 个 Lean 模块和 73 条定理声明，含辅助引理。完整复核链共 81 个模块、869 条声明。在本目录运行
+
+~~~bash
+cd lean
+sha256sum -c packing-SHA256SUMS
+python3 -B audit_packing.py
+~~~
+
+[有限检查](lean/packing-checks.json) · [公理清单](lean/packing-axioms.txt) · [内核回放](lean/packing-kernel.txt) · [源码编译记录](lean/packing-verification.txt)
+
+---
+
+## 存档 · U4 第十六版
 
 [逐项选择模数的判据与证明](lean/CHOICES.md) · [最终等价归约](lean/GoldbachChoiceRemaining.lean) · [重编译脚本](lean/verify_choices.py) · [公理清单](lean/choices-axioms.txt) · [Goldbach.tech 题面](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 
