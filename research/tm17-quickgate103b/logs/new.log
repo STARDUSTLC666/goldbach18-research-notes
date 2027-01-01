@@ -1,0 +1,46 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking PatchSieve
+'QuickStream.Patch.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PatchSieve
+checking Gate17
+'QuickStream.Gate17.project' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Gate17.follows' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Gate17
+checking GateCertified
+'QuickStream.Gate17.leastAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Gate17.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Gate17.publicGoal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying GateCertified
+checking Rules201
+replaying Rules201
+checking Reader201
+replaying Reader201
+checking Unfold201
+'QuickCut.noExtension' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Unfold201
+checking Exclude201
+'QuickCut.exclude' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Exclude201
+checking Prefix201
+'QuickCut.quick201' depends on axioms: [propext]
+'QuickCut.split201' depends on axioms: [propext]
+'QuickCut.near200' depends on axioms: [propext]
+replaying Prefix201
+checking End200
+'QuickCut.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying End200
+checking Limit201
+'QuickCut.use32' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickCut.cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickCut.least' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Limit201
+checking Stop200
+'QuickCut.whole200' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickCut.invalid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickCut.exactCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Stop200
+checking Live199
+'QuickCut.early' depends on axioms: [propext]
+'QuickCut.sharpLive' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Live199
+kernel replay complete

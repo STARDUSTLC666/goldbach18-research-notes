@@ -1,0 +1,6 @@
+Statement agrees with the accepted 17-state target.
+Four raw tables checked against source.
+Quick16 and Gate17 agree through 160000 blank moves.
+prefix 200 stop 200
+prefix 199 stop 427
+64839 proof nodes reconstructed and verified against the manifest.

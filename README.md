@@ -1,6 +1,16 @@
 # Goldbach 18-State Turing Machine Research Notes (`L-goldbach-tm-goldbach18-behavior-challenge`)
 ---
 
+## R103b · Quick16 加一态可真停机，16 态必须在前 200 步内分叉
+
+**[Gate17 与精确界限](research/tm17-quickgate103b/README.md)**　以 [NidoSen 的 Quick16](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20942415) 为起点，只把 P1 从 0LM 改为 0LQ，再加 Q0 停、Q1 取 1LG。新表从全零带启动，恰在首次报告反例时真停机，满足原 17 态官网 Lean 命题。若停机，从纸带可读出最小偶数反例。原 17 态题已有 dukedomlyx 与 OpenAI Codex 的验收解。
+
+**对所有 16 态改表的局部限制**　从全零带出发，只比较每一步写入的位和移动方向，不限定状态如何编号。若复现 Quick16 前 200 步，且机表里至少有一个未定义动作，则必定恰在完成 200 步后停机，违反 [16 态任务](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach16-blank-search) 的时界。若还要能执行第 201 步，最多只可复现前 199 步。这两个极限都有具体表达到。
+
+**16 态空带题仍开放。** 此限制只适用于保留指定前缀的机器。证明包含 64,839 个可重建的节点。详见 [第 200 步的结论](research/tm17-quickgate103b/src/Stop200.lean)、[199 步上限](research/tm17-quickgate103b/src/Live199.lean) 和 [17 态目标证明](research/tm17-quickgate103b/src/GateCertified.lean)。
+
+---
+
 ## R103 · 16 态真停机计数与空带信号的五种读法
 
 **[Count16](research/tm16-count103/README.md)**　任意 n≥4，只需预写 5 个 1，便可用 16 态机的真停机时间求出全部有序素数分解数。把最右的 1 从 n+10 移到 n+12，两个停时之差恰好是分解数的 50 倍。也能只跑一次，预写跨度为 O(n^(4/3))，步数为 O(n⁵)。例如 n=10，两个短输入的停时为 1698、1848，得到 (7,3)、(5,5)、(3,7) 三对。输入无需包含素数表。

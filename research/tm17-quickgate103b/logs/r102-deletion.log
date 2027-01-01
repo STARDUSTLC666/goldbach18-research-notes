@@ -1,0 +1,6 @@
+checking StreamDeletion
+'QuickStream.Deletion.coverage' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Deletion.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Deletion.forced' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Deletion.violates' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StreamDeletion
