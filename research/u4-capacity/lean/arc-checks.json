@@ -1,0 +1,85 @@
+{
+  "example": {
+    "A": [
+      9,
+      33,
+      35,
+      51,
+      63
+    ],
+    "D": [
+      5,
+      19,
+      23,
+      31,
+      61
+    ],
+    "N": 128,
+    "disks": [
+      {
+        "center": [
+          1,
+          0
+        ],
+        "disk_count": 2,
+        "local_energy": 46.593684,
+        "odd_count": 26,
+        "q": 53,
+        "total_energy": 520.0
+      },
+      {
+        "center": [
+          0.0,
+          1.0
+        ],
+        "disk_count": 3,
+        "local_energy": 22.253485,
+        "odd_count": 26,
+        "q": 53,
+        "total_energy": 520.0
+      },
+      {
+        "center": [
+          -1,
+          0
+        ],
+        "disk_count": 2,
+        "local_energy": 141.861574,
+        "odd_count": 26,
+        "q": 53,
+        "total_energy": 520.0
+      },
+      {
+        "center": [
+          0.932327,
+          0.361615
+        ],
+        "disk_count": 3,
+        "local_energy": 50.776043,
+        "odd_count": 26,
+        "q": 53,
+        "total_energy": 520.0
+      }
+    ],
+    "stats": {
+      "capture_checks": 504,
+      "dyadic_moments": 567,
+      "inverse_checks": 252,
+      "kernel_pairs": 1008,
+      "pair_free": 1,
+      "passes_C_zero": 1,
+      "signed_row_checks": 2319
+    }
+  },
+  "exhaustive_even_4_through_16": {
+    "candidates": 4269,
+    "capture_checks": 16768,
+    "dyadic_moments": 18864,
+    "inverse_checks": 8384,
+    "kernel_pairs": 33536,
+    "pair_free": 312,
+    "passes_C_zero": 310,
+    "signed_row_checks": 83922
+  },
+  "scope": "Finite character identities, offsets and kernel inequalities. No asymptotic claim."
+}

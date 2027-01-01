@@ -1,4 +1,14 @@
-# U4 研究 · 第二十七版
+# U4 研究 · 第二十八版
+
+[中文说明与复核方法](lean/ARC.md) · [大素数模数上的局部平方和](lean/GoldbachArcBand.lean#L26) · [特征个数](lean/GoldbachArcSize.lean#L45) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 记 $L=\log N$、$\ell=\log L$，$W_\chi$ 为新增集与删除集的特征和之差。本版把局部平方和上界推进到上一版要求的大素数模数区间 $[N/(2\ell),N/\ell]$。
+
+- 对区间内每个素数和单位圆上每个圆心 $z$，选取 $|\chi(2)-z|\le\ell/L$ 的奇特征。其数量介于 $N/(160L)$ 和 $6N/L$，这些特征的 $|W_\chi|^2$ 之和为 $O_C(N^2\ell/L^3)$。
+- [反向估计](lean/GoldbachArcRecover.lean#L46) 证明，只要对每组合格替换在一个模数、一个圆心上把同阶上界推广到某个固定正半径，即可推出 U4。已证明[双向等价](lean/GoldbachArcRemaining.lean#L66)，固定半径的上界仍待证明。
+- 新增 21 个 Lean 模块、88 条定理，含辅助引理。[复核脚本](lean/verify_arc.py) · [有限检查](lean/audit_arc.py) · [内核重放](lean/arc-kernel.txt)
+
+## 存档 · U4 第二十七版
 
 [中文说明与复核方法](lean/ORBIT.md) · [平方和上界](lean/GoldbachOrbitEnergy.lean) · [等价判据](lean/GoldbachOrbitCriterion.lean) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 
