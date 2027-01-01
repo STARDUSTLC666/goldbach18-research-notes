@@ -1,0 +1,83 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking VerifyBase
+'TM17.Verify.check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.accept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.reject' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.gateRead' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.blankDrift' depends on axioms: [propext, Quot.sound]
+replaying VerifyBase
+checking VerifyList
+'TM17.Verify.passes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.precise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.finiteQueue' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying VerifyList
+checking VerifyFrames
+'TM17.Verify.marks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.agree' depends on axioms: [propext, Quot.sound]
+'TM17.Verify.countBatches' depends on axioms: [propext]
+replaying VerifyFrames
+checking VerifyLimit
+'TM17.Verify.forward' depends on axioms: [propext, Quot.sound]
+'TM17.Verify.transfer' depends on axioms: [propext, Quot.sound]
+replaying VerifyLimit
+checking VerifyMotion
+'TM17.Verify.completed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.inspected' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying VerifyMotion
+checking VerifyStream
+'TM17.Verify.outputAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.fullStream' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.timed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.allPrime' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying VerifyStream
+checking VerifyUnique
+'TM17.Verify.leftBound' depends on axioms: [propext, Quot.sound]
+'TM17.Verify.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying VerifyUnique
+checking VerifyGoldbach
+'TM17.Verify.noPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.twoMarks' depends on axioms: [propext, Quot.sound]
+'TM17.Verify.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.counterForces' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying VerifyGoldbach
+checking VerifyCanonical
+'TM17.Verify.canonicalAccept' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.existsCertificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.canonicalTimed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Verify.canonicalHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying VerifyCanonical
+kernel replay complete

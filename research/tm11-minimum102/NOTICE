@@ -1,0 +1,22 @@
+R102. Exact minimum for a composite detector preserving 19 transition equations.
+Apache License 2.0. See LICENSE.
+
+src/TmGoldbach17BlankSearch.lean is a verbatim copy of the official solution.
+Construction and proof for dukedomlyx with OpenAI Codex.
+Original repository and file
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+Git blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/LICENSE
+The upstream source credits Teruhashisama and google-deepmind/cryptids,
+skayla2007, and the Next17, Queue16, Ribbon14 and Cut work of
+STARDUSTLC666/goldbach18-research-notes, rounds 85 to 89.
+These credits are retained verbatim in the source.
+
+Additional work by STARDUSTLC666 with OpenAI Codex.
+NineSpec, NineRank, NineFold and NineRoute are copied from R99
+research/tm9-divisor99 in this repository. These extend the R97 core
+classification and the delayed reset from the R98 odd-row table.
+PortTrap, PortRank, PortProbe, PortExact and PortEdges are new here.
+The table in PortExact is the same as in R102 VerifyBase, derived
+from Three16 in R101. See ../tm11-verify102/NOTICE for that lineage.
+Lean, Mathlib and Python are separate dependencies under their own licenses.

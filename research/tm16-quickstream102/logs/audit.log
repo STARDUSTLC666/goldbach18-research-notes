@@ -1,0 +1,5 @@
+Blank boot to line 8 at t=175, all 32 actions read through t=185
+First-read times for bits 0,1: [('A', 0, 35), ('B', 8, 7), ('C', 34, 33), ('D', 32, 10), ('E', 16, 13), ('F', 1, 2), ('G', 4, 61), ('H', 5, 49), ('I', 6, 51), ('J', 17, 20), ('K', 71, 9), ('L', 54, 52), ('M', 56, 3), ('N', 185, 72), ('O', 11, 21), ('P', 12, 24)]
+Even inputs from 4 through 374 verified by trial division
+Injected M00 configurations for even n from 8 through 100 reach line n+2
+First and last sample steps: 241 177157

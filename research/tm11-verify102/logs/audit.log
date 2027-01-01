@@ -1,0 +1,10 @@
+Verified all 22 table entries against VerifyBase.lean
+Blank and empty guarded tape drift checked for 4100 steps each
+Single entries 2..64, total steps through test boundaries 1391486
+Stream [2, 3, 5, 9, 7] first rejection (index, steps, head, divisor) (3, 546, 24, 3)
+Stream [2, 2, 3, 3, 7, 3, 4, 8] first rejection (index, steps, head, divisor) (6, 494, 36, 2)
+Stream [23, 17, 11, 49, 2] first rejection (index, steps, head, divisor) (3, 68017, 101, 7)
+All 121 ordered pairs in 2..12 checked
+Same sums 4,6,8. Final pair 2+6 rejected (5, 203, 27, 3) 3+5 passed (None, 272, 30, None)
+External certificates for 4..48, rows 23 steps 318020 head 690
+Finite checks passed

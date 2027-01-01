@@ -1,0 +1,52 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking EJCore
+'TM102.EJ.reset' depends on axioms: [propext, Quot.sound]
+'TM102.EJ.boot' does not depend on any axioms
+replaying EJCore
+checking EJArithmetic
+'TM102.EJ.attract' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJArithmetic
+checking EJRows
+'TM102.EJ.scanBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJRows
+checking EJMachine
+'TM102.EJ.absorbed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.oneLap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.blankTen' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJMachine
+checking EJEscape
+'TM102.EJ.allRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.fullBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJEscape
+checking EJOdd
+'TM102.EJ.oddAbsorbed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.oddLap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJOdd
+checking EJBarrier
+'TM102.EJ.prescribed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.corridor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJBarrier
+checking EJSplits
+'TM102.EJ.classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.everySplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.tests' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.highResets' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJSplits
+checking EJMany
+'TM102.EJ.simultaneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.manyCorridor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.manyBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.topBarrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJMany
+checking EJDepth
+'TM102.EJ.deep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.conditionalDepth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.test98' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.test308' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.test488' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJDepth
+kernel replay complete

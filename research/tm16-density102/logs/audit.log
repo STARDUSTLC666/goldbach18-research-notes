@@ -1,0 +1,10 @@
+Square-factorial totient checks for C from 1 through 6
+start index, length, threshold, largest prime, first four, optimized single candidate
+0 64 0 61 64 61
+0 64 5 61 64 61
+0 512 0 454 508 454
+0 512 5 454 508 454
+0 2048 0 1734 2017 1734
+0 2048 5 1734 2017 1734
+4096 512 0 414 500 414
+4096 512 5 414 500 414

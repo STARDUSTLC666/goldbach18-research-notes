@@ -1,0 +1,4 @@
+64 encodings, 19 equations, aliases and both local clocks verified
+10-state control on inputs 2, 3, 4. Stops after [7, 29, 30]
+10-state control on inputs 2, 3, 4. Stops after [15, 18, 31]
+11-state upper bound, table and trials 2 through 63 checked

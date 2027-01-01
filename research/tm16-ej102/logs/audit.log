@@ -1,0 +1,17 @@
+1LF1LG_0RK1RA_0LC1RB_0RB1LP_0RE0RP_1RF1LM_0LH0LG_1LI1LH_0RA0RL_0RN0RD_0RF1RL_0RB1LG_1RN1RB_---1RB_1LQ1RP_0LE0LO
+blank -> 8 steps=173 dx=3
+(89,9) -> 10 steps=407104 dx=8 history_added=89
+(3,9) -> 10 steps=424 dx=8 history_added=3
+(4,2) -> 8 steps=192 dx=2 history_added=0
+(8,3) -> 5 steps=544 dx=2 history_added=7
+(96,2) -> 10 steps=1883605 dx=1 history_added=89
+(101,2) -> 105 steps=602654 dx=2 history_added=0
+(110,2) -> 114 steps=988388 dx=2 history_added=0
+lap 5 rows=4 steps=1775 dx=7 extra_ones=6
+lap 10 rows=45 steps=13684853 dx=89 extra_ones=88
+row 98 unsuccessful_left_primes=2 first_pair=79+19
+row 308 unsuccessful_left_primes=3 first_pair=277+31
+row 488 unsuccessful_left_primes=4 first_pair=457+31
+row 992 unsuccessful_left_primes=9 first_pair=919+73
+row 2642 unsuccessful_left_primes=11 first_pair=2539+103
+row 180596 unsuccessful_left_primes=25 first_pair=180289+307

@@ -1,0 +1,7 @@
+R102. Uniform sparsity for bounded candidate lists.
+STARDUSTLC666 with OpenAI Codex. Apache License 2.0, see LICENSE.
+The row model comes from the study of the EJ merge and its variants in
+the sibling tm16-ej102 directory. This proof is independent of the table.
+It uses Mathlib's sum_totient, totient_mul_of_dvd, primeCounting'_add_le
+and the elementary theory of prime numbers and finite sums.
+Lean, Mathlib and Python are separate dependencies under their own licenses.
