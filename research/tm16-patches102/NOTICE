@@ -1,0 +1,7 @@
+R102 supplement. STARDUSTLC666 with OpenAI Codex. Apache License 2.0.
+Based on NidoSen's Quick16 and the R102 simulation library in the sibling
+tm16-quickstream102 directory. See its NOTICE for provenance, including
+dukedomlyx with OpenAI Codex and the accepted 17-state source.
+The 3+9 diagnostic input follows lllpoiuy's suggestion in
+https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20876480
+Lean, Mathlib, Python and C++ are separate dependencies.

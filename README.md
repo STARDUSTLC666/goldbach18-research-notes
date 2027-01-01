@@ -5,13 +5,15 @@
 
 **[Quick16 全程证明](research/tm16-quickstream102/README.md)**　沿用 [NidoSen 的转移表](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20942415)。从全零带出发，假如存在反例，每个反例都会按递增顺序被报告，恰好一次。信号后机器会恢复下一行。无论猜想真假，完整配置都不重复。原表的 32 个动作全部有定义。删掉任意非空一组动作而不改写其余动作，会在 185 步内误停，违反官网的反例大小限制。
 
+**[两张近似候选的空带误停](research/tm16-patches102/README.md)**　对 Quick16 最多改写两格并删掉一条动作，有限搜索中有两张候选通过了前六项局部诊断。Lean 证明它们在相应的五个起态上都过早停机，另有 4 至 1380 全部偶数的分解证书。搜索计数由 C++ 程序给出。
+
 **[固定候选数的密度定理](research/tm16-density102/README.md)**　令 p 为不超过 n−2 的最大素数。每个 p 对应至多 R 个左加数，每项不超过 p。即使允许右加数小于等于任意固定 B 时直接放行，能放行或命中素数右加数的行在任意足够长的偶数区间内占比也趋于零。长度门槛对所有选表方法和起点统一。结论还覆盖连续任意固定行数的窗口。仅用部分候选失败不能推出该偶数没有分解。
 
 * [EJ 的回退与修补限制](research/tm16-ej102/README.md) 将 [Relestic 的返回分析](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20878203) 推广到任意标准分拆和任意有限左侧历史。偶数行最终在 10 到 98 之间反复，奇数行最终在 5 到 11 之间反复。旧数据不断增长，完整配置从不重复。
 * [Verify11](research/tm11-verify102/README.md) 连续验证预写的数列，在首个合数处真停机。每数只需一个标记，每次检验结束时全带复原。用于哥德巴赫时，候选须由外部提供。
 * [11 态精确下界](research/tm11-minimum102/README.md) 保留 19 条试除等式并允许任选六个编码位，从规定入口判断合数并据此真停机，恰需 11 态。这个结论没有排除其他结构的 16 态机。
 
-**[官网 16 态空带真停机题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach16-blank-search) 仍未解决。** 上述五份研究包均附 Lean 4.36.0 源码、内核重放记录和独立复核程序。
+**[官网 16 态空带真停机题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach16-blank-search) 仍未解决。** 上述六份研究包均附 Lean 4.36.0 源码、内核重放记录和独立复核程序。
 
 ---
 

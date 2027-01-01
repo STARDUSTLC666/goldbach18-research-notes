@@ -1,0 +1,15 @@
+checking PatchChecks
+'QuickStream.Patch.first' depends on axioms: [propext, Quot.sound]
+'QuickStream.Patch.second' depends on axioms: [propext, Quot.sound]
+replaying PatchChecks
+checking PatchStarts
+'QuickStream.Patch.fromD' depends on axioms: [propext, Quot.sound]
+'QuickStream.Patch.fromM' depends on axioms: [propext, Quot.sound]
+replaying PatchStarts
+checking PatchSieve
+'QuickStream.Patch.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PatchSieve
+checking PatchFinal
+'QuickStream.Patch.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Patch.otherStarts' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PatchFinal
