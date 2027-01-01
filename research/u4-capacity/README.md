@@ -1,4 +1,20 @@
-# U4 研究 · 第三十一版
+# U4 研究 · 第三十二版
+
+[中文说明与复核方法](lean/SHIFT.md) · [反复筛选的表数界](lean/GoldbachShiftBound.lean#L15) · [Lean 证明入口](lean/ShiftOpenAI.lean#L18) · [OpenAI 平方差定理](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/182.md) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 本版证明，在原题全部特征检验下，给定任意两个模数，可以把几乎全部补入数排成整表。每张表都有两种固定平移将全表送入被删素数中。利用平方差定理，还可以在候选集里反复删除缺少完整表、同行或同列平方差邻居、以及可用平移对太少的格子。
+
+记 $L=\log N$、$\ell=\log L$。从上一版的候选集 $S$ 开始筛选，令 $R$ 为不再发生删除时的集合，$M$ 为各有序模数对的权重总和。对原有尺寸的 $t$ 张不重叠整表，每表 $m$ 格，有
+
+$$
+ tm \le K \le |R|+684N/L^3+15M N\ell/L^3.
+$$
+
+- 总权重 $M\le\ell$ 时，所有轮次的总误差仍在 U4 的目标量级内。要改善上一版的数值上界，需证明删掉的候选格数超过新增误差。
+- [剩余任务](lean/SHIFT.md#1-表数上界)是统一证明 $|R|\ll_C N\ell^2/L^3$ 或给出等强估计。当前统一表数上界仍差 $L/\ell$ 这一因子。
+- 新增 25 个研究模块、75 条定理声明，外加接入上游证明的 3 条声明。移植所用的 81 个原文件来自固定版本。新增研究模块、移植模块和连接文件均通过内核重放。[复核脚本](lean/verify_shift_openai.py) · [检查记录](lean/shift-verification.txt) · [公理报告](lean/shift-openai-axioms.txt) · [独立有限检查](lean/audit_shift.py)
+
+## 存档 · U4 第三十一版
 
 [中文说明与复核方法](lean/FAN.md) · [表数上界](lean/GoldbachFanTable.lean#L56) · [主特征下界](lean/GoldbachFanSharp.lean#L34) · [全特征筛选](lean/GoldbachFanScreen.lean#L74) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 

@@ -1,0 +1,156 @@
+--- Joint0.lean
++++ Joint0.lean
+@@ -3076 +3076,7 @@
+-def tupleHalfCount : ℕ := (Nat.factorial tupleH)^tupleBlocks / 2
++noncomputable def indexName (n : ℕ) : ℕ :=
++  Classical.choose (show ∃ k : ℕ, k = n from ⟨n,rfl⟩)
++
++lemma indexName_eq (n : ℕ) : indexName n = n :=
++  Classical.choose_spec (show ∃ k : ℕ, k = n from ⟨n,rfl⟩)
++
++noncomputable def tupleHalfCount : ℕ := indexName ((Nat.factorial tupleH)^tupleBlocks / 2)
+@@ -3080 +3086 @@
+-  simpa only [tupleHalfCount, Fintype.card_fin] using card_cutHalf_eq_div b hne
++  simpa only [tupleHalfCount, indexName_eq, Fintype.card_fin] using card_cutHalf_eq_div b hne
+--- Joint6.lean
++++ Joint6.lean
+@@ -215 +215 @@
+-noncomputable def tupleLeadingEdges : ℕ := (tupleListEdges ∅).card
++noncomputable def tupleLeadingEdges : ℕ := indexName (tupleListEdges ∅).card
+@@ -262,0 +263,2 @@
++  unfold tupleLeadingEdges
++  rw [indexName_eq]
+@@ -264 +266 @@
+-    (square_delta_le (p := p)) (Nat.cast_nonneg tupleLeadingEdges))
++    (square_delta_le (p := p)) (Nat.cast_nonneg _))
+@@ -305,0 +308,3 @@
++private lemma mixPos (a b : ℝ) (h : 0 < a) (g : a ≤ b) : b ≠ 0 :=
++  (lt_of_lt_of_le h g).ne'
++
+@@ -308 +313,2 @@
+-  have hm := lt_of_lt_of_le tupleLeadingMassLower_pos (tupleMixture_mass_lower hp)
++  have hne := mixPos tupleLeadingMassLower (tupleMixture (p := p) (fun _ => 1))
++    tupleLeadingMassLower_pos (tupleMixture_mass_lower (p:=p) hp)
+@@ -310 +316 @@
+-    inv_mul_cancel₀ hm.ne']
++    inv_mul_cancel₀ hne]
+@@ -2175,0 +2182,2 @@
++private lemma jointPos (a b : ℝ) (h : 0<a) (g : a≤b) : b ≠ 0 := (lt_of_lt_of_le h g).ne'
++
+@@ -2179,3 +2187,5 @@
+-  have hm := lt_of_lt_of_le tupleLeadingMassLower_pos (tupleMixture_mass_lower hp)
+-  have hg := lt_of_lt_of_le tupleLeadingMassLower_pos
+-    (tupleSubmixture_mass_lower hp (tupleFamily tupleT) (empty_mem_tupleFamily _))
++  have hm := jointPos tupleLeadingMassLower (tupleMixture (p:=p) (fun _ => 1))
++    tupleLeadingMassLower_pos (tupleMixture_mass_lower (p:=p) hp)
++  have hg := jointPos tupleLeadingMassLower
++    (tupleSubmixture (p:=p) (tupleFamily tupleT) (fun _ => 1))
++    tupleLeadingMassLower_pos (tupleSubmixture_mass_lower (p:=p) hp (tupleFamily tupleT) (empty_mem_tupleFamily _))
+@@ -2192 +2202 @@
+-        rw [inv_mul_cancel₀ hm.ne']
++        rw [inv_mul_cancel₀ hm]
+@@ -2195 +2205 @@
+-  simp only [tupleGoodLaw, tupleSubLaw, smul_smul, mul_assoc, mul_inv_cancel₀ hg.ne', mul_one,
++  simp only [tupleGoodLaw, tupleSubLaw, smul_smul, mul_assoc, mul_inv_cancel₀ hg, mul_one,
+@@ -2208,2 +2218,3 @@
+-  have hm := lt_of_lt_of_le tupleLeadingMassLower_pos
+-    (tupleSubmixture_mass_lower hp (tupleFamily tupleT) (empty_mem_tupleFamily _))
++  have hm := jointPos tupleLeadingMassLower
++    (tupleSubmixture (p:=p) (tupleFamily tupleT) (fun _ => 1))
++    tupleLeadingMassLower_pos (tupleSubmixture_mass_lower (p:=p) hp (tupleFamily tupleT) (empty_mem_tupleFamily _))
+@@ -2211 +2222 @@
+-    inv_mul_cancel₀ hm.ne', one_mul]
++    inv_mul_cancel₀ hm, one_mul]
+@@ -2282 +2292,0 @@
+-  have hm := lt_of_lt_of_le tupleLeadingMassLower_pos (tupleMixture_mass_lower hp)
+@@ -2288 +2298 @@
+-      mul_le_mul_of_nonneg_left hs (inv_nonneg.mpr hm.le)
++      mul_le_mul_of_nonneg_left hs (inv_nonneg.mpr (tupleMixture_nonneg _ (fun _ => by norm_num)))
+--- Joint62.lean
++++ Joint62.lean
+@@ -543,4 +543,5 @@
+-  have hC' : 1≤C' := by dsimp [C']; nlinarith [Nat.cast_nonneg (α:=ℝ) M]
+-  let E := (2:ℝ)^d*orderedErrorConstant d M C'
+-  have hE : 0≤E := mul_nonneg (by positivity) (orderedErrorConstant_nonneg d M C' (by linarith))
+-  refine ⟨E+1,by linarith,?_⟩
++  have hC' : 1≤C' := by dsimp [C']; nlinarith only [hC,Nat.cast_nonneg (α:=ℝ) M]
++  obtain ⟨E,hE,hleE⟩ : ∃ E : ℝ, 0 ≤ E ∧ (2:ℝ)^d*orderedErrorConstant d M C' ≤ E :=
++    ⟨_,mul_nonneg (pow_nonneg (by norm_num : (0:ℝ)≤2) d)
++      (orderedErrorConstant_nonneg d M C' (zero_le_one.trans hC')), le_rfl⟩
++  refine ⟨E+1,add_pos_of_nonneg_of_pos hE one_pos,?_⟩
+@@ -564 +565 @@
+-    dsimp [C']; nlinarith [Nat.cast_nonneg (α:=ℝ) M]
++    dsimp [C']; nlinarith only [hC,Nat.cast_nonneg (α:=ℝ) M]
+@@ -577,2 +578,3 @@
+-      dsimp [E]
+-      nlinarith [Real.rpow_nonneg (Nat.cast_nonneg N) (-sourceSigma d)]
++      rw [←mul_assoc]
++      exact mul_le_mul_of_nonneg_right (hleE.trans (le_add_of_nonneg_right zero_le_one))
++        (Real.rpow_nonneg (Nat.cast_nonneg N) (-sourceSigma d))
+--- Joint69.lean
++++ Joint69.lean
+@@ -177,0 +178,14 @@
++private noncomputable def eventValue32 {X : Type*} [Fintype X]
++    (P : X → Prop) [DecidablePred P] : ℝ :=
++  Classical.choose (show ∃ z : ℝ, z = (𝔼 x,if P x then (1:ℝ) else 0) from ⟨_,rfl⟩)
++
++private lemma eventValue32_eq {X : Type*} [Fintype X]
++    (P : X → Prop) [DecidablePred P] :
++    eventValue32 P = (𝔼 x,if P x then (1:ℝ) else 0) :=
++  Classical.choose_spec (show ∃ z : ℝ, z = (𝔼 x,if P x then (1:ℝ) else 0) from ⟨_,rfl⟩)
++
++private lemma eventValue32_pos {X : Type*} [Fintype X] [Nonempty X]
++    (P : X → Prop) [DecidablePred P] (h : ∃ x,P x) : 0 < eventValue32 P := by
++  rw [eventValue32_eq]
++  exact uniform_event_positive P h
++
+@@ -181 +195,7 @@
+-  exact 𝔼 s : TupleVertex → ZMod (smallModulus ps),if goodSmallAssignment ps s then (1:ℝ) else 0
++  exact eventValue32 (goodSmallAssignment ps)
++
++lemma prob_eq32 [NeZero (smallModulus ps)] [DecidablePred (goodSmallAssignment ps)] :
++    goodSmallProbability ps = (𝔼 s : TupleVertex → ZMod (smallModulus ps),if goodSmallAssignment ps s then (1:ℝ) else 0) := by
++  unfold goodSmallProbability
++  rw [eventValue32_eq]
++  congr!
+@@ -185,2 +205,2 @@
+-  let : NeZero (smallModulus ps) := ⟨(smallModulus_pos ps).ne'⟩
+-  exact uniform_event_positive _ (exists_goodSmallAssignment ps hinj)
++  letI : NeZero (smallModulus ps) := ⟨(smallModulus_pos ps).ne'⟩
++  exact eventValue32_pos (goodSmallAssignment ps) (exists_goodSmallAssignment ps hinj)
+@@ -191 +211 @@
+-  change (𝔼 s : TupleVertex → ZMod (smallModulus ps),if goodSmallAssignment ps s then (1:ℝ) else 0)≤1
++  rw [prob_eq32]
+@@ -530 +550,6 @@
+-  refine ⟨2*C'^(2*d),mul_pos (by norm_num) (pow_pos (lt_of_lt_of_le zero_lt_one hC') _),?_⟩
++  have pos (r : ℕ) : 0 < 2*C'^(2*r) :=
++    mul_pos (by norm_num) (pow_pos (lt_of_lt_of_le zero_lt_one hC') _)
++  have aux (r:ℕ) : ∃ K:ℝ,0<K ∧ K=2*C'^(2*r) := ⟨_,pos r,rfl⟩
++  obtain ⟨K,hpK,hk⟩ := aux d
++  refine ⟨K,hpK,?_⟩
++  rw [hk]
+--- Joint76.lean
++++ Joint76.lean
+@@ -75 +75 @@
+-    have hLN : childLength N (M*q B)<N := childLength_lt N _ hN (by nlinarith [hq B])
++    have hLN : childLength N (M*q B)<N := childLength_lt N _ hN (hM2.trans (Nat.le_mul_of_pos_right M (hq B)))
+@@ -134 +134 @@
+-  change goodSmallProbability ps*(T*X/4+E*e)+(1-goodSmallProbability ps)*(T*X+E*e)=_
++  rw [← prob_eq32 ps]
+@@ -338,0 +339,2 @@
++-- The variable-name linter recurses through the enormous finite space on Lean 4.36.
++set_option linter.constructorNameAsVariable false in
+@@ -370,3 +372,4 @@
+-  let D := max 1 ((T:ℝ)^(2*d)*(T:ℝ)^a)
+-  have hD : 1≤D := le_max_left _ _
+-  have hD0 : 0≤D := by linarith
++  have aux (r:ℕ) : ∃ D:ℝ, 1≤D ∧ (T:ℝ)^(2*r)*(T:ℝ)^a ≤ D :=
++    ⟨max 1 _,le_max_left _ _,le_max_right _ _⟩
++  obtain ⟨D,hD,hD'⟩ := aux d
++  have hD0 : 0≤D := zero_le_one.trans hD
+@@ -376 +379 @@
+-  | h N ih =>
++  | ind N ih =>
+@@ -382 +385 @@
+-      exact inverse_power_base N T (2*d) hN0 hnT a D ha.le (le_max_right _ _)
++      exact inverse_power_base N T (2*d) hN0 hnT a D ha.le hD'

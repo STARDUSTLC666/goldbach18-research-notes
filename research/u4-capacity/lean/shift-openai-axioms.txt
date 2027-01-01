@@ -1,0 +1,5 @@
+'OAI.SquareDifference.nat_power_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OAI.SquareDifference.power_saving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftOpenAI.input' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftOpenAI.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ShiftOpenAI.repeated' depends on axioms: [propext, Classical.choice, Quot.sound]
