@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+L-sieve-parity-u4-beurling-capacity-obstruction statement SHA256 5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a
+127 source modules, 22 new modules, 94 new theorems.
+Staged build. All local sources match the compiled inputs.
+The axiom check uses only this build and the platform Lean path.
+Lean OK. 1084 theorem declarations. Axioms Classical.choice, Quot.sound, propext
+Kernel replay OK. 22 new modules.
+Goldbach CLI local syntax and import checks passed for 127 modules. No final theorem required in this check.
+The official statement was matched on 2027-01-01 UTC. The task was open with cuts_closed.
+No server preflight or submission of U4.

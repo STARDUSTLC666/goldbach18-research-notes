@@ -1,0 +1,139 @@
+{
+  "example": {
+    "A": [
+      9,
+      33,
+      35,
+      51,
+      63
+    ],
+    "D": [
+      5,
+      19,
+      23,
+      31,
+      61
+    ],
+    "N": 128,
+    "checks": {
+      "pair_free_sets": 1,
+      "passes_C_zero": 1,
+      "phase_and_modulus_checks": 384,
+      "translated_parity_checks": 1024
+    },
+    "unweighted_prime_bands": [
+      {
+        "band": "L",
+        "diagonal": 144,
+        "energy": 144,
+        "full_main_term": 160,
+        "off_diagonal_pairs": 5,
+        "q": 17
+      },
+      {
+        "band": "L",
+        "diagonal": 162,
+        "energy": 198,
+        "full_main_term": 180,
+        "off_diagonal_pairs": 7,
+        "q": 19
+      },
+      {
+        "band": "L",
+        "diagonal": 198,
+        "energy": 110,
+        "full_main_term": 220,
+        "off_diagonal_pairs": 5,
+        "q": 23
+      },
+      {
+        "band": "ell",
+        "diagonal": 400,
+        "energy": 560,
+        "full_main_term": 400,
+        "off_diagonal_pairs": 4,
+        "q": 41
+      },
+      {
+        "band": "ell",
+        "diagonal": 420,
+        "energy": 420,
+        "full_main_term": 420,
+        "off_diagonal_pairs": 4,
+        "q": 43
+      },
+      {
+        "band": "ell",
+        "diagonal": 460,
+        "energy": 644,
+        "full_main_term": 460,
+        "off_diagonal_pairs": 4,
+        "q": 47
+      },
+      {
+        "band": "ell",
+        "diagonal": 520,
+        "energy": 520,
+        "full_main_term": 520,
+        "off_diagonal_pairs": 0,
+        "q": 53
+      },
+      {
+        "band": "ell",
+        "diagonal": 580,
+        "energy": 580,
+        "full_main_term": 580,
+        "off_diagonal_pairs": 0,
+        "q": 59
+      },
+      {
+        "band": "ell",
+        "diagonal": 540,
+        "energy": 540,
+        "full_main_term": 600,
+        "off_diagonal_pairs": 1,
+        "q": 61
+      },
+      {
+        "band": "ell",
+        "diagonal": 660,
+        "energy": 660,
+        "full_main_term": 660,
+        "off_diagonal_pairs": 0,
+        "q": 67
+      },
+      {
+        "band": "ell",
+        "diagonal": 700,
+        "energy": 700,
+        "full_main_term": 700,
+        "off_diagonal_pairs": 0,
+        "q": 71
+      },
+      {
+        "band": "ell",
+        "diagonal": 720,
+        "energy": 720,
+        "full_main_term": 720,
+        "off_diagonal_pairs": 0,
+        "q": 73
+      },
+      {
+        "band": "ell",
+        "diagonal": 780,
+        "energy": 780,
+        "full_main_term": 780,
+        "off_diagonal_pairs": 0,
+        "q": 79
+      }
+    ]
+  },
+  "exhaustive_even_4_through_16": {
+    "candidates": 4269,
+    "pair_free_sets": 312,
+    "passes_C_zero": 310,
+    "phase_and_modulus_checks": 14448,
+    "translated_parity_checks": 23040
+  },
+  "scope": "Finite identities and collision bounds only. No test of asymptotic thresholds."
+}

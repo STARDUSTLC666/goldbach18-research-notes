@@ -1,4 +1,14 @@
-# U4 研究 · 第二十六版
+# U4 研究 · 第二十七版
+
+[中文说明与复核方法](lean/ORBIT.md) · [平方和上界](lean/GoldbachOrbitEnergy.lean) · [等价判据](lean/GoldbachOrbitCriterion.lean) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 记 $L=\log N$、$\ell=\log L$，$W_\chi$ 为新增集与删除集的特征和之差。本版直接估计非负量 $E_q=2\sum_{\chi\bmod q,\ \chi(-1)=-1}|W_\chi|^2$。
+
+- 对充分大的每个偶数和每组合格替换，所有满足 $\varphi(q)L\le N$ 的模数都满足 $E_q\ll_C N^2\ell/L^3$。
+- 对每个素数 $q$，$E_q$ 与 $2(q-1)|D|$ 的差的绝对值至多为 $O_C(N^2\ell/L^3)$。因此，只需在 $[N/(2\ell),N/\ell]$ 内为每组合格替换找到一个满足上行平方和上界的素数。该要求与原题等价，尚未证明。
+- 另给出[上一版混合和在特征子族上的上界](lean/GoldbachOrbitTarget.lean)。新增 22 个 Lean 模块、94 条定理，含辅助引理。[复核脚本](lean/verify_orbit.py) · [有限检查](lean/audit_orbit.py) · [内核重放](lean/orbit-kernel.txt)
+
+## 存档 · U4 第二十六版
 
 [中文说明与复核方法](lean/SIGNAL.md) · [误判上界](lean/GoldbachSignalReadout.lean#L40) · [等价判据](lean/GoldbachSignalRemaining.lean) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 
