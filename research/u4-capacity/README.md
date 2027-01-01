@@ -1,4 +1,14 @@
-# U4 研究 · 第二十五版
+# U4 研究 · 第二十六版
+
+[中文说明与复核方法](lean/SIGNAL.md) · [误判上界](lean/GoldbachSignalReadout.lean#L40) · [等价判据](lean/GoldbachSignalRemaining.lean) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 本版直接使用题目对删除集和新增集的特征和检验，不用广义黎曼猜想。
+
+- 只用模 $N$、导子超过 $\sqrt N$ 的奇特征，或者只用偶特征，即可辨认可放回的被删素数。对每个固定自然数 $j$，充分大的 $N$ 上误判总数至多 $5N/(\log N)^j$。
+- 用全体素数的特征和与替换差额构成两个实数，分别对应奇特征和偶特征。官网原题等价于证明其中较小者有 $O_C(N(\log\log N)^2/(\log N)^3)$ 的单侧上界。这个上界尚未证明。
+- [复核脚本](lean/verify_signal.py) · [有限检查](lean/audit_signal.py) · [编译记录](lean/signal-verification.txt) · [内核重放](lean/signal-kernel.txt) · [公理报告](lean/signal-axioms.txt) · [校验和](lean/signal-SHA256SUMS)
+
+## 存档 · U4 第二十五版
 
 [中文说明与复核方法](lean/TRACE.md) · [逐项取绝对值的损失](lean/GoldbachTraceTriangle.lean#L54) · [大导子配对](lean/GoldbachTraceRobust.lean) · [剩余命题](lean/GoldbachTraceRemaining.lean) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 

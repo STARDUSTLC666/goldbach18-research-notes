@@ -1,0 +1,23 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+L-sieve-parity-u4-beurling-capacity-obstruction statement SHA256 5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a
+18 source modules, 11 new modules, 51 new theorems.
+Compiled GoldbachCertificates.lean from source.
+Compiled GoldbachRarePowers.lean from source.
+Compiled GoldbachRareCut.lean from source.
+Compiled GoldbachTraceReflection.lean from source.
+Compiled GoldbachTraceConductors.lean from source.
+Compiled GoldbachTraceRange.lean from source.
+Compiled GoldbachTraceParseval.lean from source.
+Compiled GoldbachSignalProject.lean from source.
+Compiled GoldbachSignalLift.lean from source.
+Compiled GoldbachSignalBudget.lean from source.
+Compiled GoldbachSignalMask.lean from source.
+Compiled GoldbachSignalDecode.lean from source.
+Compiled GoldbachSignalFree.lean from source.
+Compiled GoldbachSignalReadout.lean from source.
+Compiled GoldbachSignalCross.lean from source.
+Compiled GoldbachSignalPrime.lean from source.
+Compiled GoldbachSignalEstimate.lean from source.
+Compiled GoldbachSignalRemaining.lean from source.
+Lean OK. 243 theorem declarations. Axioms Classical.choice, Quot.sound, propext

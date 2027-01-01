@@ -1,0 +1,54 @@
+{
+  "example": {
+    "A": [
+      9,
+      33,
+      35,
+      51,
+      63
+    ],
+    "D": [
+      5,
+      19,
+      23,
+      31,
+      61
+    ],
+    "N": 128,
+    "free": [
+      5,
+      23
+    ],
+    "passes_C_zero": true,
+    "projections": {
+      "even": {
+        "mistakes": [],
+        "pool_projection": 2.0,
+        "predicted": [
+          5,
+          23
+        ],
+        "prime_projection": 7.875
+      },
+      "odd": {
+        "mistakes": [],
+        "pool_projection": 1.625,
+        "predicted": [
+          5,
+          23
+        ],
+        "prime_projection": 1.625
+      }
+    }
+  },
+  "exhaustive_even_4_through_16": {
+    "candidate_sets": 4269,
+    "free_membership_checks": 672,
+    "mixed_sums": 2496,
+    "pair_free_sets": 312,
+    "parity_cases": 624,
+    "passing_C_zero": 310,
+    "unit_positions": 4672
+  },
+  "scope": "Finite identities and error containment. No claim on asymptotic thresholds."
+}
