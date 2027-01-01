@@ -1,0 +1,978 @@
+{
+  "pairs": [
+    {
+      "N": 4096,
+      "available": 170,
+      "catalog": 227,
+      "paired": 208,
+      "status": "size condition not met"
+    },
+    {
+      "N": 10000,
+      "available": 290,
+      "catalog": 413,
+      "paired": 476,
+      "status": "size condition not met"
+    },
+    {
+      "N": 16384,
+      "available": 487,
+      "catalog": 608,
+      "paired": 514,
+      "status": "size condition not met"
+    },
+    {
+      "N": 40000,
+      "available": 1013,
+      "catalog": 1331,
+      "paired": 1340,
+      "status": "size condition not met"
+    },
+    {
+      "K": 1675,
+      "N": 65536,
+      "catalog": 2037,
+      "moduli": 256,
+      "paired": 1508,
+      "principal_max_gap": 120,
+      "status": "verified"
+    },
+    {
+      "K": 2023,
+      "N": 87616,
+      "catalog": 2446,
+      "moduli": 296,
+      "paired": 1866,
+      "principal_max_gap": 133,
+      "status": "verified"
+    },
+    {
+      "K": 2307,
+      "N": 99856,
+      "catalog": 2744,
+      "moduli": 316,
+      "paired": 2020,
+      "principal_max_gap": 149,
+      "status": "verified"
+    },
+    {
+      "N": 160000,
+      "available": 3491,
+      "catalog": 4414,
+      "paired": 4052,
+      "status": "size condition not met"
+    },
+    {
+      "K": 5568,
+      "N": 262144,
+      "catalog": 6502,
+      "moduli": 512,
+      "paired": 4326,
+      "principal_max_gap": 230,
+      "status": "verified"
+    }
+  ],
+  "pruning": {
+    "cases": 734208,
+    "catalogs": 512,
+    "families": 478,
+    "new_removals_after_recount": 154395,
+    "rates": 3,
+    "single_removals": 1990656
+  },
+  "screening": {
+    "added": [
+      77,
+      91,
+      121,
+      133,
+      143,
+      187,
+      217,
+      259,
+      403
+    ],
+    "catalog": 946,
+    "deleted": [
+      13,
+      17,
+      19,
+      23,
+      31,
+      37,
+      43,
+      61,
+      67
+    ],
+    "examples": [
+      {
+        "budget": 0,
+        "level": 2,
+        "removed_true": 0,
+        "retained": 946,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "budget": 0,
+        "level": 4,
+        "removed_true": 0,
+        "retained": 715,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "budget": 0,
+        "level": 8,
+        "removed_true": 0,
+        "retained": 646,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "budget": 0,
+        "level": 2,
+        "removed_true": 0,
+        "retained": 715,
+        "weights": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          12,
+          15,
+          20,
+          30,
+          60
+        ]
+      },
+      {
+        "budget": 0,
+        "level": 4,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          12,
+          15,
+          20,
+          30,
+          60
+        ]
+      },
+      {
+        "budget": 0,
+        "level": 8,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          12,
+          15,
+          20,
+          30,
+          60
+        ]
+      },
+      {
+        "budget": 0,
+        "level": 2,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "budget": 0,
+        "level": 4,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "budget": 0,
+        "level": 8,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "budget": 1,
+        "level": 2,
+        "removed_true": 0,
+        "retained": 946,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "budget": 1,
+        "level": 4,
+        "removed_true": 0,
+        "retained": 715,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "budget": 1,
+        "level": 8,
+        "removed_true": 0,
+        "retained": 646,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "budget": 1,
+        "level": 2,
+        "removed_true": 0,
+        "retained": 715,
+        "weights": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          12,
+          15,
+          20,
+          30,
+          60
+        ]
+      },
+      {
+        "budget": 1,
+        "level": 4,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          12,
+          15,
+          20,
+          30,
+          60
+        ]
+      },
+      {
+        "budget": 1,
+        "level": 8,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          12,
+          15,
+          20,
+          30,
+          60
+        ]
+      },
+      {
+        "budget": 1,
+        "level": 2,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "budget": 1,
+        "level": 4,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "budget": 1,
+        "level": 8,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "budget": 2,
+        "level": 2,
+        "removed_true": 0,
+        "retained": 946,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "budget": 2,
+        "level": 4,
+        "removed_true": 0,
+        "retained": 715,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "budget": 2,
+        "level": 8,
+        "removed_true": 0,
+        "retained": 646,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "budget": 2,
+        "level": 2,
+        "removed_true": 0,
+        "retained": 715,
+        "weights": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          12,
+          15,
+          20,
+          30,
+          60
+        ]
+      },
+      {
+        "budget": 2,
+        "level": 4,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          12,
+          15,
+          20,
+          30,
+          60
+        ]
+      },
+      {
+        "budget": 2,
+        "level": 8,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          12,
+          15,
+          20,
+          30,
+          60
+        ]
+      },
+      {
+        "budget": 2,
+        "level": 2,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "budget": 2,
+        "level": 4,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "budget": 2,
+        "level": 8,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "budget": 5,
+        "level": 2,
+        "removed_true": 0,
+        "retained": 715,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "budget": 5,
+        "level": 4,
+        "removed_true": 2,
+        "retained": 415,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "budget": 5,
+        "level": 8,
+        "removed_true": 3,
+        "retained": 356,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "budget": 5,
+        "level": 2,
+        "removed_true": 0,
+        "retained": 646,
+        "weights": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          12,
+          15,
+          20,
+          30,
+          60
+        ]
+      },
+      {
+        "budget": 5,
+        "level": 4,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          12,
+          15,
+          20,
+          30,
+          60
+        ]
+      },
+      {
+        "budget": 5,
+        "level": 8,
+        "removed_true": 2,
+        "retained": 415,
+        "weights": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          12,
+          15,
+          20,
+          30,
+          60
+        ]
+      },
+      {
+        "budget": 5,
+        "level": 2,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "budget": 5,
+        "level": 4,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "budget": 5,
+        "level": 8,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "budget": 8,
+        "level": 2,
+        "removed_true": 0,
+        "retained": 646,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "budget": 8,
+        "level": 4,
+        "removed_true": 4,
+        "retained": 284,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "budget": 8,
+        "level": 8,
+        "removed_true": 5,
+        "retained": 229,
+        "weights": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "budget": 8,
+        "level": 2,
+        "removed_true": 0,
+        "retained": 588,
+        "weights": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          12,
+          15,
+          20,
+          30,
+          60
+        ]
+      },
+      {
+        "budget": 8,
+        "level": 4,
+        "removed_true": 1,
+        "retained": 470,
+        "weights": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          12,
+          15,
+          20,
+          30,
+          60
+        ]
+      },
+      {
+        "budget": 8,
+        "level": 8,
+        "removed_true": 4,
+        "retained": 284,
+        "weights": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          10,
+          12,
+          15,
+          20,
+          30,
+          60
+        ]
+      },
+      {
+        "budget": 8,
+        "level": 2,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "budget": 8,
+        "level": 4,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "budget": 8,
+        "level": 8,
+        "removed_true": 0,
+        "retained": 529,
+        "weights": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "moduli": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      10,
+      12,
+      15,
+      20,
+      30,
+      60
+    ]
+  }
+}

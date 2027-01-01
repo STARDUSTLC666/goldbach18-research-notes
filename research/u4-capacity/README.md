@@ -1,4 +1,21 @@
-# U4 研究 · 第三十版
+# U4 研究 · 第三十一版
+
+[中文说明与复核方法](lean/FAN.md) · [表数上界](lean/GoldbachFanTable.lean#L56) · [主特征下界](lean/GoldbachFanSharp.lean#L34) · [全特征筛选](lean/GoldbachFanScreen.lean#L74) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 本版保留第三十版的表格尺寸。记 $L=\log N$、$\ell=\log L$ 和 $W=N^{3/4}\ell^2/L^3$。对每个固定 $C\ge0$ 及任意 $\varepsilon>0$，充分大时表数满足
+
+$$
+ t\le\big(32(C+1)(2C+15)+\varepsilon\big)W.
+$$
+
+- 只要求全部主特征检验时，上述系数不能再降低。对密度为 1 的偶数，存在逼近该系数的表族，仍满足等量替换、无配对和行列高频条件。构造未验证非主特征。
+- 使用官网全部检验时，可以依据被删素数和多个模数筛选候选乘积。筛选最多漏掉 $684N/L^3$ 个补入数。[重排和反复剔表](lean/GoldbachFanInterior.lean#L20)后，损失仍在 U4 的目标量级内。
+- [剩余问题](lean/GoldbachFanFinal.lean#L15)是把筛选后留下的表数控制到 $O_C(W\ell/L)$。当前统一估计仍差 $L/\ell$ 这一因子。没有向官网提交整题。
+
+新增 30 个 Lean 模块与 102 条定理声明，含辅助引理。[检查记录](lean/fan-verification.txt) · [内核重放](lean/fan-kernel.txt) · [公理报告](lean/fan-axioms.txt) · [独立程序](lean/audit_fan.py)
+
+## 存档 · U4 第三十版
+
 
 [中文说明与复核方法](lean/TILE.md) · [大模数平方和估计](lean/GoldbachTileMain.lean#L29) · [固定窗口下界](lean/GoldbachTileDensity.lean#L30) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 
