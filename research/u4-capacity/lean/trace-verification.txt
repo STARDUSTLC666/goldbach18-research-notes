@@ -1,0 +1,29 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+L-sieve-parity-u4-beurling-capacity-obstruction statement SHA256 5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a
+24 source modules, 19 new modules, 81 new theorems.
+Compiled GoldbachCertificates.lean from source.
+Compiled GoldbachInverse.lean from source.
+Compiled GoldbachPsi.lean from source.
+Compiled GoldbachRarePowers.lean from source.
+Compiled GoldbachRareCut.lean from source.
+Compiled GoldbachTraceReflection.lean from source.
+Compiled GoldbachTraceMangoldt.lean from source.
+Compiled GoldbachTraceConductors.lean from source.
+Compiled GoldbachTraceScale.lean from source.
+Compiled GoldbachTraceTail.lean from source.
+Compiled GoldbachTraceObstruction.lean from source.
+Compiled GoldbachTraceTwist.lean from source.
+Compiled GoldbachTraceGaps.lean from source.
+Compiled GoldbachTraceRange.lean from source.
+Compiled GoldbachTraceMany.lean from source.
+Compiled GoldbachTraceCentral.lean from source.
+Compiled GoldbachTraceCompare.lean from source.
+Compiled GoldbachTraceCriterion.lean from source.
+Compiled GoldbachTraceTrim.lean from source.
+Compiled GoldbachTraceRobust.lean from source.
+Compiled GoldbachTraceRemaining.lean from source.
+Compiled GoldbachTraceParseval.lean from source.
+Compiled GoldbachTraceDiagonal.lean from source.
+Compiled GoldbachTraceTriangle.lean from source.
+Lean OK. 348 theorem declarations. Axioms Classical.choice, Quot.sound, propext

@@ -1,4 +1,16 @@
-# U4 研究 · 第二十四版
+# U4 研究 · 第二十五版
+
+[中文说明与复核方法](lean/TRACE.md) · [逐项取绝对值的损失](lean/GoldbachTraceTriangle.lean#L54) · [大导子配对](lean/GoldbachTraceRobust.lean) · [剩余命题](lean/GoldbachTraceRemaining.lean) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 本版核对了《算术张量曲线》与狄利克雷特征和的联系，证明了直接使用单个特征估计的局限。设 $R(N)$ 为有序素数表示数，$F=N(\log\log N)^2/(\log N)^3$。
+
+- 无条件地，所有非主特征的 $|\psi(N,\chi)|^2$ 之和最终超过 $N^2$ 的任意固定倍数。反射恒等式需要奇特征和偶特征之间的抵消。
+- 在文中给出的单个特征和估计成立时，即使可以任选奇扭转、删去少量配对，本版给出的全体偶数配对判据仍等价于沿偶数 $R(N)/F\to\infty$。这足以推出 U4，判据本身尚未得到证明。
+- [无条件归约](lean/GoldbachTraceRemaining.lean#L68) 保留可能违反特征和估计的情形。仍需限制可以放回的被删素数的个数。
+
+[重编译脚本](lean/verify_trace.py) · [有限核对](lean/audit_trace.py) · [编译结果](lean/trace-verification.txt) · [公理报告](lean/trace-axioms.txt) · [内核重放](lean/trace-kernel.txt) · [校验和](lean/trace-SHA256SUMS)
+
+## 存档 · U4 第二十四版
 
 [中文证明与复核方法](lean/RARE.md) · [连续偶数上的归约](lean/GoldbachRareRun.lean) · [逐点估计](lean/GoldbachRareShift.lean) · [例外目标计数](lean/GoldbachRareCount.lean) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 

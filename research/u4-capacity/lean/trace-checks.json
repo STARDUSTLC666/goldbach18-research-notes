@@ -1,0 +1,17 @@
+{
+  "arithmetic": "integer phases, floating-point transforms",
+  "checks": {
+    "characters": 4081,
+    "deletion_checks": 4080,
+    "even_moduli": 100,
+    "midpoints": 25,
+    "mixed_auxiliary_cut_moduli": 73,
+    "odd_twists": 2040,
+    "parity_checks": 300,
+    "parseval_checks": 300,
+    "twist_checks": 4080,
+    "upper_checks_when_bounded": 2040
+  },
+  "limit": 200,
+  "purpose": "finite checks only. No asymptotic conclusion or U4 submission."
+}
