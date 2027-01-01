@@ -1,4 +1,15 @@
-# U4 研究 · 第二十九版
+# U4 研究 · 第三十版
+
+[中文说明与复核方法](lean/TILE.md) · [大模数平方和估计](lean/GoldbachTileMain.lean#L29) · [固定窗口下界](lean/GoldbachTileDensity.lean#L30) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 记 $L=\log N$、$\ell=\log L$、$R=N^2\ell/L^3$。本版证明，对 $N/(2\ell)<p\le N/\ell$ 内选出的共同大素数，可以把原始差值平方和与逐表平方和之差控制到 $O_C(R)$。
+
+- 把新增合数排成 $t$ 张由两组素数相乘得到的表，每张 $r\asymp_C L/\ell$ 行、$\lceil N^{1/4}\rceil$ 列，共 $m$ 格。表外至多 $674N\ell/L^3$ 个数。可同时配对到多组小模数下的被删素数。
+- 令 $v$ 为每张表和对应被删素数集在单个奇特征下的差值模方。分表后，[两端](lean/GoldbachTileUpper.lean#L36) $v\le m/r$ 或 $v\ge rm$ 的贡献合计为 $O_C(R)$。完整平方和在中间区间的上界仍待证明。
+- [固定窗口计数](lean/GoldbachTileRemaining.lean#L84) 给出等价判据。另证绝大多数大素数上，至少 $pt/4896$ 个表与奇特征的组合落入 $m/1224<v<1224m$。现有表数估计仍差一个 $L/\ell$ 因子。
+- 新增 36 个 Lean 模块和 139 条定理声明，含辅助引理。[复核脚本](lean/verify_tile.py) · [有限检查](lean/audit_tile.py) · [内核重放](lean/tile-kernel.txt)
+
+## 存档 · U4 第二十九版
 
 [中文说明与复核方法](lean/WAVE.md) · [交叉和均方上界](lean/GoldbachWavePair.lean#L47) · [任意复系数的双边估计](lean/GoldbachWaveTarget.lean#L26) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 

@@ -1,0 +1,128 @@
+{
+  "finite_swap": {
+    "C": 1,
+    "N": 8192,
+    "cardinality": 120,
+    "chosen_cost": 30840,
+    "chosen_prime": 2467,
+    "chosen_rows": 4,
+    "columns": 10,
+    "density_exceptions": 211,
+    "forced_small_endpoints": 76,
+    "irregular_primes": 0,
+    "large_primes": 235,
+    "max_regular_cost": 38404,
+    "moduli": [
+      2,
+      4,
+      8
+    ],
+    "paired_minors": 2430,
+    "spectra": {
+      "2": {
+        "block_character_pairs": 3699,
+        "clean_blocks": 3,
+        "fixed_window_count": 3699,
+        "fourth_moment": 54942480,
+        "full_energy": 586908,
+        "generator": 2,
+        "high_count": 494,
+        "low_count": 466,
+        "marked": 462,
+        "omitted": 960,
+        "prime": 2467,
+        "retained": 2739,
+        "sum_of_block_energies": 591840
+      },
+      "4": {
+        "block_character_pairs": 3699,
+        "clean_blocks": 3,
+        "fixed_window_count": 3691,
+        "fourth_moment": 56851164,
+        "full_energy": 586908,
+        "generator": 2,
+        "high_count": 501,
+        "low_count": 484,
+        "marked": 462,
+        "omitted": 985,
+        "prime": 2467,
+        "retained": 2714,
+        "sum_of_block_energies": 591840
+      },
+      "8": {
+        "block_character_pairs": 3699,
+        "clean_blocks": 3,
+        "fixed_window_count": 3695,
+        "fourth_moment": 55578708,
+        "full_energy": 586908,
+        "generator": 2,
+        "high_count": 493,
+        "low_count": 514,
+        "marked": 462,
+        "omitted": 1007,
+        "prime": 2467,
+        "retained": 2692,
+        "sum_of_block_energies": 591840
+      }
+    },
+    "tables": 3,
+    "worst_regular": {
+      "2": {
+        "block_character_pairs": 3168,
+        "clean_blocks": 2,
+        "fixed_window_count": 3168,
+        "fourth_moment": 44769120,
+        "full_energy": 492096,
+        "generator": 5,
+        "high_count": 420,
+        "low_count": 442,
+        "marked": 396,
+        "omitted": 862,
+        "prime": 2113,
+        "retained": 2306,
+        "sum_of_block_energies": 496320
+      },
+      "4": {
+        "block_character_pairs": 3168,
+        "clean_blocks": 1,
+        "fixed_window_count": 3168,
+        "fourth_moment": 47510496,
+        "full_energy": 492096,
+        "generator": 5,
+        "high_count": 410,
+        "low_count": 444,
+        "marked": 396,
+        "omitted": 854,
+        "prime": 2113,
+        "retained": 2314,
+        "sum_of_block_energies": 496320
+      },
+      "8": {
+        "block_character_pairs": 3168,
+        "clean_blocks": 1,
+        "fixed_window_count": 3168,
+        "fourth_moment": 45715296,
+        "full_energy": 492096,
+        "generator": 5,
+        "high_count": 400,
+        "low_count": 428,
+        "marked": 396,
+        "omitted": 828,
+        "prime": 2113,
+        "retained": 2340,
+        "sum_of_block_energies": 492096
+      }
+    }
+  },
+  "graph": {
+    "columns": 2,
+    "initial": 245810,
+    "price": 4,
+    "removed_rectangles": 8201,
+    "rows": 3,
+    "threshold": 196608,
+    "uncovered": 196604,
+    "vertices": 512
+  },
+  "scope": "Finite identities and inequalities only. The row count is chosen for this example."
+}
