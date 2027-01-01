@@ -1,0 +1,79 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking EJCore
+'TM102.EJ.reset' depends on axioms: [propext, Quot.sound]
+'TM102.EJ.boot' does not depend on any axioms
+replaying EJCore
+checking EJArithmetic
+'TM102.EJ.attract' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJArithmetic
+checking EJRows
+'TM102.EJ.scanBelow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.scan' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJRows
+checking EJMachine
+'TM102.EJ.absorbed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.oneLap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.blankTen' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJMachine
+checking EJEscape
+'TM102.EJ.allRows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.fullBlank' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJEscape
+checking EJOdd
+'TM102.EJ.oddAbsorbed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM102.EJ.oddLap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJOdd
+checking EJPop
+'TM103.Stack.pop' depends on axioms: [propext, Quot.sound]
+replaying EJPop
+checking EJConsume
+'TM103.Stack.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJConsume
+checking EJEntry
+'TM103.Stack.anyC' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Stack.arbitraryInput' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJEntry
+checking EJOutcomes
+'TM103.Stack.exactResult' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJOutcomes
+checking EJSafe
+'TM103.Stack.anyG' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJSafe
+checking EJBead
+'TM103.Stack.zeroQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJBead
+checking EJClassify
+'TM103.Stack.allStates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Stack.halting' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Stack.foreverIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJClassify
+checking EJUpper
+'TM103.Stack.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJUpper
+checking EJSharp
+'TM103.Stack.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJSharp
+checking EJLocal
+'TM103.Stack.exactLeft' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJLocal
+checking EJTape
+'TM103.Stack.noSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Stack.integerCutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Stack.integerExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJTape
+checking EJPattern
+'TM103.Stack.rewindIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Stack.noRightCut' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJPattern
+checking EJRepeat
+'TM103.Stack.repeatsIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Stack.fiveLeast' depends on axioms: [propext, Quot.sound]
+replaying EJRepeat
+checking EJGoal
+'TM103.Stack.seedIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Stack.loadedIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Stack.blankAll' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying EJGoal
+kernel replay complete

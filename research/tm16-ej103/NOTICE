@@ -1,0 +1,29 @@
+R103. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The 17-state transition table and proof are due to dukedomlyx with
+OpenAI Codex. src/TmGoldbach17BlankSearch.lean is the original source
+from the Goldbach project, commit 18907f35d5d7f9b31c3ae4941987166c03a012dc,
+blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+The source credits Teruhashisama, Google DeepMind Cryptids, skayla2007,
+and the Next17, Queue16, Ribbon14 and Cut studies by STARDUSTLC666.
+The original credits are retained. EJCore and EJRows adapt their proof
+of the local trial and row transitions. EJMachine adapts the two-sided
+tape interpretation from R101 PairWeb.
+
+Relestic documented the EJ state merge, its nonhalting blank-tape run
+and the 10..98 return with growing history. R102 generalized
+the analysis to arbitrary splits, both parities and bounded repairs.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20878203
+The 89+9 and 3+9 diagnostics were proposed by lllpoiuy.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20876480
+See also xlian206's simulation and local searches.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20947671
+Lean and Mathlib are separate dependencies.
+
+
+The first seven modules in order.txt are reused unmodified from R102.
+The fourteen new modules cover arbitrary unstructured finite tapes and
+every initial state. EJPop adapts the R102 join proof, and EJEntry
+extends the 17-state window argument to arbitrary phases.

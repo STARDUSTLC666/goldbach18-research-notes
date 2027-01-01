@@ -1,0 +1,17 @@
+Verified all 32 raw moves against ThreeBase.lean. Initial state I, halt E0.
+n 4 T4 100 T6 150 observed reports [(2, 2)]
+n 8 T4 736 T6 836 observed reports [(5, 3), (3, 5)]
+n 10 T4 1698 T6 1848 observed reports [(7, 3), (5, 5), (3, 7)]
+n 11 T4 1936 T6 1936 observed reports []
+n 24 T4 42072 T6 42372 observed reports [(19, 5), (17, 7), (13, 11), (11, 13), (7, 17), (5, 19)]
+n 44 T4 439086 T6 439386 observed reports [(41, 3), (37, 7), (31, 13), (13, 31), (7, 37), (3, 41)]
+Two-clock checks, total moves 4316112
+Single clock n 4 c 52 T 26324 divisor 26268 quotient 1
+Single clock n 5 c 74 T 146534 divisor 73194 quotient 2
+Single clock n 7 c 130 T 767234 divisor 383378 quotient 2
+Single clock n 8 c 164 T 1525536 divisor 762444 quotient 2
+Single clock n 9 c 202 T 2831220 divisor 1415018 quotient 2
+Single clock n 10 c 244 T 7445298 divisor 2481244 quotient 3
+Single clock n 11 c 290 T 1936 divisor 4149618 quotient 0
+One-clock checks, total moves 12744082
+Mixed tails passed. All checks are finite.

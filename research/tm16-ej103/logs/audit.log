@@ -1,0 +1,21 @@
+1LF1LG_0RK1RA_0LC1RB_0RB1LP_0RE0RP_1RF1LM_0LH0LG_1LI1LH_0RA0RL_0RN0RD_0RF1RL_0RB1LG_1RN1RB_---1RB_1LQ1RP_0LE0LO
+C: halts=0 max=None
+A: halts=128 max=11
+B: halts=0 max=None
+D: halts=384 max=9
+E: halts=1888 max=29
+F: halts=0 max=None
+G: halts=0 max=None
+H: halts=0 max=None
+I: halts=128 max=12
+K: halts=384 max=10
+L: halts=0 max=None
+M: halts=0 max=None
+N: halts=0 max=None
+O: halts=2048 max=0
+P: halts=1408 max=33
+Q: halts=1904 max=35
+Exhaustive 5+7 bit tests: 65536.
+Random inputs: 3000, deterministic seed 103.
+Sharpness witnesses: every R=0..300.
+Three bits on the left are necessary. No discrepancies.

@@ -1,0 +1,76 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking NineSpec
+replaying NineSpec
+checking NineRank
+'TM16.Nine.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.aliases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.exactColors' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NineRank
+checking NineFold
+'TM16.Nine.exactRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.sharp10' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.noStop' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NineFold
+checking NineRoute
+'TM16.Nine.route' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.forcedN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.gather' depends on axioms: [propext]
+'TM16.Nine.tenRequired' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Nine.explicitExit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NineRoute
+checking PortTrap
+'TM16.Port.trap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PortTrap
+checking PortRank
+'TM16.Port.rank11' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PortRank
+checking PortProbe
+'TM16.Port.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM16.Port.needs11' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PortProbe
+checking HalfWalk
+'TM103.Half.arrive' depends on axioms: [propext, Quot.sound]
+replaying HalfWalk
+checking HalfClock
+'TM103.Half.evenTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Half.oddTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying HalfClock
+checking HalfForce
+'TM103.Half.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Half.escapeRank' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying HalfForce
+checking HalfBinary
+'TM103.Half.done' depends on axioms: [propext]
+'TM103.Half.oddBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Half.evenBit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying HalfBinary
+checking HalfRun
+'TM103.Half.run' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying HalfRun
+checking HalfDecode
+'TM103.Half.decode' depends on axioms: [propext, Quot.sound]
+'TM103.Half.injective' depends on axioms: [propext, Quot.sound]
+replaying HalfDecode
+checking HalfTape
+'TM103.Half.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Half.converts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Half.blank' depends on axioms: [propext, Quot.sound]
+replaying HalfTape
+checking HalfMin
+'TM103.Half.minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying HalfMin
+checking PowerStep
+'TM103.Half.halfLen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Half.noOdd' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PowerStep
+checking PowerTime
+'TM103.Half.exactTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Half.closedClock' depends on axioms: [propext]
+replaying PowerTime
+checking PowerMin
+'TM103.Half.leastPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM103.Half.twoCycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PowerMin
+kernel replay complete

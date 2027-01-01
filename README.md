@@ -1,6 +1,23 @@
 # Goldbach 18-State Turing Machine Research Notes (`L-goldbach-tm-goldbach18-behavior-challenge`)
 ---
 
+## R103 · 16 态真停机计数与空带信号的五种读法
+
+**[Count16](research/tm16-count103/README.md)**　任意 n≥4，只需预写 5 个 1，便可用 16 态机的真停机时间求出全部有序素数分解数。把最右的 1 从 n+10 移到 n+12，两个停时之差恰好是分解数的 50 倍。也能只跑一次，预写跨度为 O(n^(4/3))，步数为 O(n⁵)。例如 n=10，两个短输入的停时为 1698、1848，得到 (7,3)、(5,5)、(3,7) 三对。输入无需包含素数表。
+
+**[Quick16](research/tm16-onewire103/README.md)**　沿用 [NidoSen 的机表](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20942415)。只看从全零带启动后的移动方向，就能按顺序解出全部偶数反例。模式 `RRLLRLLR` 的第 5 个动作为时刻 t，从 t+35 起连续右移的次数加 1 得到反例。读入位、写入位、重编号后的一个状态位、动作标签也各自足够。若只看同一时刻的完整状态和相对读头某个固定位置的一格纸带，就无法同步识别报告。
+
+**[官网 16 态空带真停机题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach16-blank-search)仍未解决。** Count16 要预写一个指定的 n，穷尽该行后总会停机。Quick16 能从空带持续搜索，检测信号需要外部观察者。两者都没有证明或否证强哥德巴赫猜想。
+
+### 另外两项结果
+
+* [EJ 的完整分类](research/tm16-ej103/README.md) 覆盖全部 16 个初态和任意有限预写带。原初态 C 总不停机，完整配置也从不重复。换初态后，若非负坐标上的 1 全在 [0,R) 内，所有可能停时的最优统一上界是 max(13,5R)。
+* [11 态折半机](research/tm11-binary103/README.md) 能把一元输入转换成可唯一解码的二进制分段记录。只改两条指令，就能在输入长度为 2 的幂时且仅在此时真停机。在保留 19 条指定试除规则和相应输入输出约定的机器中，两项任务分别都恰需 11 态。
+
+四个目录均可单独复核，附 Lean 4.36.0 源码、内核重放记录、有限模拟、校验和及署名。未改动的部分依赖沿用先前的重放记录。有限模拟只用于交叉检查。
+
+---
+
 ## R102 · Quick16 会按序报告全部反例，固定候选列表的覆盖率趋于零
 
 **[Quick16 全程证明](research/tm16-quickstream102/README.md)**　沿用 [NidoSen 的转移表](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20942415)。从全零带出发，假如存在反例，每个反例都会按递增顺序被报告，恰好一次。信号后机器会恢复下一行。无论猜想真假，完整配置都不重复。原表的 32 个动作全部有定义。删掉任意非空一组动作而不改写其余动作，会在 185 步内误停，违反官网的反例大小限制。

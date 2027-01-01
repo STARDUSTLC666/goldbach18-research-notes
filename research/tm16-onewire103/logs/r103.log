@@ -1,0 +1,51 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking OneWire
+'QuickStream.Wire.detects' depends on axioms: [propext, Quot.sound]
+'QuickStream.Wire.allMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Wire.noPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OneWire
+checking OneLocal
+'QuickStream.Wire.useCheck' depends on axioms: [propext]
+'QuickStream.Wire.eventIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OneLocal
+checking OneRun
+'QuickStream.Wire.payload' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Wire.readsOutIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Wire.enumerates' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OneRun
+checking OneCert
+'QuickStream.Wire.inkCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Wire.headCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Wire.readCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Wire.shortCert' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OneCert
+checking OneFrame
+'QuickStream.Wire.inkHeader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Wire.headHeader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Wire.readHeader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Wire.shortHeader' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OneFrame
+checking OneCodec
+'QuickStream.Wire.Decoder.atEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Wire.Decoder.exactPackets' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Wire.Decoder.ordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Wire.Decoder.anyEvent' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OneCodec
+checking OneEarly
+'QuickStream.Wire.earlyRun' depends on axioms: [propext, Quot.sound]
+replaying OneEarly
+checking OneTight
+'QuickStream.Wire.context13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Wire.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OneTight
+checking OneEdge
+'QuickStream.Wire.edgeHeader' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Wire.edgeValue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Wire.noAction' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OneEdge
+checking OneSite
+'QuickStream.Site.longOnes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Site.sameSite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Site.impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying OneSite
+Increments checked and replayed against the R102 build.

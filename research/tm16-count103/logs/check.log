@@ -1,0 +1,96 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking Tape68
+'TM17.two_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.iterate_sound' depends on axioms: [propext, Quot.sound]
+'TM17.Go.sweepL' depends on axioms: [propext]
+'TM17.Go.sweepR' depends on axioms: [propext]
+'TM17.view_pairTape' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Tape68
+checking SplitBase
+'TM17.Split.beginTrial' depends on axioms: [propext, Quot.sound]
+'TM17.Split.increment' depends on axioms: [propext, Quot.sound]
+'TM17.Split.wrap' depends on axioms: [propext, Quot.sound]
+replaying SplitBase
+checking SplitView
+'TM17.Split.viewPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.viewSignal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitView
+checking SplitTrial
+'TM17.Split.count' depends on axioms: [propext, Quot.sound]
+'TM17.Split.found' depends on axioms: [propext, Quot.sound]
+'TM17.Split.retry' depends on axioms: [propext, Quot.sound]
+'TM17.Split.Marker.zero' depends on axioms: [propext, Quot.sound]
+'TM17.Split.trials' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SplitTrial
+checking SplitJoin
+'TM17.Split.Marker.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.compositeTest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Split.rightEntry' depends on axioms: [propext, Quot.sound]
+replaying SplitJoin
+checking QueueColor
+'TM17.QueueColor.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.QueueColor.bounded' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying QueueColor
+checking ThreeBase
+'TM17.Three.leftComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.rightComposite' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ThreeBase
+checking ThreeRow
+'TM17.Three.load' depends on axioms: [propext, Quot.sound]
+'TM17.Three.rowYes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.rowNo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.undefined' depends on axioms: [propext]
+replaying ThreeRow
+checking ThreeList
+'TM17.Three.precise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.halted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.finiteQueue' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying ThreeList
+checking CountProbe
+'TM17.Three.Count.bounce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.successful' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CountProbe
+checking CountList
+'TM17.Three.Count.membership' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.positiveCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.finish' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CountList
+checking CountClock
+'TM17.Three.Count.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.exactTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.twoClocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.countFromTimes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.equalClocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.strongCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CountClock
+checking CountCubic
+'TM17.Three.Count.trialExact' depends on axioms: [propext, Quot.sound]
+'TM17.Three.Count.evenExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CountCubic
+checking CountSingle
+'TM17.Three.Count.totalUpper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.dominates' depends on axioms: [propext, Quot.sound]
+'TM17.Three.Count.singleRun' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.countSpec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CountSingle
+checking CountTrace
+'TM17.Three.Count.reported' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.uniqueReport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.reportOrder' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CountTrace
+checking CountTail
+'TM17.Three.Count.returnTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.mixedHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.missingHeader' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CountTail
+checking CountCompact
+'TM17.Three.Count.Compact.minimal' depends on axioms: [propext, Quot.sound]
+'TM17.Three.Count.Compact.bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM17.Three.Count.Compact.compact' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying CountCompact
+kernel replay complete

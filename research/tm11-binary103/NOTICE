@@ -1,0 +1,23 @@
+R103. Parity, framed binary conversion and recognition of powers of two.
+Apache License 2.0. See LICENSE.
+
+src/TmGoldbach17BlankSearch.lean is a verbatim copy of the official solution.
+Construction and proof for dukedomlyx with OpenAI Codex.
+Original repository and file
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+Git blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/LICENSE
+The upstream source credits Teruhashisama and google-deepmind/cryptids,
+skayla2007, and the Next17, Queue16, Ribbon14 and Cut work of
+STARDUSTLC666/goldbach18-research-notes, rounds 85 to 89.
+These credits are retained verbatim in the source.
+
+Additional work by STARDUSTLC666 with OpenAI Codex.
+NineSpec, NineRank, NineFold and NineRoute are copied from R99
+research/tm9-divisor99 in this repository. These extend the R97 core
+classification and the delayed reset from the R98 odd-row table.
+PortTrap, PortRank, PortProbe are from R102, research/tm11-minimum102.
+HalfWalk through PowerMin are new for R103. HalfTape follows the
+simulation argument of R102b, generalizing the state type. The two
+tables use a new completion of the same nineteen trial equations.
+Lean, Mathlib and Python are separate dependencies under their own licenses.

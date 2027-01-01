@@ -1,0 +1,10 @@
+Original and relabelled tables
+1LF1LG_0RK1RB_0LA1RC_0RC1LO_0LJ0RO_1RF1LM_0LH0LG_1LI1LH_0RB0RL_0RJ0RO_0RN0RD_0RF1RL_0RC1LG_1RN1RC_1LP1RO_0LE0LM
+1LG1LI_0LA1RB_0RM1RC_0LH0RN_0RB1LN_0RC0RJ_1RG1LO_0RH0RN_0LK0LI_0RG1RJ_1LF1LK_1RL1RB_0RL0RE_1LP1RN_0RB1LI_0LD0LO
+Blank prefix agrees on 120000 steps.
+Recovered 258 synthetic payloads on all five lines.
+Short window 0 length 7 witness starts [42, 41, 40, 39, 119, 426, 44]
+Short window 1 length 6 witness starts [42, 18, 203, 202, 426, 8]
+Short window 2 length 7 witness starts [42, 145, 144, 146, 41, 40, 39]
+Short window 3 length 2 witness starts [5, 6]
+Short window 4 length 1 witness starts [24]
