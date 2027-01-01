@@ -1,0 +1,11 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+L-sieve-parity-u4-beurling-capacity-obstruction statement SHA256 5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a
+171 source modules, 23 new modules, 90 new theorems.
+Verified 148 source hashes against v28. Reused their previously compiled dependencies.
+Compiled 23 new modules from source with warnings treated as errors.
+CLI local syntax and import guard passed on 171 files without requiring a final theorem.
+Lean OK. 1262 theorem declarations. Axioms Classical.choice, Quot.sound, propext
+Kernel replay OK. 23 new modules.
+2027-01-01 UTC. Official statement hash matched. Status open, cuts_closed.
+No server preflight or submission for U4.

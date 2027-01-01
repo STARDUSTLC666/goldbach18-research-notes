@@ -1,0 +1,159 @@
+{
+  "example": {
+    "A": [
+      15,
+      77,
+      119,
+      155,
+      207,
+      245,
+      287,
+      323,
+      363,
+      399,
+      437,
+      485,
+      527,
+      553,
+      605,
+      651,
+      689,
+      713,
+      753,
+      785,
+      815,
+      869,
+      901,
+      927,
+      973
+    ],
+    "C": 1,
+    "D": [
+      19,
+      31,
+      37,
+      61,
+      97,
+      181,
+      271,
+      307,
+      349,
+      379,
+      421,
+      439,
+      499,
+      577,
+      601,
+      619,
+      727,
+      751,
+      757,
+      769,
+      811,
+      877,
+      919,
+      997,
+      1009
+    ],
+    "N": 2048,
+    "depth": 4,
+    "order": 996,
+    "p": 997,
+    "primitive_root_mod_p": 7,
+    "q": 997,
+    "radius": 1,
+    "rank_checks": [
+      {
+        "energy_ratios": [
+          0.3398738,
+          0.3379149,
+          0.3368642
+        ],
+        "odd_rows": 168,
+        "rank_after": 23,
+        "rank_before": 49,
+        "rotation": 0
+      },
+      {
+        "energy_ratios": [
+          0.3398738,
+          0.3379149,
+          0.3368642
+        ],
+        "odd_rows": 168,
+        "rank_after": 23,
+        "rank_before": 49,
+        "rotation": 1
+      },
+      {
+        "energy_ratios": [
+          0.3340074,
+          0.3308096,
+          0.337269
+        ],
+        "odd_rows": 165,
+        "rank_after": 23,
+        "rank_before": 49,
+        "rotation": 166
+      },
+      {
+        "energy_ratios": [
+          0.3312943,
+          0.3274339,
+          0.3308366
+        ],
+        "odd_rows": 165,
+        "rank_after": 23,
+        "rank_before": 49,
+        "rotation": 249
+      },
+      {
+        "energy_ratios": [
+          0.3319852,
+          0.3383808,
+          0.3331902
+        ],
+        "odd_rows": 168,
+        "rank_after": 23,
+        "rank_before": 49,
+        "rotation": 498
+      }
+    ],
+    "retained": [
+      19,
+      31,
+      97,
+      119,
+      155,
+      181,
+      245,
+      287,
+      307,
+      323,
+      379,
+      399,
+      485,
+      553,
+      601,
+      605,
+      619,
+      727,
+      751,
+      753,
+      785,
+      815,
+      919
+    ],
+    "rotations_checked": 996,
+    "signed_class_upper_bound": 49
+  },
+  "exhaustive_even_4_through_16": {
+    "candidates": 4269,
+    "fourier_coefficients": 162432,
+    "pair_free": 312,
+    "polarization_checks": 40608,
+    "signed_moments": 41920,
+    "variance_checks": 22656
+  },
+  "scope": "Finite identities and rank checks. No inference about asymptotic constants."
+}

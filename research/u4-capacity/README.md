@@ -1,4 +1,14 @@
-# U4 研究 · 第二十八版
+# U4 研究 · 第二十九版
+
+[中文说明与复核方法](lean/WAVE.md) · [交叉和均方上界](lean/GoldbachWavePair.lean#L47) · [任意复系数的双边估计](lean/GoldbachWaveTarget.lean#L26) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 记 $K=|D|=|A|$、$L=\log N$、$\ell=\log L$、$F=N\ell^2/L^3$。本版研究固定半径的圆弧，保留圆弧边界。
+
+- 对每个奇数 $\sqrt N<q\le N$，等距旋转圆心 $\varphi(q)$ 次。弧内新增合数与被删素数的复交叉和，以及两倍差额平方和偏离 $4K$ 乘以弧内奇特征个数的误差，均方根均为 $O_C(N^2\ell/L^3)$。[三项同时估计](lean/GoldbachWaveTail.lean#L20)
+- 固定 $0<\delta\le1$。对 $[N/(2\ell),N/\ell]$ 内每个素数 $q$，在 $D\cup A$ 中剔除 $O_{C,\delta}(F)$ 列后，弧内特征矩阵对每个圆心都有线性无关的列。[秩亏已控制](lean/GoldbachWaveTarget.lean#L50)，足以推出 U4 的[秩上界](lean/GoldbachWaveRemaining.lean#L49) 仍待证明。
+- 新增 23 个 Lean 模块、90 条定理声明，含辅助引理。[复核脚本](lean/verify_wave.py) · [有限检查](lean/audit_wave.py) · [内核重放](lean/wave-kernel.txt)
+
+## 存档 · U4 第二十八版
 
 [中文说明与复核方法](lean/ARC.md) · [大素数模数上的局部平方和](lean/GoldbachArcBand.lean#L26) · [特征个数](lean/GoldbachArcSize.lean#L45) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 
