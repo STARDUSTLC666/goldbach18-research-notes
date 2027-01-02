@@ -1,0 +1,54 @@
+{
+  "integrality": {
+    "N": 16,
+    "deleted": [
+      5,
+      7,
+      13
+    ],
+    "candidates": [
+      4,
+      6,
+      9,
+      10,
+      12,
+      15
+    ],
+    "legal_sets": 36,
+    "integer_min": 2,
+    "fractional_min": "3/2",
+    "comparisons": 1701,
+    "fractional": {
+      "4": "1/2",
+      "9": "1",
+      "10": "1",
+      "15": "1/2"
+    }
+  },
+  "nonprincipal": {
+    "N": 176400,
+    "C": 0,
+    "threshold": 420,
+    "deletions": 8001,
+    "additions": 8001,
+    "additions_sha256": "f273365e9f5574592198a3329b2b85408821b881864668c0c50e4669d0c481c2",
+    "tested_principal": 420,
+    "max_principal": 420,
+    "first_max_modulus": 23,
+    "moduli": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19
+    ],
+    "chi4_gap_on_chosen": 10306,
+    "candidates": 155430,
+    "deleted_score": 7998,
+    "pair_maximum": 4303,
+    "error_cost": 3360,
+    "strict_margin": 335
+  }
+}

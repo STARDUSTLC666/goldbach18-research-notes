@@ -1,4 +1,15 @@
-# U4 研究 · 第三十三版
+# U4 研究 · 第三十四版
+
+[中文说明与复核方法](lean/POLAR.md) · [等价定理](lean/GoldbachPolarFinal.lean#L32) · [分离证据](lean/GoldbachPolarDual.lean#L59) · [算例复算](lean/audit_polar.py) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 本版把寻找补入集的问题转成对被删素数集 $D$ 寻找排除证据。给每个数算一个特征组合的得分，再把候选合数按互补对分组。每对最多取一端的正分。若 $D$ 的总分严格超过所有互补对的得分上界与检验误差之和，同一个 $D$ 的所有补入方案均被排除。
+
+- [有限分离定理](lean/GoldbachPolarDual.lean#L59)给出分数解与排除证据之间的精确二择一结论。[同时取整](lean/GoldbachPolarFine.lean#L74)保持总数与互补限制，对全部特征增加的误差为 $o(\sqrt N)$。
+- 任意固定自然数 $k$ 后，U4 等价于为所有过大的 $D$ 找到长度 $\lceil N/(\log N)^{2k}\rceil$ 的[等权清单](lean/GoldbachPolarFinal.lean#L17)和有界整数常数。这里利用了原题对全部固定检验指数的量化。尚未证明这些清单总能找到。
+- [新上界](lean/GoldbachPolarScreen.lean#L72)可用于如下算例。取 $N=176400$、$C=0$。删去 8001 个模 4 余 1 的素数，存在同样大小且通过所有 420 个主特征检验的补入集。用 7 个主特征和 1 个非主特征，可将这整个删除集排除，严格余量为 335。[整数计算结果](lean/polar-checks.json)
+- 新增 29 个模块、103 条定理声明。全部新增模块通过 Lean 内核重放。[复核脚本](lean/verify_polar.py) · [验证记录](lean/polar-verification.txt) · [公理报告](lean/polar-axioms.txt)
+
+## 存档 · U4 第三十三版
 
 [中文说明与复核方法](lean/QUOTA.md) · [两条上界合用](lean/GoldbachQuotaFinal.lean#L15) · [表数差值极限](lean/GoldbachQuotaFinal.lean#L56) · [接入平方差证明](lean/QuotaOpenAI.lean) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 
