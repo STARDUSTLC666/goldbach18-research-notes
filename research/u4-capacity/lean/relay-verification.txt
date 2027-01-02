@@ -1,0 +1,30 @@
+2027-01-02  U4 v35  L-sieve-parity-u4-beurling-capacity-obstruction
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Frozen statement SHA-256  5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a
+The official CLI returned open with the same statement before and after the proof work.
+322 source files. 313 from v34 plus 9 new modules with 51 theorem declarations.
+Checked the v34 manifest, then used 6 individual and 3 grouped dependency modules.
+Old sources were compiled locally in this run. No external prebuilt research modules were used.
+All 9 new modules were compiled individually. All dependency and new builds used
+-DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true --tstack=131072.
+The --separate option for all 322 files was not run.
+CLI local_check_proof passed on 322 sources with require_theorem=False. No submission.
+The following two checks were run in succession. The second included the first 8 modules.
+Compiled GoldbachRelayRound
+Compiled GoldbachRelayBody
+Compiled GoldbachRelayBridge
+Compiled GoldbachRelaySample
+Compiled GoldbachRelayTail
+Compiled GoldbachRelayGate
+Compiled GoldbachRelayRate
+Compiled GoldbachRelayFinal
+Lean OK. 1801 theorem declarations. Axioms: Classical.choice, Quot.sound, propext
+Kernel replay OK. 8 new modules.
+Compiled GoldbachRelayPower
+Lean OK. 1810 theorem declarations. Axioms: Classical.choice, Quot.sound, propext
+Kernel replay OK. 1 new modules.
+The numerical inputs are external to the Lean proofs.
+audit_relay.py regenerated the 15 cases and 6300 modulus records using integer arithmetic.
+check_relay_tables.py independently read the saved sets and recomputed each ordered product.
+15 families, 804840 tests, 464 failures. All checks passed.

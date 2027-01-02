@@ -1,4 +1,14 @@
-# U4 研究 · 第三十四版
+# U4 研究 · 第三十五版
+
+[中文说明与复核方法](lean/RELAY.md) · [共同清单定理](lean/GoldbachRelayRate.lean#L71) · [等价命题](lean/GoldbachRelayFinal.lean#L84) · [整数算例](lean/relay-checks.json) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 设 $L=\log N$、$\ell=\log L$。固定 $C\ge0$ 后，对充分大的 $N$，可以在给出任何替换之前选定一份至多 $N\ell^3/L^4$ 个特征的清单，其中包含所有主特征。若一组合法替换通过清单上的 $\sqrt N L^C$ 检验，就存在一组删除数至少相同的合法替换，通过全部特征的 $\sqrt N L^{C+1}$ 检验。新旧替换可以不同。进一步保留任意固定的额外误差 $\varepsilon\sqrt N$ 时，清单长度只需乘上依赖 $C,\varepsilon$ 的常数。
+
+- [带整数下界的取整](lean/GoldbachRelayRound.lean#L82)不损失最低删除数。[稀疏集合上的取样误差](lean/GoldbachRelayTail.lean#L31)把共同清单长度降到了 $o(N\ell^2/L^3)$。仍待证明的是删除数本身满足 $O_C(N\ell^2/L^3)$。
+- $N=176400$、$C=0$ 时，[15 个删除集](lean/RELAY.md)的所有补入方案至少需要 15 个非主特征才能同时排除。15 个本原特征配合三个主特征足够。其中一组替换通过 53,656 项检验中的 53,655 项，只有模 420 的一个特征超标。
+- 新增 9 份 Lean 源码、51 条定理声明，包含辅助引理。新增模块全部通过内核重放。[验证记录](lean/relay-verification.txt) · [公理报告](lean/relay-axioms.txt) · [复核脚本](lean/verify_relay.py) · [独立算例复核](lean/check_relay_tables.py)
+
+## 存档 · U4 第三十四版
 
 [中文说明与复核方法](lean/POLAR.md) · [等价定理](lean/GoldbachPolarFinal.lean#L32) · [分离证据](lean/GoldbachPolarDual.lean#L59) · [算例复算](lean/audit_polar.py) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 
