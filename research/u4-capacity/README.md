@@ -1,4 +1,14 @@
-# U4 研究 · 第三十五版
+# U4 研究 · 第三十六版
+
+[中文证明与复核方法](lean/PRISM.md) · [OpenAI 数学仓库选读](lean/OPENAI-REVIEW.md) · [共同名单定理](lean/GoldbachPrismCover.lean#L106) · [联合平方和](lean/GoldbachPrismMoment.lean#L61) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 记 $L=\log N$，$\ell=\log L$，$K$ 为删除数。本版证明，若通过全部特征检验且 $K\ge N\ell^2/L^3$，则存在一份至多 $O_C(L^4/\ell^2)$ 个例外素数的名单。对不含这些素因子、介于 $2$ 和 $\lfloor N^{1/16}\rfloor^3$ 之间的每个无平方因子模数，删除集和补入集在任意一组可逆余数类上的占比与均匀占比之差都小于 $2/L$。名单依赖于具体替换，模数之间可以共享素因子。
+
+- 利用 [openai/math 第 013 组](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/013.md)的两条有限结论，按合数的最小素因子应用加法大筛，再把[中心化分解](lean/GoldbachPrismLift.lean)换成乘法特征平方和。未使用 GRH。
+- [充分条件与剩余命题](lean/GoldbachPrismMoment.lean#L72)给出平方和足够大时的目标上界。对平方和较小的候选，仍需证明 $K\ll_C N\ell^2/L^3$。[枚举算例](lean/prism-checks.json)展示了各个素数上的分布完全均匀，合数模数上的相对偏差却达到 $1/2$ 的情况。
+- 新增 13 份 Lean 源码、80 条定理声明，含辅助引理。新增模块和 35 份上游源码构成的合并模块均通过内核重放。[验证记录](lean/prism-verification.txt) · [公理审计](lean/prism-axioms.txt) · [复核脚本](lean/verify_prism.py) · [整数复算](lean/audit_prism.py)
+
+## 存档 · U4 第三十五版
 
 [中文说明与复核方法](lean/RELAY.md) · [共同清单定理](lean/GoldbachRelayRate.lean#L71) · [等价命题](lean/GoldbachRelayFinal.lean#L84) · [整数算例](lean/relay-checks.json) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 

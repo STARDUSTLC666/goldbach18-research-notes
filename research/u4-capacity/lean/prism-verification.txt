@@ -1,0 +1,41 @@
+2027-01-02  U4 v36  L-sieve-parity-u4-beurling-capacity-obstruction
+Task status from the official CLI before and after the proof work: open.
+Frozen statement SHA-256  5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a
+Lean 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+openai/math a2bbc6fd79ca59f967fa6599169d1e688ca75185 (source toolchain 4.34.1)
+Upstream Git blob hashes checked against the pinned tree for all 35 source files.
+Source SHA-256 checked in dependency order. See prism-openai-SHA256SUMS.
+Only the local finite proof closure is used. No GRH or full Ostmann theorem.
+The original 35 files were first combined and compiled without editing proof bodies.
+The U4 source guard flagged a local notation and a named submodule field.
+For the final build the script expands the abbreviation and uses a positional
+constructor in CenteredProjection. See OPENAI-REVIEW.md and verify_prism.py.
+The original upstream inputs are unchanged. Upstream files were not built separately.
+
+Checked the v35 manifest (338 files) and regenerated the 18 cached U4 build sources
+from the 322 earlier files. The regenerated sources match those locally compiled
+for v35. Those 18 local build modules were reused. --separate was not run.
+Built PrismOAI and the 13 new U4 modules individually with
+-DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true --tstack=131072.
+The compilation resumed from completed local outputs after an interruption.
+Verified all 32 reconstructed sources against the files used in the final build.
+Kernel replay via leanchecker -v passed on the 14 added modules. See prism-kernel.txt.
+CLI local_check_proof passed on 336 inputs (335 U4 files plus PrismOAI) with
+require_theorem=False. This is a local source check only. No U4 submission.
+
+Theorem declarations checked through the single import GoldbachPrismCover
+  1810  earlier U4 statements, with the same axiom report as v35
+   142  upstream finite proof closure
+    80  new U4 statements including auxiliary lemmas
+  2032  total, using only propext, Classical.choice and Quot.sound
+No sorry, admit, axiom, native_decide or unsafe in the 13 new files or the 35 inputs.
+The final axiom report is prism-axioms.txt. Long lines are unwrapped after commas.
+
+Exact finite checks with Python 3.13, integers and fractions
+  9984 pairs of squarefree t and arbitrary positive cutoff Z up to 128
+  15 divisors greater than one of 5005. Four have relative discrepancy 1/2.
+  v35 witness hashes match. Gap 10440 exceeds tolerance 420 at q=35.
+  Q=20. 73 rows, 13 squarefree expansions and 66 cutoff pairs checked.
+The finite examples do not imply an asymptotic bound or an official solution.
+U4 remains open. See PRISM.md for the remaining estimate.
