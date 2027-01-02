@@ -1,0 +1,41 @@
+2027-01-02  U4 v39  L-sieve-parity-u4-beurling-capacity-obstruction
+The official CLI showed open before and after the work. No U4 submission.
+Frozen statement SHA-256  5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a
+Lean 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+openai/math a2bbc6fd79ca59f967fa6599169d1e688ca75185
+The v38 manifest (428 files) and 35 selected OpenAI source hashes were checked.
+The OpenAI scope stays at the two finite results and dependencies listed in OPENAI-REVIEW.md.
+
+All 93 local build inputs matched the reconstructed files. 73 earlier compiled modules
+were reused. Five earlier modules and 15 new modules were compiled under
+-DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true --tstack=131072.
+Two import redirects in the build directory are documented in verify_beacon.py.
+The local CLI source guard passed on 397 inputs with require_theorem=False.
+There were 396 U4 sources and the grouped PrismOAI. The guard does not prove U4.
+The axiom audit found only Classical.choice, Quot.sound and propext among 2305
+named theorem declarations. 2233 were already audited in v38, 13 are from the five
+reused files and 59 are new declarations including auxiliary results.
+replay_beacon.lean checked all 20 modules in dependency order starting with the
+GoldbachCensusGap environment via Lean.Kernel.Environment.replay. The tool checks
+that every theorem was absent before its module and present with the same content
+after replay. beacon-kernel.txt lists 105 theorem constants including generated ones.
+This is an incremental kernel replay on a trusted v38 base.
+
+BeaconMany.positive is independent of the external binary Goldbach mean theorem.
+BeaconDensity.progression explicitly takes the k=1 bound proved in v24 by
+RareSparse.all_exponents. The 46 community files from CGandGameEngineLearner/goldbach-proofs
+at b58251873257f04342dfe9662fd8a56c02da9ee0 were matched to rare-imports.json.
+The v24 source and its verification record were checked against rare-SHA256SUMS.
+No new build of these 46 dependencies or GoldbachRareSparse was performed.
+The progression statement in BEACON.md combines the two results.
+U4 remains open. None of these arguments eliminates all sparse exceptional subsequences.
+
+Python 3.13 and NumPy 2.4.6. audit_beacon.py reproduced the 37 edits.
+check_beacon.py verified the distances with integer bounds on roots of unity.
+For each of the before and after families it checked 2051886 nonprincipal and
+15846 principal characters. The minimum distances from the fixed v38 witnesses
+range from 3 to 27 with median 10. Exactly four character rows on N=182280
+required the finite direction bound. Eight modified sets fail only one test.
+Numerical tables are verified outside Lean. BeaconMotion.edit is the general implication.
+The original maximum cardinalities use the separate v38 certificates.

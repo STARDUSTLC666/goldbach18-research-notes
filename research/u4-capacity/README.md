@@ -1,4 +1,14 @@
-# U4 研究 · 第三十八版
+# U4 研究 · 第三十九版
+
+[小模数与无限推广](lean/BEACON.md) · [37 个构造的改动次数](lean/DISTANCES.md) · [逐项结果](lean/beacon-results.csv) · [Lean 入口](lean/GoldbachBeaconSpread.lean#L67) · [验证范围](lean/beacon-verification.txt) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**上版的同极值现象在 $420k$ 数列上只能出现在密度为零的子集内。** 固定 $C\ge0$ 和任意 $\varepsilon>0$，可选固定 $B$，使对充分大的 $X$，前 $X$ 项中除至多 $\varepsilon X$ 项外，主特征允许删除至少 $N\log\log N/(\log N)^2$ 个素数，但每组这样的合法替换都会在某个 $q\le(\log N)^B$ 的非主特征上失败。$q$ 可取无平方因子且与 $N$ 互素。失败持续到检验范围内的每个倍数模数。[本版等差数列推论](lean/GoldbachBeaconDensity.lean#L66)使用[第 24 版计数定理](lean/GoldbachRareSparse.lean#L30)取 $k=1$。另有[不依赖该定理的正比例结论](lean/GoldbachBeaconMany.lean#L57)。
+
+对上版公布的 37 组极值构造，保留最大删除数和全部主特征条件，最少调换 3 到 27 项就能使某个非主特征超标。中位数为 10 项。[具体清单](lean/beacon-switches.json) · [整数复核](lean/check_beacon.py)
+
+**一般 U4 仍开放。** 数列上密度为零的例外仍可能有无穷多个。本版没有给出从哪个具体偶数起必然发生分离。
+
+## 存档 · U4 第三十八版
 
 [37 个样本与 219 的差距](lean/CASES.md) · [一般结论与复核方法](lean/CENSUS.md) · [无限推广的后果](lean/GoldbachCensusFinal.lean#L74) · [逐项结果](lean/census-cases.csv) · [验证记录](lean/census-verification.txt) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 
