@@ -1,0 +1,55 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking SwitchCore
+'TM104.Switch.leftBack' depends on axioms: [propext, Quot.sound]
+'TM104.Switch.rightBack' depends on axioms: [propext, Quot.sound]
+'TM104.Switch.positive' depends on axioms: [propext]
+replaying SwitchCore
+checking SwitchSearch
+'TM104.Switch.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchSearch
+checking SwitchBoot
+'TM104.Switch.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchBoot
+checking SwitchMachine
+'TM104.Switch.project' depends on axioms: [propext, Quot.sound]
+replaying SwitchMachine
+checking SwitchInput
+'TM104.Switch.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM104.Switch.blankNever' depends on axioms: [propext, Quot.sound]
+replaying SwitchInput
+checking SwitchEvents
+'TM104.Switch.silent' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchEvents
+checking SwitchClock
+'TM104.Switch.synchronized' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchClock
+checking SwitchModes
+'TM104.Switch.result' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM104.Switch.switchIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM104.Switch.timeBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM104.Switch.evenCriterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchModes
+checking SwitchReadout
+'TM104.Switch.separated' depends on axioms: [propext, Quot.sound]
+'TM104.Switch.halting16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM104.Switch.periodic15' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchReadout
+checking SwitchRank
+'TM104.Switch.cardLower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM104.Switch.lowerWithHole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM104.Switch.exits' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchRank
+checking SwitchTape
+'TM104.Switch.exactYes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM104.Switch.exactNo' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchTape
+checking SwitchBlank
+'TM104.Switch.anyStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchBlank
+checking SwitchBound
+'TM104.Switch.targetIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM104.Switch.initialIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchBound
+kernel replay complete

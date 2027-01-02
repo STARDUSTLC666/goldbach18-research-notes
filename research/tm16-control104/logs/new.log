@@ -1,0 +1,53 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking MapRules
+replaying MapRules
+checking MapWalk
+'QuickMap.position' depends on axioms: [propext, Quot.sound]
+'QuickMap.abstractCase' depends on axioms: [propext, Quot.sound]
+'QuickMap.reference' depends on axioms: [propext, Quot.sound]
+replaying MapWalk
+checking MapProof
+replaying MapProof
+checking MapRank
+'QuickMap.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickMap.trapped' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MapRank
+checking MapGauge
+'QuickMap.connect' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MapGauge
+checking MapTree
+'QuickMap.forest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickMap.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MapTree
+checking MapTwin
+'QuickMap.Twin.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickMap.Twin.same' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MapTwin
+checking MapEqual
+'QuickMap.aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickMap.alerts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickMap.once' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickMap.correct' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MapEqual
+checking MapTrack
+'QuickMap.rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickMap.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickMap.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickMap.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MapTrack
+checking MapExamples
+'QuickMap.all191' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickMap.all192' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickMap.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MapExamples
+checking MapForever
+'QuickMap.never' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickMap.fixedFuture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickMap.forever' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MapForever
+checking MapSignal
+'QuickMap.sensor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickMap.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickMap.speed' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MapSignal
+kernel replay complete

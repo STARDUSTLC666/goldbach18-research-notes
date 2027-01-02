@@ -1,0 +1,29 @@
+R104. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+MotionRules, MotionReader and MotionExclude build on R101 and R103b.
+The Live variant permits an unrestricted last transition. Gate17, near
+and branch are from R103b. PatchSieve is from R102b with its import
+narrowed. Site includes the 16-state public proposition from
+https://www.goldbach.tech/api/task?lemma=L-goldbach-tm-goldbach16-blank-search
+The arithmetic cutoff 1380 is used only for the time-bound corollary.
+
+The 17-state transition table and proof are due to dukedomlyx with
+OpenAI Codex. src/TmGoldbach17BlankSearch.lean is the original source
+from the Goldbach project, commit 18907f35d5d7f9b31c3ae4941987166c03a012dc,
+blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+The source credits Teruhashisama, Google DeepMind Cryptids, skayla2007,
+and the Next17, Queue16, Ribbon14 and Cut studies by STARDUSTLC666.
+The original credits are retained.
+
+The 16-state transition table Quick16, the two-cell signal, the
+three-to-one compression observation and first-output analysis are due
+to NidoSen with OpenAI Codex. See the original discussion comment at
+https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20942415
+See also xlian206's observations on merging O into M at
+https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20946324
+The earlier R97 table is at
+https://github.com/STARDUSTLC666/goldbach18-research-notes/tree/7691dc7e02841497ff5da6d5859bf2b79b62f804/research/tm16-signal97
+
+Lean and Mathlib are separate dependencies.

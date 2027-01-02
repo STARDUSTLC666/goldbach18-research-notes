@@ -1,6 +1,22 @@
 # Goldbach 18-State Turing Machine Research Notes (`L-goldbach-tm-goldbach18-behavior-challenge`)
 ---
 
+## R104 · 任意预写纸带的 200 步精确界和两类 16 态构造
+
+**[Quick16 的 200 步精确界](research/tm16-forced104/README.md)**　只比较写入位和移动方向，允许候选机任选起始状态、起始时刻与整张初始纸带。若有停机格的至多 16 态机能连续复现 [NidoSen 的 Quick16](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20942415) 从空带出发的前 200 步，就必有 16 态，恰好用遍 31 条指令，下一次读取必撞上唯一缺项。匹配 199 步后仍能继续的表也已给出。Lean 已核对[官方网站的时间界](research/tm16-forced104/src/Site.lean)，满足该界的缺项表若在启动 k 步后接入这段动作，必有 k ≥ 489。该条件未断言 489 步足够。
+
+另有四段独立的动作串各自要求用满 32 个表项。因此把 Quick16 与 Gate17 共享的前 2800 步改成任一至多 16 态缺项表能连续执行的轨迹，至少需插入、删除或替换 4 个单步动作。每段的符号交换和镜像可以各自选择。[编辑下界](research/tm16-forced104/src/Universal.lean) 只限制执行轨迹，未给出机表改动数下界。
+
+| 研究方向 | Lean 结论 | 使用条件 |
+|---|---|---|
+| [跟踪控制状态](research/tm16-control104/README.md) | 186 步方向一致即迫使 16 态组成封闭子机。空带且固定状态名时，192 步确定恰好两张无限同步表 | 同一个参考状态每次都映到同一个候选状态，读写位可以改变 |
+| [双标记判定](research/tm16-switch104/README.md) | 16 态总能停机并给出有无分解及有解时的最优素数对，15 态用二周期读出答案 | 对每个 n ≥ 4 预写两个 1 |
+| [纸带计数与完整列表](research/tm16-ticks104/README.md) | 16 态对有序分解数 R 做 R ≤ k 检验。连续给出一组阈值可在停机带上留下全部有序分解 | 预写待查数和计数格，或一列这样的输入 |
+
+**[16 态空带任务](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach16-blank-search)仍未解决。** 上面的局部限制允许其他算法提前分叉，两类输入机也尚需自行生成查询。四个目录均附 Lean 4.36.0 源文件、检查脚本、逐模块重放记录和独立模拟。按目录合计 95 次模块重放，去重后 93 份 Lean 源码。有限测试只作交叉核验。[讨论稿](research/tm16-forced104/discussion.zh.md)
+
+---
+
 ## R103b · Quick16 加一态可真停机，16 态必须在前 200 步内分叉
 
 **[Gate17 与精确界限](research/tm17-quickgate103b/README.md)**　以 [NidoSen 的 Quick16](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20942415) 为起点，只把 P1 从 0LM 改为 0LQ，再加 Q0 停、Q1 取 1LG。新表从全零带启动，恰在首次报告反例时真停机，满足原 17 态官网 Lean 命题。若停机，从纸带可读出最小偶数反例。原 17 态题已有 dukedomlyx 与 OpenAI Codex 的验收解。

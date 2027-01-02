@@ -1,0 +1,13 @@
+verified four transition tables, common 2800 actions, partial runs of 200 and 427 steps
+t00 0 300 [(43, 3, 0)] 91 distinct-state pairs
+t01 0 300 [(43, 3, 1)] 91 distinct-state pairs
+t10 320 780 [(432, 6, 0)] 91 distinct-state pairs
+t11 320 780 [(432, 6, 1)] 91 distinct-state pairs
+t20 880 1690 [(1086, 8, 0)] 91 distinct-state pairs
+t21 880 1690 [(1086, 8, 1)] 91 distinct-state pairs
+t30 1810 2800 [(2588, 12, 0)] 91 distinct-state pairs
+t31 1810 2800 [(2588, 12, 1)] 91 distinct-state pairs
+firstA 0 200 [(43, 3, 1)] 91 distinct-state pairs
+firstB 0 200 [(43, 3, 0), (17, -5, 0)] 91 distinct-state pairs
+firstC 0 200 [(43, 3, 0), (17, -5, 1)] 91 distinct-state pairs
+three gaps and all sample masks checked. Finite regression only.

@@ -1,0 +1,36 @@
+Verified all 32 raw moves against ThreeBase.lean. Initial state I, halt E0.
+n= 4 R=1 cap=1 T=72
+n= 5 R=2 cap=2 T=222
+n= 6 R=1 cap=1 T=232
+n= 7 R=2 cap=2 T=554
+n= 8 R=2 cap=2 T=724
+n= 9 R=2 cap=2 T=1260
+n=10 R=3 cap=3 T=1746
+n=11 R=0 cap=2 T=1936
+n=12 R=2 cap=3 T=2766
+n=13 R=2 cap=2 T=4344
+n=14 R=3 cap=4 T=5542
+n=15 R=2 cap=2 T=7510
+n=16 R=4 cap=5 T=9768
+n=17 R=0 cap=2 T=9742
+n=18 R=4 cap=5 T=13646
+n=19 R=2 cap=2 T=17256
+n=20 R=4 cap=6 T=21524
+n=21 R=2 cap=2 T=25722
+n=22 R=5 cap=7 T=32626
+n=23 R=0 cap=2 T=30776
+n=24 R=6 cap=7 T=42564
+n=25 R=2 cap=2 T=47922
+n=26 R=5 cap=8 T=59150
+n=27 R=0 cap=2 T=59718
+n=28 R=4 cap=9 T=75942
+n=29 R=0 cap=2 T=72154
+n=30 R=6 cap=9 T=96512
+300 single-row runs, ordinary and compact
+43 consecutive accepted rows, then right drift
+20 mixed queues, first failed row, preserved history and untouched suffix
+ledger n=10 T=4756 rows saved=[(7, 3), (5, 5), (3, 7)]
+ledger n=11 T=1936 rows saved=[]
+ledger n=20 T=71180 rows saved=[(17, 3), (13, 7), (7, 13), (3, 17)]
+21 finite ledgers checked
+Finite regressions only

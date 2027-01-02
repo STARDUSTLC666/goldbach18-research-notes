@@ -1,0 +1,42 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking StreamCore
+'QuickStream.restart' depends on axioms: [propext, Quot.sound]
+replaying StreamCore
+checking StreamSim
+'QuickStream.compressed' depends on axioms: [propext, Quot.sound]
+replaying StreamSim
+checking StreamRows
+'QuickStream.firstLine' depends on axioms: [propext, Quot.sound]
+'QuickStream.resume' depends on axioms: [propext, Quot.sound]
+replaying StreamRows
+checking StreamWindow
+'QuickStream.windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.duration' depends on axioms: [propext, Quot.sound]
+replaying StreamWindow
+checking StreamBoot
+'QuickStream.bootTime' depends on axioms: [propext, Quot.sound]
+replaying StreamBoot
+checking StreamCost
+'QuickStream.travelCost' depends on axioms: [propext, Quot.sound]
+'QuickStream.alertCost' depends on axioms: [propext, Quot.sound]
+replaying StreamCost
+checking StreamClock
+'QuickStream.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Clock.enumerates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Clock.time' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StreamClock
+checking StreamResult
+'QuickStream.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.exactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.signals' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StreamResult
+checking StreamNoRepeat
+'QuickStream.farMark' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.noRepeat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StreamNoRepeat
+kernel replay complete

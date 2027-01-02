@@ -1,0 +1,104 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking MotionRules
+replaying MotionRules
+checking MotionReader
+replaying MotionReader
+checking MotionExclude
+replaying MotionExclude
+checking MotionTape
+replaying MotionTape
+checking MotionCase
+'Cut104.byCases' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying MotionCase
+checking Observations
+replaying Observations
+checking Reject00
+'Cut104.forbid00' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reject00
+checking Reject01
+'Cut104.forbid01' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reject01
+checking Reject10
+'Cut104.forbid10' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reject10
+checking Reject11
+'Cut104.forbid11' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reject11
+checking Reject20
+'Cut104.forbid20' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reject20
+checking Reject21
+'Cut104.forbid21' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reject21
+checking Reject30
+'Cut104.forbid30' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reject30
+checking Reject31
+'Cut104.forbid31' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Reject31
+checking Witness
+'Cut104.ok3' depends on axioms: [propext]
+replaying Witness
+checking Actions
+'Cut104.cat' depends on axioms: [propext, Quot.sound]
+'Cut104.oneEdit' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Actions
+checking Intrinsic
+'Cut104.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Intrinsic
+checking Script
+'Cut104.realPrefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Script
+checking Four
+'Cut104.fourSharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut104.arbitraryGaps' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Four
+checking Universal
+'Cut104.atLeastFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut104.allFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Universal
+checking Symmetry
+'Cut104.robust' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Symmetry
+checking LiveRules
+replaying LiveRules
+checking LiveReader
+replaying LiveReader
+checking SmallSamples
+replaying SmallSamples
+checking StopA
+'Cut104.forbidA' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StopA
+checking StopB
+'Cut104.forbidB' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StopB
+checking StopC
+'Cut104.forbidC' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StopC
+checking Next
+'Cut104.seqLast' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut104.pinsOK' does not depend on any axioms
+replaying Next
+checking Forced
+'Cut104.forced200' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut104.visits32' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Forced
+checking Capacity
+'Cut104.needs16' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut104.uniqueHole' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Capacity
+checking Boundary
+'Cut104.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Boundary
+checking PatchSieve
+'QuickStream.Patch.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying PatchSieve
+checking Site
+'Cut104.Site.publicForm' depends on axioms: [propext]
+'Cut104.Site.halts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut104.Site.after488' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Cut104.Site.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Site
+kernel replay complete
