@@ -1,0 +1,33 @@
+2027-01-02  U4 v41  L-sieve-parity-u4-beurling-capacity-obstruction
+Official CLI status open before and after the work. No U4 submission.
+Statement SHA-256  5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a
+Lean 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+openai/math a2bbc6fd79ca59f967fa6599169d1e688ca75185
+Verified the v40 manifest (500 files) and 35 selected OpenAI source digests.
+All 128 local build inputs matched reconstructed sources. We reused the 117
+compiled v40 modules and compiled the 11 new modules with -DautoImplicit=false
+-DrelaxedAutoImplicit=false -DwarningAsError=true --tstack=131072.
+432 inputs passed the CLI local guard with require_theorem=False (431 local
+U4 source modules and the grouped PrismOAI). This is not site verification.
+2454 named declarations audited, including 37 new theorems and lemmas.
+Allowed dependencies observed: Classical.choice, Quot.sound and propext.
+55 modules replayed after the v38 base with the existing kernel tool.
+The prior 44 rows match the v40 log. See gem-axioms.txt and gem-kernel.txt.
+
+Wang commit 007273247fef2a136d81eb41de5fb57f10d94e2c uses Lean 4.33.1.
+audit_gem.py --wang <checkout> --typecheck verified SHA-256 on 8 Git blobs,
+matched the 10 definitions, reconstructed the two upstream namespaces and
+checked definitional equality in Lean 4.36.0 for all real exponents.
+GemBounds.towards_one accepts the reconstructed hypothesis at 29/225.
+The upstream proof and its dependencies have NOT been rebuilt here.
+The counting and energy results retain the explicit SumEndpoint assumption.
+The detector, exact count match, energy upper bound and relation construction
+do not need the external analytic proof. See GEM-SOURCES.md for scope.
+
+257 finite comparisons of ordered prime pairs (0 through 256).
+Relation examples use the 21 even integers 40 through 80. At k = 2,3,4,
+respectively 15,17,18 terms were recovered from 6,4,3 retained elements.
+These are integer examples only. No inference of U4 exceptions.
+GEM-LISTS.md contains a separate paper argument conditional on (P).
+No general proof, disproof or submission of U4.

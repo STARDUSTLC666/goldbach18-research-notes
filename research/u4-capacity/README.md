@@ -1,4 +1,14 @@
-# U4 研究 · 第四十版
+# U4 研究 · 第四十一版
+
+[逐点判据与生成关系](lean/GEM.md) · [文献与输入核对](lean/GEM-SOURCES.md) · [预选清单的条件下界](lean/GEM-LISTS.md) · [Lean 入口](lean/GoldbachGemBounds.lean#L51) · [复核记录](lean/gem-verification.txt) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**对任意固定正数 $b$，只要充分大的偶数 $N$ 有至少 $bN/\log^2N$ 个有序素数表示，就能在每张通过主检验的合法表上找到一个超标的非主特征。** 对任意固定 $\varepsilon>0$ 和充分大的 $N$，可取模数 $\le N^\varepsilon$，误差 $>N^{1-\varepsilon}$。
+
+**采用 Yafu Wang 的少表示数定理后**，在 $[X,2X]$ 内，可能漏过检验的偶数至多有 $X^{29/225}$ 乘一个固定对数幂那么多个。任意一批候选都能从较小的子集用短整数关系生成。上游命题在本地仍是显式前提，10 个定义已逐项匹配。11 个新模块通过本地 Lean 编译和内核重放。
+
+U4 仍开放。稀疏性和加法关系都允许孤立例外。
+
+## 存档 · U4 第四十版
 
 [一般极值公式和证明](lean/ANCHOR.md) · [37 组最优表的交集](lean/INTERSECTIONS.md) · [逐项数据](lean/anchor-results.csv) · [精确平衡](lean/GoldbachAnchorBalance.lean#L91) · [核验范围](lean/anchor-verification.txt) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 

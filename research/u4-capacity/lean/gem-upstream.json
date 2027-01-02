@@ -1,0 +1,27 @@
+{
+  "repository": "https://github.com/wangyafu/goldbach-endpoint-29-225",
+  "commit": "007273247fef2a136d81eb41de5fb57f10d94e2c",
+  "source_sha256": {
+    "GoldbachT12/Core.lean": "3d33ec0385b9cdc4f5ad925db899c50e0a0eb99af5597eaa3554e66ebdb39a7c",
+    "GoldbachT12/Endpoint/Targets.lean": "b3eda40035eaed5c13503645c8814823a7ea7c0bd489e71a0e27a64ab99a53ae",
+    "GoldbachT12/Endpoint/GrowthParameters.lean": "162b71dea2a3d7505c230b6f07a39b58e911b0d2966b81e145055646fd0174f3",
+    "GoldbachT12/L17_L23_EndpointMain.lean": "aa91b858f99becec4ee11aa7b349dd826148d1bcb7e793825e05799cc8736d0d",
+    "GoldbachT12/B1/SumEndpointModel.lean": "a84c15fc93943ec9e2bbc8e390db3b0077bc6e48cb11acd72325910d74a3f190",
+    "b1/GoldbachB1/B1_Endpoint29_225.lean": "279fe8ad10da065afa533666c57e557eb397fb4fcbbdde090fcc43f93738e007",
+    "lean-toolchain": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71",
+    "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+  },
+  "definitions": [
+    "logScale",
+    "additiveEnergy",
+    "goldbachRepresentations",
+    "natEmbedding",
+    "fewSums",
+    "classicalExceptions",
+    "sumQuarter",
+    "growthWindow",
+    "energyLower",
+    "SumEndpoint"
+  ],
+  "scope": "Interface only. No analytic proof or compiled object imported."
+}
