@@ -1,4 +1,15 @@
-# U4 研究 · 第三十二版
+# U4 研究 · 第三十三版
+
+[中文说明与复核方法](lean/QUOTA.md) · [两条上界合用](lean/GoldbachQuotaFinal.lean#L15) · [表数差值极限](lean/GoldbachQuotaFinal.lean#L56) · [接入平方差证明](lean/QuotaOpenAI.lean) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**U4 仍开放。** 本版精确计算了两条逐行上界之差，并降低了上一版反复筛选产生的误差。记 $L=\log N$、$\ell=\log L$、$W=N^{3/4}\ell^2/L^3$。
+
+- 调整逐行计数的素数分界点，并排除列素数小于行素数的位置。相对于[原分界点下的有限和](lean/GoldbachQuotaWindow.lean#L15)，候选格数上界减少 $(4\log 2+o(1))N/L^2$，换算成整表上界减少 $(32(2C+15)\log 2+o(1))W/\ell$。两个极限都只描述上界公式的差值。
+- 按被删素数的余类计数给候选格分配权重，再同时利用每行的数量限制和互补两数不能同时入选的约束。[直接上界](lean/GoldbachQuotaDirect.lean#L40)不需要枚举整张平移表。[结合 OpenAI 平方差定理的版本](lean/GoldbachQuotaResult.lean#L15)将同一筛选过程的误差项从 $15MN\ell/L^3$ 降到 $(1+14/\ell^2)MN\ell/L^3$，其中 $M$ 为模数对的权重总和。
+- [剩余任务](lean/GoldbachQuotaDirect.lean#L55)是对所有允许的替换控制剩余权重。统一表数界仍差 $L/\ell$ 这一因子，大模数平方和中间区间上界也还未证明。
+- 新增 22 个主链模块、78 条定理声明和一个外部证明连接文件。新增文件全部通过 Lean 内核重放。[复核脚本](lean/verify_quota_openai.py) · [检查记录](lean/quota-verification.txt) · [公理报告](lean/quota-axioms.txt) · [有限复算](lean/quota-checks.json)
+
+## 存档 · U4 第三十二版
 
 [中文说明与复核方法](lean/SHIFT.md) · [反复筛选的表数界](lean/GoldbachShiftBound.lean#L15) · [Lean 证明入口](lean/ShiftOpenAI.lean#L18) · [OpenAI 平方差定理](https://github.com/openai/math/blob/a2bbc6fd79ca59f967fa6599169d1e688ca75185/lean/docs/182.md) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 

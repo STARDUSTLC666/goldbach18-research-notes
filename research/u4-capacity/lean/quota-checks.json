@@ -1,0 +1,178 @@
+{
+  "prime_bounds_C0": [
+    {
+      "N": 10000,
+      "old": 1662,
+      "revised": 1433,
+      "triangle": 136,
+      "stripe_net": 93,
+      "difference_over_J": "1.94261547"
+    },
+    {
+      "N": 1000000,
+      "old": 83230,
+      "revised": 71512,
+      "triangle": 8911,
+      "stripe_net": 2807,
+      "difference_over_J": "2.23659511"
+    },
+    {
+      "N": 100000000,
+      "old": 4920713,
+      "revised": 4205832,
+      "triangle": 549676,
+      "stripe_net": 165205,
+      "difference_over_J": "2.42574478"
+    },
+    {
+      "N": 10000000000,
+      "old": 322704750,
+      "revised": 276123933,
+      "triangle": 36214305,
+      "stripe_net": 10366512,
+      "difference_over_J": "2.46966746"
+    },
+    {
+      "N": 1000000000000,
+      "old": 22877435351,
+      "revised": 19593482821,
+      "triangle": 2544305445,
+      "stripe_net": 739647085,
+      "difference_over_J": "2.50721017"
+    }
+  ],
+  "reciprocal": {
+    "cases": 49419,
+    "equalities": 19
+  },
+  "scores": [
+    {
+      "N": 50,
+      "rows": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "cap": 1,
+      "test": "constant",
+      "candidates": 17,
+      "admissible": 220,
+      "total": "17",
+      "exact_maximum": "4",
+      "best_of_eight": "4"
+    },
+    {
+      "N": 50,
+      "rows": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "cap": 1,
+      "test": "residue",
+      "candidates": 17,
+      "admissible": 220,
+      "total": "59293/11760",
+      "exact_maximum": "563/336",
+      "best_of_eight": "8241/3920"
+    },
+    {
+      "N": 50,
+      "rows": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "cap": 2,
+      "test": "constant",
+      "candidates": 17,
+      "admissible": 2430,
+      "total": "17",
+      "exact_maximum": "6",
+      "best_of_eight": "7"
+    },
+    {
+      "N": 50,
+      "rows": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "cap": 2,
+      "test": "residue",
+      "candidates": 17,
+      "admissible": 2430,
+      "total": "59293/11760",
+      "exact_maximum": "30691/11760",
+      "best_of_eight": "15591/3920"
+    },
+    {
+      "N": 60,
+      "rows": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "cap": 1,
+      "test": "constant",
+      "candidates": 21,
+      "admissible": 704,
+      "total": "21",
+      "exact_maximum": "4",
+      "best_of_eight": "4"
+    },
+    {
+      "N": 60,
+      "rows": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "cap": 1,
+      "test": "residue",
+      "candidates": 21,
+      "admissible": 704,
+      "total": "873097/94080",
+      "exact_maximum": "212069/94080",
+      "best_of_eight": "81409/31360"
+    },
+    {
+      "N": 60,
+      "rows": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "cap": 2,
+      "test": "constant",
+      "candidates": 21,
+      "admissible": 17172,
+      "total": "21",
+      "exact_maximum": "7",
+      "best_of_eight": "7"
+    },
+    {
+      "N": 60,
+      "rows": [
+        2,
+        3,
+        5,
+        7
+      ],
+      "cap": 2,
+      "test": "residue",
+      "candidates": 21,
+      "admissible": 17172,
+      "total": "873097/94080",
+      "exact_maximum": "3365/896",
+      "best_of_eight": "140209/31360"
+    }
+  ]
+}
