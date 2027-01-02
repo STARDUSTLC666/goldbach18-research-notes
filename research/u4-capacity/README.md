@@ -1,4 +1,14 @@
-# U4 研究 · 第三十九版
+# U4 研究 · 第四十版
+
+[一般极值公式和证明](lean/ANCHOR.md) · [37 组最优表的交集](lean/INTERSECTIONS.md) · [逐项数据](lean/anchor-results.csv) · [精确平衡](lean/GoldbachAnchorBalance.lean#L91) · [核验范围](lean/anchor-verification.txt) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**对于每个充分大且存在全特征可行替换的偶数，主特征极值可以精确拆分。** 固定 $C\ge0$，记 $M$ 为主特征最大删除数。只用 $N,C$ 就能列出一个合数集 $W$。每组主特征可行替换都满足 $|D|+|W\setminus A|\le M$，且 $M-|W|\le50N/(\log N)^2$。每漏掉一个必补数，距离极值至少再差一项。达到极值时，每个 $p\le32(\log N)^{C+1}$ 的素数都必须删去，补入表里恰好有一个它的倍数。
+
+**37 个固定样本的全部必选项已精确确定。** 例如 $N=176400,C=0$，每张最优表都必须补入 7,083 个指定合数，删除 3,481 个指定素数。其余基准项都有单独的全特征最优替代方案。37 组合计核验 441,292 条替代记录。
+
+一般 U4 仍开放。上述一般公式仍保留一个较小的优化问题，也没有排除稀疏的无穷反例子列。
+
+## 存档 · U4 第三十九版
 
 [小模数与无限推广](lean/BEACON.md) · [37 个构造的改动次数](lean/DISTANCES.md) · [逐项结果](lean/beacon-results.csv) · [Lean 入口](lean/GoldbachBeaconSpread.lean#L67) · [验证范围](lean/beacon-verification.txt) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 

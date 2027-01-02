@@ -1,0 +1,35 @@
+2027-01-02  U4 v40  L-sieve-parity-u4-beurling-capacity-obstruction
+Official CLI status open before and after the work. No U4 submission.
+Statement SHA-256  5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a
+Lean 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+openai/math a2bbc6fd79ca59f967fa6599169d1e688ca75185
+Verified the v39 manifest (465 files) and the digests of 35 selected OpenAI inputs.
+The scope of these upstream imports is recorded in OPENAI-REVIEW.md.
+The present results need neither the external binary Goldbach mean theorem nor GRH.
+
+All 117 local build inputs matched the reconstructed sources. 93 compiled modules
+from v39 were reused. The 24 new modules were compiled under
+-DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true --tstack=131072.
+The CLI local source guard passed on 421 inputs with require_theorem=False.
+There are 420 U4 proof sources and the grouped PrismOAI. The guard is local only.
+The theorem audit covered 2417 named declarations. 2305 came from v39 and 112
+are new, including auxiliary results. The audit used only Classical.choice,
+Quot.sound and propext. See anchor-axioms.txt.
+Lean.Kernel.Environment.replay via replay_beacon.lean passed for all 44 modules
+following the v38 base. The tool checked theorem names and exact content after
+replay. anchor-kernel.txt counts 297 theorem constants, including generated ones.
+
+The formula for the maximum is a decomposition. A residual optimization remains.
+The full-to-principal statements assume a full feasible swap at that same N.
+The pointwise conclusions hold for sufficiently large N without an explicit start.
+The same-maximum criterion has not been established infinitely often. U4 remains open.
+
+For each of the 37 fixed v38 targets, both intersections are exact for principal
+and full optimal swaps. Checked 441292 individual alternatives, 66997 of which
+touch both sides. An alternative is relative to the original witness.
+The nonprincipal margin uses the v39 integer Fourier bounds recomputed with
+Python 3.13 and NumPy 2.4.6. A single exchange on each side costs at most four.
+The principal checks use exact changes of nonunit counts at every modulus.
+Lean proves the finite weighted implications. Numerical tables, including the
+extra deductions at modulus 47, are verified by programs outside the kernel.
