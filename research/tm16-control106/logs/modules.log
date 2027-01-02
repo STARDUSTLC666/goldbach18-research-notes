@@ -1,0 +1,125 @@
+Lean 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+11 unchanged dependencies from R105. Source bytes and earlier replay logs checked.
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking SwitchCore
+'TM104.Switch.leftBack' depends on axioms: [propext, Quot.sound]
+'TM104.Switch.rightBack' depends on axioms: [propext, Quot.sound]
+'TM104.Switch.positive' depends on axioms: [propext]
+replaying SwitchCore
+checking SwitchSearch
+'TM104.Switch.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchSearch
+checking SwitchBoot
+'TM104.Switch.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchBoot
+checking SwitchMachine
+'TM104.Switch.project' depends on axioms: [propext, Quot.sound]
+replaying SwitchMachine
+checking SwitchInput
+'TM104.Switch.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM104.Switch.blankNever' depends on axioms: [propext, Quot.sound]
+replaying SwitchInput
+checking SwitchEvents
+'TM104.Switch.silent' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchEvents
+checking SwitchClock
+'TM104.Switch.synchronized' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchClock
+checking InferRules
+replaying InferRules
+checking Run105
+'Infer105.stopsMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Run105
+checking Rows105
+'Infer105.Rows.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Rows105
+24 new R106 modules. Strict local build and individual kernel replay.
+checking Schedule106
+replaying Schedule106
+checking Links106
+replaying Links106
+checking Direction106
+'R106.directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Direction106
+checking Control106
+'R106.Control.fits' depends on axioms: [propext, Quot.sound]
+replaying Control106
+checking Fresh106
+replaying Fresh106
+checking Sweep106
+'R106.sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Sweep106
+checking Colors106
+'R106.palette' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.output' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Colors106
+checking Decode106
+'R106.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Decode106
+checking Player106
+'R106.plays' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Player106
+checking Sharp106
+'R106.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Sharp106
+checking Map106
+'R106.recover' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Map106
+checking Examples106
+'R106.unique' depends on axioms: [propext]
+'R106.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Examples106
+checking Twin106
+'Pair106.Twin.lock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair106.both' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Twin106
+checking Frame106
+'Pair106.forever' depends on axioms: [propext, Quot.sound]
+replaying Frame106
+checking Blank106
+'Pair106.blank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair106.immediate' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Blank106
+checking Rows106
+'Pair106.terminal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair106.oneRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair106.blankTwin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair106.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Rows106
+checking Gap106
+replaying Gap106
+checking Distance106
+'R106.Gap.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Distance106
+checking Jump106
+'R106.Flow.instruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Jump106
+checking Rank106
+'R106.Flow.rewind' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Rank106
+checking Limit106
+'R106.Flow.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Limit106
+checking Peak106
+'R106.Flow.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Peak106
+checking Site106
+'R106.Flow.sharpBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Flow.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Flow.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Site106
+checking Frozen106
+'R106.Flow.interfaceCheck' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Flow.sharpBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Flow.restricted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.Gap.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.classify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'R106.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Pair106.oneRow' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Frozen106
+kernel replay complete

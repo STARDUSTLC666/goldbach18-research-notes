@@ -1,6 +1,18 @@
 # Goldbach 18-State Turing Machine Research Notes (`L-goldbach-tm-goldbach18-behavior-challenge`)
 ---
 
+## R106 · 只保留状态串，空带真停机至多 15 步
+
+[定理、达界机与复核方法](research/tm16-control106/README.md)　Pair16 在 {7,9} 上留下 1,434 个控制状态。只要求 16 态表在某条纸带上复现这串状态并在末尾真停机，读写和方向都能变，甚至允许初始带上有无限多个 1。**同一张表换到全零带，从任意状态出发，若停机则至多 15 步。** 有具体表恰走 15 步。官网时间界会要求 34 以内出现反例，已在 Lean 中排除。
+
+复现时少于 456 个标记，只剩 8 张表，换到空带后只能立即停或永不停。恰用 456 个标记已有不同运动路线。固定原来的 {7,9} 则恰有两张表，对每个 n ≥ 4 的双标记输入都能在同一步给出相同的单行答案。
+
+另证 Quick16、R97、O→N 各自到 R105 九张表集合的最小距离都是 **4 格**，允许任意状态重命名。[改表距离](research/tm16-control106/src/Distance106.lean) · [15 步精确界](research/tm16-control106/src/Site106.lean) · [逐模块记录](research/tm16-control106/logs/modules.log)
+
+[官网 16 态题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach16-blank-search)仍未解决。以上空带限制只适用于保留这串状态及末尾停机事实的机器。
+
+---
+
 ## R105 · 五段试除记录恰好锁定九张 16 态表
 
 [单行试验与空带启动的精确界](research/tm16-infer105/README.md)　Pair16 对输入 11 执行 1,433 步后停机。仅保留五段里的 220 个读写和移动动作及最后一次缺项，不指定状态名。Lean 证明，能复现这些记录的 16 态表在重命名后恰好有 9 张，只在 D0、M0 两处有自由度。它们对任意 n≥4 的双标记输入都能给出单行结果。

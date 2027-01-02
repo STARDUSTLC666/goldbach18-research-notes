@@ -1,0 +1,9 @@
+7 generated Lean files identical
+Reference: 1433 moves, N0 halt, all 32 slots, head interval [-4,10]
+Eight models with reflected/complemented input. 128 blank starts: {'ray': 110, 'cycle': 14, 'halt0': 4}
+Sweep: 456 initial ones, net shift 1353, identical state word and true halt
+Sweep: 817 initial ones, net shift 1423, identical state word and true halt
+Sharp blank stop: ACMGHIBKDOPEJOPN t=15
+41 paired row runs with equal controls and directions; exit times {4: 20, 11: 1433, 62: 161432, 98: 3406842}
+Distance witnesses: swap A and N, rewrite A0 A1 C0 P1 for every P1=0Lk with k!=A
+Simulation complete. Universal exclusions require the Lean proofs.

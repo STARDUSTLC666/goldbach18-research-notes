@@ -1,0 +1,69 @@
+R106. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The 24 modules ending in 106 are new in this directory. Player106 and
+Frame106 adapt the integer-tape bridge. Twin106 adapts the temporary
+field invariant of R104 MapTwin. The Python checker and simulation use
+parts of R105. The first eleven entries of order.txt are unchanged R105
+sources from 35f3ed0e1ec8391541538c6163f4bc3ba9396360. Historical notices
+below refer to their respective source projects.
+
+Frozen106 uses the statement of the Goldbach task with one explicit
+additional hypothesis. No site proof or acceptance is claimed.
+https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach16-blank-search
+
+The edit-distance comparison was prompted by the numerical replication
+and question by xlian206. The local searches are due to CannonWWW.
+The left-probe construction is due to Baymax-ray. Links in README.md.
+The Quick16 source and credits follow.
+
+The 16-state transition table Quick16, the two-cell signal, the
+three-to-one compression observation and first-output analysis are due
+to NidoSen with OpenAI Codex. See the original discussion comment at
+https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20942415
+See also xlian206's observations on merging O into M at
+https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20946324
+The earlier R97 table is at
+https://github.com/STARDUSTLC666/goldbach18-research-notes/tree/7691dc7e02841497ff5da6d5859bf2b79b62f804/research/tm16-signal97
+
+R105. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The table in table0.txt and the two-mark input convention come from
+R101 Pair16. The numbering in the machine files follows R101. The
+Switch modules through SwitchClock retain the R104 proof-level numbering.
+InferRules, InferReader, InferCluster, StagedReader and certify.py adapt
+the motion inference methods of R104 to allow gaps, a missing instruction
+and reconstruction of entire tables. The 17-state upper bound uses the
+accepted table unmodified, with the row test started in its state 13.
+Research history at https://github.com/STARDUSTLC666/goldbach18-research-notes
+Parent revision b4a18880ffbcc847ba58bcaa4ef06d77a5c06be6.
+
+The original R104 Switch notice follows.
+R104. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The modules SwitchCore, SwitchSearch and SwitchBoot adapt R101 Pair16,
+PairDescent and PairInput. Two proof-level exits are redirected independently.
+SwitchMachine adapts the integer-tape simulation from the original 17-state
+proof. SwitchInput adapts the two-marker interface from R101. The new
+machines use B and M to cycle and may share a single missing instruction.
+The notice for R101 follows.
+
+R101. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The 17-state transition table and proof are due to dukedomlyx with
+OpenAI Codex. src/TmGoldbach17BlankSearch.lean is the original source
+from the Goldbach project, commit 18907f35d5d7f9b31c3ae4941987166c03a012dc,
+blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+The source credits Teruhashisama, Google DeepMind Cryptids, skayla2007,
+and the Next17, Queue16, Ribbon14 and Cut studies by STARDUSTLC666.
+The original credits are retained. The new table removes C, redirects
+B0 through M, and sends D0 to N. Pair16 and PairDescent modify
+the original divider and row proof. PairWeb adapts the tape encoding
+from the original proof and our R100 code. The D0=0RN variant was
+previously tested for its two local interfaces in our R97 Merge16.
+Here it is used to check a supplied row, not the blank search.
+Lean and Mathlib are separate dependencies.
