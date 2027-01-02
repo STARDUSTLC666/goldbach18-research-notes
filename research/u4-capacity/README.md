@@ -1,4 +1,12 @@
-# U4 研究 · 第三十七版
+# U4 研究 · 第三十八版
+
+[37 个样本与 219 的差距](lean/CASES.md) · [一般结论与复核方法](lean/CENSUS.md) · [无限推广的后果](lean/GoldbachCensusFinal.lean#L74) · [逐项结果](lean/census-cases.csv) · [验证记录](lean/census-verification.txt) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**在 $C=0$、$N=420k$、$420\le k\le456$ 的全部 37 个样本上，全特征与仅用主特征的最大删除数相同。** 两套程序用整数算法复核了上界和达到上界的集合，覆盖 2,067,732 项特征检验。最后两项 $191100,191520$ 的普通相加上界即使取到最优，仍各高出 219。给模数 $323,391,437$ 各取一半权重，就得到可达的精确值 11,592 和 11,630。
+
+**一般 U4 仍开放。** 对固定 $C\ge0$，若无穷多个偶数都有全特征可行替换达到主特征最大值，则 U4 为假。Lean 已验证这个条件推论。37 个有限样本没有证明该前提。具体整数表由 [重建程序](lean/audit_census.py)和[独立复算程序](lean/check_census.py)在 Lean 内核之外验证。
+
+## 存档 · U4 第三十七版
 
 [固定样本的精确极值](lean/MAXIMUM.md) · [一般结论与复核方法](lean/ECHO.md) · [等价定理](lean/GoldbachEchoFinal.lean#L27) · [整数证书复算](lean/check_echo.py) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 

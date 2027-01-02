@@ -1,0 +1,32 @@
+2027-01-02  U4 v38  L-sieve-parity-u4-beurling-capacity-obstruction
+The official CLI returned open before and after the proof work. No U4 submission.
+Frozen statement SHA-256  5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a
+Lean 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+openai/math a2bbc6fd79ca59f967fa6599169d1e688ca75185
+Upstream scope remains the two finite results and their dependencies from v36.
+No GRH assumption. The complete upstream project was outside this check.
+
+The v37 checksum list (393 files) and 35 upstream source digests were checked.
+All 73 reconstructed build sources matched their on-disk compilation inputs.
+51 earlier compiled modules were reused. See echo-verification.txt for their scope.
+22 new files were compiled individually under
+-DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true --tstack=131072.
+Kernel replay via leanchecker -v passed for all 22 new modules.
+CLI local_check_proof passed on 377 source inputs with require_theorem=False.
+These are the 376 U4 files and the grouped PrismOAI. This is a local source check.
+The axiom audit covered all 2233 theorem declarations, including 142 upstream.
+The 103 new declarations and the previous 2130 use only standard axioms
+from the set {Classical.choice, Quot.sound, propext}. See census-axioms.txt.
+
+CensusFinal.infinite establishes a conditional implication at fixed nonnegative C.
+Infinitely many instances of sameMax have not been proved. U4 remains open.
+For C=0, N=420k and each k from 420 through 456, the full and principal
+character maxima coincide. The concrete numbers and integer inequalities
+were verified by audit_census.py and check_census.py outside the Lean kernel.
+There are 37 witnesses, 15846 modulus rows and 2067732 character tests.
+The previous N=176400 witness is preserved. See CASES.md for certificate details.
+At N=191100 and N=191520 the ordinary unweighted bound B(Q) has minimum
+11811 and 11849 respectively. A weighted bound and matching witnesses give
+11592 and 11630 respectively. The gap is exactly 219 for each of these two N.
+This comparison concerns the specific formula B(Q) defined in CENSUS.md.
