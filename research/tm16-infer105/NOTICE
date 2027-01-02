@@ -1,0 +1,41 @@
+R105. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The table in table0.txt and the two-mark input convention come from
+R101 Pair16. The numbering in the machine files follows R101. The
+Switch modules through SwitchClock retain the R104 proof-level numbering.
+InferRules, InferReader, InferCluster, StagedReader and certify.py adapt
+the motion inference methods of R104 to allow gaps, a missing instruction
+and reconstruction of entire tables. The 17-state upper bound uses the
+accepted table unmodified, with the row test started in its state 13.
+Research history at https://github.com/STARDUSTLC666/goldbach18-research-notes
+Parent revision b4a18880ffbcc847ba58bcaa4ef06d77a5c06be6.
+
+The original R104 Switch notice follows.
+R104. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The modules SwitchCore, SwitchSearch and SwitchBoot adapt R101 Pair16,
+PairDescent and PairInput. Two proof-level exits are redirected independently.
+SwitchMachine adapts the integer-tape simulation from the original 17-state
+proof. SwitchInput adapts the two-marker interface from R101. The new
+machines use B and M to cycle and may share a single missing instruction.
+The notice for R101 follows.
+
+R101. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The 17-state transition table and proof are due to dukedomlyx with
+OpenAI Codex. src/TmGoldbach17BlankSearch.lean is the original source
+from the Goldbach project, commit 18907f35d5d7f9b31c3ae4941987166c03a012dc,
+blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+The source credits Teruhashisama, Google DeepMind Cryptids, skayla2007,
+and the Next17, Queue16, Ribbon14 and Cut studies by STARDUSTLC666.
+The original credits are retained. The new table removes C, redirects
+B0 through M, and sends D0 to N. Pair16 and PairDescent modify
+the original divider and row proof. PairWeb adapts the tape encoding
+from the original proof and our R100 code. The D0=0RN variant was
+previously tested for its two local interfaces in our R97 Merge16.
+Here it is used to check a supplied row, not the blank search.
+Lean and Mathlib are separate dependencies.

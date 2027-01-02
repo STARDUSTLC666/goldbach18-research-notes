@@ -1,0 +1,78 @@
+Lean 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+checking SwitchCore
+'TM104.Switch.leftBack' depends on axioms: [propext, Quot.sound]
+'TM104.Switch.rightBack' depends on axioms: [propext, Quot.sound]
+'TM104.Switch.positive' depends on axioms: [propext]
+replaying SwitchCore
+checking SwitchSearch
+'TM104.Switch.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchSearch
+checking SwitchBoot
+'TM104.Switch.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchBoot
+checking SwitchMachine
+'TM104.Switch.project' depends on axioms: [propext, Quot.sound]
+replaying SwitchMachine
+checking SwitchInput
+'TM104.Switch.geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TM104.Switch.blankNever' depends on axioms: [propext, Quot.sound]
+replaying SwitchInput
+checking SwitchEvents
+'TM104.Switch.silent' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchEvents
+checking SwitchClock
+'TM104.Switch.synchronized' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying SwitchClock
+checking InferRules
+replaying InferRules
+checking Sample11
+replaying Sample11
+checking InferReader
+replaying InferReader
+checking InferCluster
+replaying InferCluster
+checking StagedReader
+replaying StagedReader
+checking Total
+'Infer105.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Total
+checking Rigid105
+'Infer105.rigid' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Rigid105
+checking Run105
+'Infer105.stopsMap' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Run105
+checking Blank105
+'Infer105.blankCap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infer105.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Blank105
+checking NoSeed
+'Infer105.neverSeeds' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying NoSeed
+checking Trace105
+'Infer105.examples' depends on axioms: [propext]
+'Infer105.records' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Trace105
+checking Rows105
+'Infer105.Rows.uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Rows105
+checking Fates
+'Infer105.Rows.rowHalt' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Fates
+checking Compare17
+'Infer105.General.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infer105.General.preserve' depends on axioms: [propext, Quot.sound]
+replaying Compare17
+checking Exact105
+'Infer105.precisely' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infer105.minObservation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infer105.minBoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infer105.noTwoMarks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infer105.noSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Infer105.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Exact105
+kernel replay complete

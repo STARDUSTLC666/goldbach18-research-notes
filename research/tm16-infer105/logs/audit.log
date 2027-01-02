@@ -1,0 +1,11 @@
+D0=0RA M0=0RA success=drift blank_halts={'N': 0}
+D0=0RA M0=0RC success=drift blank_halts={'N': 0}
+D0=0RA M0=0RN success=drift blank_halts={'C': 2, 'M': 1, 'N': 0}
+D0=0RC M0=0RA success=drift blank_halts={'N': 0}
+D0=0RC M0=0RC success=cycle blank_halts={'N': 0}
+D0=0RC M0=0RN success=delay2 blank_halts={'C': 2, 'D': 3, 'M': 1, 'N': 0}
+D0=0RN M0=0RA success=stop blank_halts={'D': 1, 'N': 0}
+D0=0RN M0=0RC success=stop blank_halts={'D': 1, 'N': 0}
+D0=0RN M0=0RN success=stop blank_halts={'C': 2, 'D': 1, 'M': 1, 'N': 0}
+279 prewritten runs, 144 blank starts. 220 ordinary observations plus one missing command.
+Shared exit times {4: 20, 10: 534, 11: 1433, 62: 161432, 98: 3406842}

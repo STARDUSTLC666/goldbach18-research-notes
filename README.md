@@ -1,6 +1,16 @@
 # Goldbach 18-State Turing Machine Research Notes (`L-goldbach-tm-goldbach18-behavior-challenge`)
 ---
 
+## R105 · 五段试除记录恰好锁定九张 16 态表
+
+[单行试验与空带启动的精确界](research/tm16-infer105/README.md)　Pair16 对输入 11 执行 1,433 步后停机。仅保留五段里的 220 个读写和移动动作及最后一次缺项，不指定状态名。Lean 证明，能复现这些记录的 16 态表在重命名后恰好有 9 张，只在 D0、M0 两处有自由度。它们对任意 n≥4 的双标记输入都能给出单行结果。
+
+**这九张表从任何空带初态出发，只要读头处或右侧有一个 1，整条带就只有这一个 1。** 若真停机，最多走 3 步，这个上界可达。保留五段记录的同时，还要从空带生成读头左右各有一个 1 的数对，恰需 17 态。上界使用 dukedomlyx 与 OpenAI Codex 已验收的机器。
+
+[官网 16 态题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach16-blank-search)未要求这些记录，仍未解决。[精确下界](research/tm16-infer105/src/Exact105.lean) · [空带不变量](research/tm16-infer105/src/NoSeed.lean) · [17 态对照](research/tm16-infer105/src/Compare17.lean) · [23 个模块的重放记录](research/tm16-infer105/logs/modules.log)
+
+---
+
 ## R104 · 任意预写纸带的 200 步精确界和两类 16 态构造
 
 **[Quick16 的 200 步精确界](research/tm16-forced104/README.md)**　只比较写入位和移动方向，允许候选机任选起始状态、起始时刻与整张初始纸带。若有停机格的至多 16 态机能连续复现 [NidoSen 的 Quick16](https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20942415) 从空带出发的前 200 步，就必有 16 态，恰好用遍 31 条指令，下一次读取必撞上唯一缺项。匹配 199 步后仍能继续的表也已给出。Lean 已核对[官方网站的时间界](research/tm16-forced104/src/Site.lean)，满足该界的缺项表若在启动 k 步后接入这段动作，必有 k ≥ 489。该条件未断言 489 步足够。
