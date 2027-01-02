@@ -1,0 +1,10 @@
+9 pairwise distinct rooted transition graphs, 3 column probes
+Move 231: reference 0L, ninth table 1R
+Tables 0..7 agree on 400000 blank actions, all 9 tables used all 32 slots by 231 queries
+Synthetic reports, even n=8..64: 29 cases. (n, reference, six variants) (8, 241, 239) (64, 48121, 48119)
+All simulated recoveries save exactly two steps. No claim that a blank report occurs.
+Probe signatures by model 0..7: 10000 10010 10110 10110 11110 01000 10111 10111
+Probe signatures by model 0..7: 10000 10010 10110 10110 11110 01110 10111 10111
+First possible difference between 0 and 1 with {} at move 30 branches 4289
+First possible difference between 0 and 1 with {0: 0, -1: 1} at move 32 branches 1727
+Classifier: 9 originals, 27 renamed tables and an immediate halt passed.

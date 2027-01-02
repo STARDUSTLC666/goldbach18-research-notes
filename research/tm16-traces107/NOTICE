@@ -1,0 +1,38 @@
+R107. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+Based on parent c22e0656c8820db796f20cebdfe9f1972b9d6ca7.
+
+The 16 modules named *107 develop the transition inference,
+split states, simulation and clock results. Rules107, Cluster107,
+Reader107, certify.py, shard.py and check.py adapt our R105
+partial trace certificate checker to a blank run with no state labels.
+The local tape bridge follows the original 17-state formalization.
+The nine entries before Rules107 in order.txt are the original
+R102 dependencies through StreamResult. The source credits follow.
+
+R102. Research by STARDUSTLC666 with OpenAI Codex.
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+The 17-state transition table and proof are due to dukedomlyx with
+OpenAI Codex. src/TmGoldbach17BlankSearch.lean is the original source
+from the Goldbach project, commit 18907f35d5d7f9b31c3ae4941987166c03a012dc,
+blob b7a5fad5d074f55ffd3ce660bde947035b75b5b6.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/blob/18907f35d5d7f9b31c3ae4941987166c03a012dc/lean/Conjectures/Goldbach/TmGoldbach17BlankSearch.lean
+The source credits Teruhashisama, Google DeepMind Cryptids, skayla2007,
+and the Next17, Queue16, Ribbon14 and Cut studies by STARDUSTLC666.
+The original credits are retained.
+
+The 16-state transition table Quick16, the two-cell signal, the
+three-to-one compression observation and first-output analysis are due
+to NidoSen with OpenAI Codex. See the original discussion comment at
+https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20942415
+See also xlian206's observations on merging O into M at
+https://github.com/CGandGameEngineLearner/goldbach-proofs/discussions/15484#discussioncomment-20946324
+The earlier R97 table is at
+https://github.com/STARDUSTLC666/goldbach18-research-notes/tree/7691dc7e02841497ff5da6d5859bf2b79b62f804/research/tm16-signal97
+
+The Stream*.lean files develop a separate proof. They use the 17-state
+source above and build on our row-clock and decoding work. The new results
+include the post-signal restart, a full chronological enumeration theorem,
+a lower bound on each signal time and unconditional nonrepetition.
+Lean and Mathlib are separate dependencies.

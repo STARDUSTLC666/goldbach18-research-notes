@@ -1,6 +1,16 @@
 # Goldbach 18-State Turing Machine Research Notes (`L-goldbach-tm-goldbach18-behavior-challenge`)
 ---
 
+## R107 · Quick16 的 231 步分类与反例时差
+
+只记录空带的写入位和移动方向，允许候选机随意拆分、改接状态。[前 230 步恰好留下 9 张 16 态表，第 231 步后恰好 8 张](research/tm16-traces107/README.md)，按保持入口的重命名计。8 张表全部没有停机格。**“任何匹配前 231 步的 16 态表将永远保持相同动作”与强哥德巴赫猜想等价。** 这个等价式没有判定猜想。
+
+其中 6 张表的动作始终相同。每遇到一个偶数反例，它们会省去 Quick16 的一次右移和一次左移。到第 k 行时，两者时差恰为之前反例数的两倍。[精确分类](research/tm16-traces107/src/Result107.lean) · [计数公式](research/tm16-traces107/src/Count107.lean) · [全部机表](research/tm16-traces107/tables.txt)
+
+[16 态空带真停机题](https://www.goldbach.tech/?lang=zh&lemma=L-goldbach-tm-goldbach16-blank-search)仍未解决。
+
+---
+
 ## R106 · 只保留状态串，空带真停机至多 15 步
 
 [定理、达界机与复核方法](research/tm16-control106/README.md)　Pair16 在 {7,9} 上留下 1,434 个控制状态。只要求 16 态表在某条纸带上复现这串状态并在末尾真停机，读写和方向都能变，甚至允许初始带上有无限多个 1。**同一张表换到全零带，从任意状态出发，若停机则至多 15 步。** 有具体表恰走 15 步。官网时间界会要求 34 以内出现反例，已在 Lean 中排除。

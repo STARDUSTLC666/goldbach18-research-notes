@@ -1,0 +1,111 @@
+Lean 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+-DwarningAsError=true -DautoImplicit=false -DrelaxedAutoImplicit=false
+Unchanged TmGoldbach17BlankSearch from the existing checked build.
+checking TmGoldbach17BlankSearch
+replaying TmGoldbach17BlankSearch
+Unchanged R102 dependencies. Fresh strict compilation and individual replay.
+checking StreamCore
+'QuickStream.restart' depends on axioms: [propext, Quot.sound]
+replaying StreamCore
+checking StreamSim
+'QuickStream.compressed' depends on axioms: [propext, Quot.sound]
+replaying StreamSim
+checking StreamRows
+'QuickStream.firstLine' depends on axioms: [propext, Quot.sound]
+'QuickStream.resume' depends on axioms: [propext, Quot.sound]
+replaying StreamRows
+checking StreamWindow
+'QuickStream.windows' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.duration' depends on axioms: [propext, Quot.sound]
+replaying StreamWindow
+checking StreamBoot
+'QuickStream.bootTime' depends on axioms: [propext, Quot.sound]
+replaying StreamBoot
+checking StreamCost
+'QuickStream.travelCost' depends on axioms: [propext, Quot.sound]
+'QuickStream.alertCost' depends on axioms: [propext, Quot.sound]
+replaying StreamCost
+checking StreamClock
+'QuickStream.clock' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Clock.enumerates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.Clock.time' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StreamClock
+checking StreamResult
+'QuickStream.decode' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.exactly' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuickStream.signals' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying StreamResult
+R107: strict compilation and individual replay.
+checking Rules107
+replaying Rules107
+checking Cluster107
+replaying Cluster107
+checking Sample107
+replaying Sample107
+checking Reader107
+replaying Reader107
+checking Catalog107
+'Shape107.identify' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Catalog107
+checking Prefix107
+'Shape107.prefix230' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.prefix231' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Prefix107
+checking Unique107
+'Shape107.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.sharp' depends on axioms: [propext]
+'Shape107.total' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Unique107
+checking Lanes107
+'Shape107.next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.origin' depends on axioms: [propext, Quot.sound]
+replaying Lanes107
+checking Phase107
+'Shape107.compareZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Phase107
+checking Delay107
+'Shape107.delay' depends on axioms: [propext, Quot.sound]
+'Shape107.removed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.fastStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Delay107
+checking Physical107
+'Shape107.transported' depends on axioms: [propext, Quot.sound]
+'Shape107.physical' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Physical107
+checking Count107
+'Shape107.faster' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Count107
+checking Result107
+'Shape107.complete230' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.complete231' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.first230' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.agreement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.allTime' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.extendsIff' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Result107
+checking Free107
+'Shape107.eq23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.eq67' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.needA' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.needB' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Free107
+checking Lower107
+'Shape107.onAny' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.onBoth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.firstTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Lower107
+checking Probes107
+'Shape107.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.oneNever' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.optimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shape107.anyNumber' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Probes107
+kernel replay complete
