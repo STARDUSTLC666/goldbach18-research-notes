@@ -1,0 +1,34 @@
+2027-01-02  U4 v37  L-sieve-parity-u4-beurling-capacity-obstruction
+The official CLI returned open before and after the proof work. No U4 submission.
+Frozen statement SHA-256  5562b549a1c75afabec00031eae710be01666342342b782b96d11072e8c05a5a
+Lean 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+openai/math a2bbc6fd79ca59f967fa6599169d1e688ca75185
+Only the two finite results and their dependencies used in v36 are imported.
+No GRH and no recheck of the entire upstream engineering project.
+
+The v36 checksum list (361 files) and 35 upstream inputs were checked.
+All 51 reconstructed build sources matched their on-disk compilation inputs.
+32 earlier local modules were reused. See prism-verification.txt for the old grouping.
+19 new files were compiled individually under
+-DautoImplicit=false -DrelaxedAutoImplicit=false -DwarningAsError=true --tstack=131072.
+Kernel replay via leanchecker -v passed for all 19 new modules.
+No separate recompilation of the 322 old U4 files was performed in this run.
+CLI local_check_proof passed on 355 source inputs with require_theorem=False.
+These are the 354 U4 files and the grouped PrismOAI. This is a local source check.
+All 2130 theorem declarations were checked through the single import GoldbachEchoMaximum.
+2032 earlier reports were unchanged, including the 142 upstream declarations.
+98 new theorem declarations. The audit found only propext, Classical.choice and Quot.sound.
+The exact theorem-level records are in echo-axioms.txt.
+
+The asymptotic U4 question remains open. EchoFinal.equivalent is a reduction.
+Finite maximum at N=176400, C=0: 11009.
+EchoMaximum.maximum proves the implication from the numerical certificate premises.
+The actual 8055-slot enumeration, shape, size and 420 rows of integer inequalities
+were computed separately. They are not closed numerical theorems in the Lean kernel.
+audit_echo.py and check_echo.py both use exact integers, with different algorithms.
+Together they check the upper bound and a feasible pair of sets of size 11009.
+The certificate covers all 53656 characters at 420 moduli. No exclusions.
+The additional offset example uses primes 421 to 500, not the asymptotic prime interval.
+Both computations give 5040 distinct sums, 5334335 ordered representations, minimum 84.
+See MAXIMUM.md, echo-checks.json, echo-D.txt, echo-A.txt and echo-powers.csv.

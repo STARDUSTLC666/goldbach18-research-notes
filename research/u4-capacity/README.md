@@ -1,4 +1,16 @@
-# U4 研究 · 第三十六版
+# U4 研究 · 第三十七版
+
+[固定样本的精确极值](lean/MAXIMUM.md) · [一般结论与复核方法](lean/ECHO.md) · [等价定理](lean/GoldbachEchoFinal.lean#L27) · [整数证书复算](lean/check_echo.py) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
+
+**固定 $N=176400,C=0$ 时，最大删除数恰为 11,009。** 七个主特征与互补配对给出 $8055+2954$ 的上界。[删除表](lean/echo-D.txt)与[补入表](lean/echo-A.txt)达到上界，全部 53,656 项检验通过。Lean 证明了从有限证书推出最大值的定理，两套整数程序复算了具体数据。[逐模数证书](lean/echo-powers.csv) · [计算摘要](lean/echo-checks.json)
+
+**一般 U4 仍开放。** 令 $L=\log N$，$\ell=\log L$，$F=N\ell^2/L^3$。设 $K$ 为删除数，$H$ 为原素数个数，$r(y)$ 计第一个数来自补入集、第二个数来自替换后集合的有序表示。对充分大的偶数，若 $K>4096F$，则至少有 $N/(128L^2)$ 个不同的正偶数 $y=N\pm kp$ 满足 $r(y)\ge K/(48L)$。其中 $p$ 为大素数，$1\le k\le16L^3/\ell$。
+
+- [预选模数](lean/GoldbachEchoModel.lean#L24)对所有合格替换通用，处理到 $\sqrt N$，允许素数幂和一般合数。[大素数上的配对误差](lean/GoldbachEchoCritical.lean#L58)进一步给出非零偏移上的计数限制。
+- 在第三十六版剩下的低偏差情形，只须证明[选定整数和的表示总数](lean/ECHO.md)为 $O_C(FH/L)$。还未证明这条上界。
+- 新增 19 份 Lean 源码、98 条定理声明，含辅助引理。[验证范围](lean/echo-verification.txt) · [内核重放](lean/echo-kernel.txt) · [公理审计](lean/echo-axioms.txt) · [复核脚本](lean/verify_echo.py)
+
+## 存档 · U4 第三十六版
 
 [中文证明与复核方法](lean/PRISM.md) · [OpenAI 数学仓库选读](lean/OPENAI-REVIEW.md) · [共同名单定理](lean/GoldbachPrismCover.lean#L106) · [联合平方和](lean/GoldbachPrismMoment.lean#L61) · [Goldbach.tech 原题](https://www.goldbach.tech/?lemma=L-sieve-parity-u4-beurling-capacity-obstruction&lang=zh)
 
